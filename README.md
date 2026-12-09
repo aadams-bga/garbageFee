@@ -36,3 +36,14 @@ Change the id and the slug part of the src URL.
 })();
 </script>
 ```
+
+**Graphics**
+
+- [Map](https://aadams-bga.github.io/garbageFee/refuseServiceMap/)
+- [Value bands](https://aadams-bga.github.io/garbageFee/valueBands/)
+- [Peer cities](https://aadams-bga.github.io/garbageFee/peerCityComparison/)
+
+**Comparison versions (PIN match only, not for publication)**
+
+- [Map, PIN match only](https://aadams-bga.github.io/garbageFee/refuseServiceMapPinOnly/)
+- [Value bands, PIN match only](https://aadams-bga.github.io/garbageFee/valueBandsPinOnly/)
