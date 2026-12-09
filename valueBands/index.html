@@ -267,8 +267,8 @@
     const BAND_SHORT = ["Under $150k", "$150k–250k", "$250k–400k", "$400k–700k", "$700k+"];
 
     const VIEWS = {
-        homes: { button: "Eligible homes", keys: ["Single-family homes", "Two- to four-unit buildings"] },
-        all: { button: "Plus townhomes, mixed-use", keys: SERIES.map(s => s.key) }
+        homes: { button: "Small residential buildings", keys: ["Single-family homes", "Two- to four-unit buildings"] },
+        all: { button: "Townhomes, mixed-use", keys: ["Rowhouses and townhomes", "Mixed-use buildings"] }
     };
     let view = "homes";
 
@@ -390,7 +390,7 @@
             .attr("class", "axis-title")
             .attr("x", -margin.left)
             .attr("y", -14)
-            .text("Share not on the city’s pickup list");
+            .text("Percentage not using city trash services");
 
         g.append("line")
             .attr("class", "axis-line")
