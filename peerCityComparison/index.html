@@ -1,0 +1,314 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Chicago’s monthly garbage fee is a fraction of other cities’ fees</title>
+
+<script src="https://d3js.org/d3.v7.min.js"></script>
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+<style>
+    html, body {
+        margin: 0;
+        padding: 0;
+        background-color: transparent;
+    }
+    body {
+        display: block;
+    }
+    #chart-container-wrapper {
+        font-family: "Halyard Text", "halyard-text", "Inter", Arial, sans-serif;
+        max-width: 640px;
+        width: 100%;
+        min-width: 0;
+        margin: 0 auto;
+        position: relative;
+        z-index: 1;
+        background-color: transparent;
+        color: #1F161A;
+        padding: 20px 20px 30px 20px;
+        box-sizing: border-box;
+    }
+
+    #chart-container-wrapper h1 {
+        font-size: 22px;
+        font-weight: 700;
+        margin: 0 0 8px 0;
+        color: #1F161A;
+        line-height: 1.25;
+        letter-spacing: -0.01em;
+    }
+
+    #chart-container-wrapper p.subtitle {
+        font-size: 14px;
+        color: #574F54;
+        line-height: 1.45;
+        margin: 0 0 14px 0;
+        font-weight: 400;
+    }
+
+    #chart-legend {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 6px 18px;
+        margin-bottom: 12px;
+        font-size: 11.5px;
+        color: #574F54;
+    }
+    #chart-legend .legend-item {
+        display: flex;
+        align-items: center;
+        gap: 6px;
+        min-width: 0;
+    }
+    #chart-legend .legend-swatch {
+        display: block;
+        width: 12px;
+        height: 12px;
+        flex: 0 0 auto;
+    }
+
+    #chart-container {
+        position: relative;
+        width: 100%;
+        margin: 0 auto;
+        z-index: 10;
+    }
+
+    #chart-svg {
+        display: block;
+        width: 100%;
+        height: auto;
+        overflow: visible;
+    }
+
+    .grid-line {
+        stroke: #DCD4CE;
+        stroke-width: 1px;
+    }
+    .axis-label {
+        font-size: 11px;
+        fill: #6E656A;
+        font-family: "Halyard Text", "halyard-text", "Inter", Arial, sans-serif;
+    }
+    .axis-line {
+        stroke: #B9B0AB;
+        stroke-width: 1px;
+    }
+    .city-label {
+        font-size: 13px;
+        fill: #1F161A;
+        font-family: "Halyard Text", "halyard-text", "Inter", Arial, sans-serif;
+    }
+    .city-label.is-chicago { font-weight: 700; }
+    .value-label {
+        font-size: 12.5px;
+        font-weight: 700;
+        fill: #1F161A;
+        font-family: "Halyard Text", "halyard-text", "Inter", Arial, sans-serif;
+    }
+
+    .graph-footer {
+        margin-top: 18px;
+        padding-top: 12px;
+        border-top: 1px solid #DCD4CE;
+        font-size: 11px;
+        color: #6E656A;
+        line-height: 1.4;
+        position: relative;
+        z-index: 1;
+    }
+    .graph-footer a {
+        color: inherit;
+        text-decoration: underline;
+    }
+    .graph-footer .footer-note {
+        margin-bottom: 5px;
+    }
+
+    .iap-logo {
+        position: absolute;
+        bottom: 10px;
+        right: 10px;
+        width: 150px;
+        opacity: 0.09;
+        z-index: -99999;
+        pointer-events: none;
+    }
+
+    @media (max-width: 500px) {
+        #chart-container-wrapper { padding: 15px 15px 25px 15px; }
+        #chart-container-wrapper h1 { font-size: 18px; }
+        #chart-container-wrapper p.subtitle { font-size: 12.5px; margin-bottom: 12px; }
+        #chart-legend { font-size: 10.5px; gap: 4px 14px; }
+        .graph-footer { font-size: 10px; }
+        .iap-logo { width: 110px; }
+        .axis-label { font-size: 10px; }
+        .city-label { font-size: 12px; }
+        .value-label { font-size: 11.5px; }
+    }
+</style>
+</head>
+<body>
+
+<div id="chart-container-wrapper">
+
+    <h1>Chicago’s monthly garbage fee is a fraction of other cities’ fees</h1>
+    <p class="subtitle">An analysis done at the direction of the mayor compared Chicago’s trash pickup fee to four “peer cities” and the four largest cities in Illinois. Other big cities charge more than four times what Chicago does, meanwhile other Illinois cities charge almost 2.5 times what Chicago does.</p>
+
+    <div id="chart-legend"></div>
+
+    <div id="chart-wrapper" style="position: relative;">
+        <div id="chart-container">
+            <svg id="chart-svg" role="img" aria-label="Bar chart of monthly garbage fees in Chicago, four other Illinois cities and four peer cities."></svg>
+        </div>
+    </div>
+
+    <footer class="graph-footer">
+        Chart: Andrew Adams, Illinois Answers Project &middot; Source: <a href="https://cdn.prod.website-files.com/68bb0c7a3993328cb1f875a6/68c9742e20efecbd01ee5692_CFFTF_Interim%20Report_2025.pdf" target="_blank" rel="noopener">Chicago Financial Future Task Force</a> &middot; <a href="https://cdn.jsdelivr.net/gh/aadams-bga/garbageFee@main/peerCityComparison/peerCityComparison.csv" target="_blank" rel="noopener">Download the data</a>
+    </footer>
+    <img src="https://raw.githubusercontent.com/aadams-bga/images/bffe8cc967881aeed4fbdee8328f4b2e056159b9/iaplogo.svg" class="iap-logo" alt="Illinois Answers Project logo">
+</div>
+
+<script>
+(function () {
+    // Chicago in brand gold; comparison groups in brand blues.
+    const GROUPS = [
+        { key: "Chicago", label: "Chicago", color: "#D29B1E" },
+        { key: "Illinois", label: "Other Illinois cities", color: "#86A7D3" },
+        { key: "Peer city", label: "Peer cities", color: "#22559B" }
+    ];
+    const colorOf = new Map(GROUPS.map(g => [g.key, g.color]));
+
+    d3.select("#chart-legend")
+        .selectAll(".legend-item")
+        .data(GROUPS)
+        .enter()
+        .append("span")
+        .attr("class", "legend-item")
+        .html(g => '<span class="legend-swatch" style="background:' + g.color + '"></span><span>' + g.label + "</span>");
+
+    const container = d3.select("#chart-container");
+    const svg = d3.select("#chart-svg");
+    const money = d3.format("$.2f");
+
+    let data = null;
+
+    d3.csv("peerCityComparison.csv", { cache: "no-cache" }).then(function (rows) {
+        data = rows.map(d => ({
+            city: d.city.trim(),
+            fee: +d.garbageFee,
+            type: d.type.trim()
+        })).sort((a, b) => b.fee - a.fee);
+        render();
+        let lastW = 0;
+        window.addEventListener("resize", function () {
+            const w = container.node().getBoundingClientRect().width;
+            if (Math.abs(w - lastW) > 1) { lastW = w; render(); }
+        });
+    });
+
+    function render() {
+        if (!data) return;
+        svg.selectAll("*").remove();
+        const width = container.node().getBoundingClientRect().width;
+        if (!width) return;
+        const isMobile = width < 500;
+
+        const barH = isMobile ? 22 : 26;
+        const gap = isMobile ? 9 : 11;
+        const labelW = isMobile ? 104 : 124;
+        const margin = { top: 4, right: 52, bottom: 26, left: labelW };
+        const innerW = width - margin.left - margin.right;
+        const innerH = data.length * (barH + gap) - gap;
+        const height = innerH + margin.top + margin.bottom;
+
+        svg.attr("width", width)
+            .attr("height", height)
+            .attr("viewBox", "0 0 " + width + " " + height)
+            .attr("preserveAspectRatio", "xMidYMid meet");
+
+        const max = d3.max(data, d => d.fee);
+        const x = d3.scaleLinear().domain([0, Math.ceil(max / 10) * 10]).range([0, innerW]);
+        const y = (d, i) => i * (barH + gap);
+        const g = svg.append("g").attr("transform", "translate(" + margin.left + "," + margin.top + ")");
+
+        const ticks = x.ticks(isMobile ? 3 : 6);
+        g.selectAll(".grid-line")
+            .data(ticks)
+            .enter()
+            .append("line")
+            .attr("class", "grid-line")
+            .attr("x1", d => x(d)).attr("x2", d => x(d))
+            .attr("y1", -2).attr("y2", innerH + 2);
+        g.selectAll(".x-label")
+            .data(ticks)
+            .enter()
+            .append("text")
+            .attr("class", "axis-label")
+            .attr("x", d => x(d))
+            .attr("y", innerH + 18)
+            .attr("text-anchor", "middle")
+            .text(d => "$" + d);
+
+        const row = g.selectAll(".bar-row")
+            .data(data)
+            .enter()
+            .append("g")
+            .attr("transform", (d, i) => "translate(0," + y(d, i) + ")");
+
+        row.append("rect")
+            .attr("x", 0)
+            .attr("y", 0)
+            .attr("height", barH)
+            .attr("width", d => Math.max(1, x(d.fee)))
+            .attr("fill", d => colorOf.get(d.type) || "#8A827F");
+
+        row.append("text")
+            .attr("class", d => "city-label" + (d.type === "Chicago" ? " is-chicago" : ""))
+            .attr("x", -8)
+            .attr("y", barH / 2)
+            .attr("dy", "0.35em")
+            .attr("text-anchor", "end")
+            .text(d => d.city);
+
+        row.append("text")
+            .attr("class", "value-label")
+            .attr("x", d => x(d.fee) + 6)
+            .attr("y", barH / 2)
+            .attr("dy", "0.35em")
+            .text(d => money(d.fee));
+
+        g.append("line")
+            .attr("class", "axis-line")
+            .attr("x1", 0).attr("x2", 0)
+            .attr("y1", -2).attr("y2", innerH + 2);
+    }
+
+
+    (function () {
+        if (window.parent === window) return;
+        let last = 0;
+        function send(force) {
+            const h = Math.ceil(document.documentElement.getBoundingClientRect().height);
+            if (!h || (!force && Math.abs(h - last) < 2)) return;
+            last = h;
+            window.parent.postMessage({ type: "iap-graphic-height", id: "peerCityComparison", height: h }, "*");
+        }
+        window.addEventListener("load", send);
+        window.addEventListener("resize", send);
+        if (window.ResizeObserver) new ResizeObserver(send).observe(document.body);
+        setTimeout(send, 300);
+        setTimeout(send, 1200);
+        window.addEventListener("message", function (e) {
+            if (e.data && e.data.type === "iap-graphic-request") send(true);
+        });
+    })();
+})();
+</script>
+</body>
+</html>

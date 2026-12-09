@@ -1,0 +1,360 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Lorem ipsum dolor sit amet</title>
+
+<script src="https://d3js.org/d3.v7.min.js"></script>
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+<style>
+    html, body {
+        margin: 0;
+        padding: 0;
+        background-color: transparent;
+    }
+    body {
+        display: block;
+    }
+    #chart-container-wrapper {
+        font-family: "Halyard Text", "halyard-text", "Inter", Arial, sans-serif;
+        max-width: 640px;
+        width: 100%;
+        min-width: 0;
+        margin: 0 auto;
+        position: relative;
+        z-index: 1;
+        background-color: transparent;
+        color: #1F161A;
+        padding: 20px 20px 30px 20px;
+        box-sizing: border-box;
+    }
+
+    #chart-container-wrapper h1 {
+        font-size: 22px;
+        font-weight: 700;
+        margin: 0 0 8px 0;
+        color: #1F161A;
+        line-height: 1.25;
+        letter-spacing: -0.01em;
+    }
+
+    #chart-container-wrapper p.subtitle {
+        font-size: 14px;
+        color: #574F54;
+        line-height: 1.45;
+        margin: 0 0 14px 0;
+        font-weight: 400;
+    }
+
+    #chart-legend {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 6px 18px;
+        margin-bottom: 12px;
+        font-size: 11.5px;
+        color: #574F54;
+    }
+    #chart-legend .legend-item {
+        display: flex;
+        align-items: center;
+        gap: 6px;
+        min-width: 0;
+    }
+    #chart-legend .legend-swatch {
+        display: block;
+        width: 12px;
+        height: 12px;
+        flex: 0 0 auto;
+    }
+
+    #chart-container {
+        position: relative;
+        width: 100%;
+        margin: 0 auto;
+        z-index: 10;
+    }
+
+    #chart-svg {
+        display: block;
+        width: 100%;
+        height: auto;
+        overflow: visible;
+    }
+
+    .grid-line {
+        stroke: #DCD4CE;
+        stroke-width: 1px;
+    }
+    .axis-label {
+        font-size: 11px;
+        fill: #6E656A;
+        font-family: "Halyard Text", "halyard-text", "Inter", Arial, sans-serif;
+    }
+    .axis-line {
+        stroke: #B9B0AB;
+        stroke-width: 1px;
+    }
+    .city-label {
+        font-size: 13px;
+        fill: #1F161A;
+        font-family: "Halyard Text", "halyard-text", "Inter", Arial, sans-serif;
+    }
+    .group-label {
+        font-size: 13px;
+        font-weight: 600;
+        fill: #1F161A;
+        font-family: "Halyard Text", "halyard-text", "Inter", Arial, sans-serif;
+    }
+    .count-label {
+        font-size: 11px;
+        fill: #6E656A;
+        font-family: "Halyard Text", "halyard-text", "Inter", Arial, sans-serif;
+    }
+    .bar-bg { fill: #F2EFEC; }
+    .group-label, .count-label, .value-label {
+        stroke: #FFFFFF;
+        stroke-width: 4px;
+        stroke-linejoin: round;
+        paint-order: stroke;
+    }
+    .value-label {
+        font-size: 12.5px;
+        font-weight: 700;
+        fill: #1F161A;
+        font-family: "Halyard Text", "halyard-text", "Inter", Arial, sans-serif;
+    }
+
+    .graph-footer {
+        margin-top: 18px;
+        padding-top: 12px;
+        border-top: 1px solid #DCD4CE;
+        font-size: 11px;
+        color: #6E656A;
+        line-height: 1.4;
+        position: relative;
+        z-index: 1;
+    }
+    .graph-footer a {
+        color: inherit;
+        text-decoration: underline;
+    }
+    .graph-footer .footer-note {
+        margin-bottom: 5px;
+    }
+
+    .iap-logo {
+        position: absolute;
+        bottom: 10px;
+        right: 10px;
+        width: 150px;
+        opacity: 0.09;
+        z-index: -99999;
+        pointer-events: none;
+    }
+
+    @media (max-width: 500px) {
+        #chart-container-wrapper { padding: 15px 15px 25px 15px; }
+        #chart-container-wrapper h1 { font-size: 18px; }
+        #chart-container-wrapper p.subtitle { font-size: 12.5px; margin-bottom: 12px; }
+        #chart-legend { font-size: 10.5px; gap: 4px 14px; }
+        .graph-footer { font-size: 10px; }
+        .iap-logo { width: 110px; }
+        .axis-label { font-size: 10px; }
+        .group-label { font-size: 12px; }
+        .count-label { font-size: 10px; }
+        .value-label { font-size: 11.5px; }
+    }
+</style>
+</head>
+<body>
+
+<div id="chart-container-wrapper">
+
+    <h1>Lorem ipsum dolor sit amet consectetur adipiscing</h1>
+    <p class="subtitle">Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.</p>
+
+    <div id="chart-legend"></div>
+
+    <div id="chart-wrapper" style="position: relative;">
+        <div id="chart-container">
+            <svg id="chart-svg" role="img" aria-label="Bar chart of the share of Chicago residential buildings not on the city's garbage pickup list, by building type."></svg>
+        </div>
+    </div>
+
+    <footer class="graph-footer">
+        <div class="footer-note">Lorem ipsum dolor sit amet, consectetur adipiscing elit. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat.</div>
+        Chart: Andrew Adams, Illinois Answers Project &middot; Source: Illinois Answers Project analysis of City of Chicago refuse service list and <a href="https://datacatalog.cookcountyil.gov/stories/s/Cook-County-Assessor-Valuation-Data-Release/p2kt-hk36" target="_blank" rel="noopener">Cook County Assessor data</a>; <a href="https://github.com/mansueto-institute/garbage_fee_analysis" target="_blank" rel="noopener">Mansueto Institute for Urban Innovation analysis</a> &middot; <a href="https://cdn.jsdelivr.net/gh/aadams-bga/garbageFee@main/buildingTypes/buildingTypes.csv" target="_blank" rel="noopener">Download the data</a>
+    </footer>
+    <img src="https://raw.githubusercontent.com/aadams-bga/images/bffe8cc967881aeed4fbdee8328f4b2e056159b9/iaplogo.svg" class="iap-logo" alt="Illinois Answers Project logo">
+</div>
+
+<script>
+(function () {
+    // Residential building groups shown on the chart (vacant land, garages, commercial and exempt property are in the CSV only).
+    const SHOW = [
+        "Other single-family houses", "2-4 unit buildings", "Newer two-story houses",
+        "Rowhouses and townhomes", "Mixed-use buildings",
+        "5-6 unit buildings", "Condominium buildings", "Apartment buildings, 7+ units"
+    ];
+    const LABELS = {
+        "Other single-family houses": "Single-family houses",
+        "Newer two-story houses": "Newer two-story houses (built in the last 62 years)",
+        "2-4 unit buildings": "Two- to four-unit buildings",
+        "Rowhouses and townhomes": "Rowhouses and townhomes",
+        "Mixed-use buildings": "Storefront buildings with up to six apartments",
+        "5-6 unit buildings": "Five- and six-unit buildings",
+        "Condominium buildings": "Condominium buildings",
+        "Apartment buildings, 7+ units": "Apartment buildings, seven or more units"
+    };
+    const TIERS = [
+        { key: "Eligible", label: "Eligible for city pickup", color: "#003282" },
+        { key: "Depends", label: "Depends on the building", color: "#86A7D3" },
+        { key: "Not eligible", label: "Not eligible", color: "#B9B0AB" }
+    ];
+    const tierOrder = new Map(TIERS.map((t, i) => [t.key, i]));
+    const colorOf = new Map(TIERS.map(t => [t.key, t.color]));
+
+    d3.select("#chart-legend")
+        .selectAll(".legend-item")
+        .data(TIERS)
+        .enter()
+        .append("span")
+        .attr("class", "legend-item")
+        .html(t => '<span class="legend-swatch" style="background:' + t.color + '"></span><span>' + t.label + "</span>");
+
+    const container = d3.select("#chart-container");
+    const svg = d3.select("#chart-svg");
+    const fmt = d3.format(",");
+
+    let data = null;
+
+    d3.csv("buildingTypes.csv", { cache: "no-cache" }).then(function (rows) {
+        data = rows
+            .filter(d => SHOW.includes(d.group))
+            .map(d => ({
+                group: d.group,
+                label: LABELS[d.group] || d.group,
+                tier: d.eligibility,
+                pct: +d.pct_not_on_list,
+                missing: +d.not_on_list,
+                total: +d.buildings
+            }))
+            .sort((a, b) => (tierOrder.get(a.tier) - tierOrder.get(b.tier)) || (a.pct - b.pct));
+        render();
+        let lastW = 0;
+        window.addEventListener("resize", function () {
+            const w = container.node().getBoundingClientRect().width;
+            if (Math.abs(w - lastW) > 1) { lastW = w; render(); }
+        });
+    });
+
+    function render() {
+        if (!data) return;
+        svg.selectAll("*").remove();
+        const width = container.node().getBoundingClientRect().width;
+        if (!width) return;
+        const isMobile = width < 500;
+
+        const labelH = isMobile ? 18 : 19;
+        const barH = isMobile ? 18 : 20;
+        const countH = isMobile ? 15 : 16;
+        const rowGap = isMobile ? 12 : 14;
+        const rowH = labelH + barH + countH + rowGap;
+        const margin = { top: 2, right: 48, bottom: 26, left: 0 };
+        const innerW = width - margin.left - margin.right;
+        const innerH = data.length * rowH - rowGap;
+        const height = innerH + margin.top + margin.bottom;
+
+        svg.attr("width", width)
+            .attr("height", height)
+            .attr("viewBox", "0 0 " + width + " " + height)
+            .attr("preserveAspectRatio", "xMidYMid meet");
+
+        const x = d3.scaleLinear().domain([0, 100]).range([0, innerW]);
+        const g = svg.append("g").attr("transform", "translate(" + margin.left + "," + margin.top + ")");
+
+        const ticks = isMobile ? [0, 50, 100] : [0, 25, 50, 75, 100];
+        g.selectAll(".x-label")
+            .data(ticks)
+            .enter()
+            .append("text")
+            .attr("class", "axis-label")
+            .attr("x", d => x(d))
+            .attr("y", innerH + 18)
+            .attr("text-anchor", (d, i) => i === 0 ? "start" : "middle")
+            .text((d, i) => d + (i === ticks.length - 1 ? "%" : ""));
+
+        const row = g.selectAll(".bar-row")
+            .data(data)
+            .enter()
+            .append("g")
+            .attr("transform", (d, i) => "translate(0," + i * rowH + ")");
+
+        row.append("text")
+            .attr("class", "group-label")
+            .attr("x", 0)
+            .attr("y", labelH - 6)
+            .text(d => d.label);
+
+        row.append("rect")
+            .attr("class", "bar-bg")
+            .attr("x", 0).attr("y", labelH)
+            .attr("width", innerW).attr("height", barH);
+
+        // Grid lines only behind each bar, so they never cross the text labels.
+        row.selectAll(".grid-line")
+            .data(ticks.slice(1))
+            .enter()
+            .append("line")
+            .attr("class", "grid-line")
+            .attr("x1", d => x(d)).attr("x2", d => x(d))
+            .attr("y1", labelH).attr("y2", labelH + barH);
+
+        row.append("rect")
+            .attr("x", 0).attr("y", labelH)
+            .attr("height", barH)
+            .attr("width", d => Math.max(2, x(d.pct)))
+            .attr("fill", d => colorOf.get(d.tier));
+
+        row.append("text")
+            .attr("class", "value-label")
+            .attr("x", d => x(d.pct) + 6)
+            .attr("y", labelH + barH / 2)
+            .attr("dy", "0.35em")
+            .text(d => (d.pct < 1 ? "<1" : (Math.round(d.pct * 10) / 10)) + "%");
+
+        row.append("text")
+            .attr("class", "count-label")
+            .attr("x", 0)
+            .attr("y", labelH + barH + countH - 3)
+            .text(d => fmt(d.missing) + " of " + fmt(d.total) + " buildings not on the list");
+    }
+
+
+    (function () {
+        if (window.parent === window) return;
+        let last = 0;
+        function send(force) {
+            const h = Math.ceil(document.documentElement.getBoundingClientRect().height);
+            if (!h || (!force && Math.abs(h - last) < 2)) return;
+            last = h;
+            window.parent.postMessage({ type: "iap-graphic-height", id: "buildingTypes", height: h }, "*");
+        }
+        window.addEventListener("load", send);
+        window.addEventListener("resize", send);
+        if (window.ResizeObserver) new ResizeObserver(send).observe(document.body);
+        setTimeout(send, 300);
+        setTimeout(send, 1200);
+        window.addEventListener("message", function (e) {
+            if (e.data && e.data.type === "iap-graphic-request") send(true);
+        });
+    })();
+})();
+</script>
+</body>
+</html>

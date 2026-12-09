@@ -1,0 +1,56 @@
+assessor_class,group,band_order,band,buildings,not_on_list,pct_not_on_list
+202,Other single-family houses,1,Under $150k,21498,546,2.5
+202,Other single-family houses,2,$150k-$250k,20351,116,0.6
+202,Other single-family houses,3,$250k-$400k,10823,50,0.5
+202,Other single-family houses,4,$400k-$700k,971,22,2.3
+202,Other single-family houses,5,$700k+,39,5,12.8
+203,Other single-family houses,1,Under $150k,35424,730,2.1
+203,Other single-family houses,2,$150k-$250k,34271,273,0.8
+203,Other single-family houses,3,$250k-$400k,52261,215,0.4
+203,Other single-family houses,4,$400k-$700k,11231,89,0.8
+203,Other single-family houses,5,$700k+,827,21,2.5
+204,Other single-family houses,1,Under $150k,944,74,7.8
+204,Other single-family houses,2,$150k-$250k,2076,56,2.7
+204,Other single-family houses,3,$250k-$400k,2549,52,2.0
+204,Other single-family houses,4,$400k-$700k,4106,53,1.3
+204,Other single-family houses,5,$700k+,718,31,4.3
+205,Other single-family houses,1,Under $150k,8016,216,2.7
+205,Other single-family houses,2,$150k-$250k,6866,107,1.6
+205,Other single-family houses,3,$250k-$400k,9722,78,0.8
+205,Other single-family houses,4,$400k-$700k,10884,74,0.7
+205,Other single-family houses,5,$700k+,2512,39,1.6
+206,Other single-family houses,1,Under $150k,386,47,12.2
+206,Other single-family houses,2,$150k-$250k,1106,61,5.5
+206,Other single-family houses,3,$250k-$400k,1405,82,5.8
+206,Other single-family houses,4,$400k-$700k,5334,134,2.5
+206,Other single-family houses,5,$700k+,5835,169,2.9
+207,Newer two-story houses,1,Under $150k,412,16,3.9
+207,Newer two-story houses,2,$150k-$250k,1459,109,7.5
+207,Newer two-story houses,3,$250k-$400k,1240,146,11.8
+207,Newer two-story houses,4,$400k-$700k,1719,267,15.5
+207,Newer two-story houses,5,$700k+,760,135,17.8
+208,Newer two-story houses,1,Under $150k,3,2,66.7
+208,Newer two-story houses,2,$150k-$250k,8,2,25.0
+208,Newer two-story houses,3,$250k-$400k,17,6,35.3
+208,Newer two-story houses,4,$400k-$700k,59,18,30.5
+208,Newer two-story houses,5,$700k+,996,167,16.8
+209,Other single-family houses,1,Under $150k,2,1,50.0
+209,Other single-family houses,2,$150k-$250k,3,0,0.0
+209,Other single-family houses,3,$250k-$400k,17,8,47.1
+209,Other single-family houses,4,$400k-$700k,65,28,43.1
+209,Other single-family houses,5,$700k+,883,242,27.4
+211,2-4 unit buildings,1,Under $150k,7825,411,5.3
+211,2-4 unit buildings,2,$150k-$250k,21458,630,2.9
+211,2-4 unit buildings,3,$250k-$400k,28079,762,2.7
+211,2-4 unit buildings,4,$400k-$700k,36137,1129,3.1
+211,2-4 unit buildings,5,$700k+,14427,1272,8.8
+234,Other single-family houses,1,Under $150k,3900,91,2.3
+234,Other single-family houses,2,$150k-$250k,2204,25,1.1
+234,Other single-family houses,3,$250k-$400k,1779,16,0.9
+234,Other single-family houses,4,$400k-$700k,993,12,1.2
+234,Other single-family houses,5,$700k+,15,0,0.0
+278,Newer two-story houses,1,Under $150k,63,14,22.2
+278,Newer two-story houses,2,$150k-$250k,192,35,18.2
+278,Newer two-story houses,3,$250k-$400k,830,86,10.4
+278,Newer two-story houses,4,$400k-$700k,2801,348,12.4
+278,Newer two-story houses,5,$700k+,7995,1103,13.8

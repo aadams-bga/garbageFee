@@ -1,0 +1,500 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Chicago’s most expensive homes are the most likely to not use the city’s trash pickup service</title>
+
+<script src="https://d3js.org/d3.v7.min.js"></script>
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+<style>
+    html, body {
+        margin: 0;
+        padding: 0;
+        background-color: transparent;
+    }
+    body {
+        display: block;
+    }
+    #chart-container-wrapper {
+        font-family: "Halyard Text", "halyard-text", "Inter", Arial, sans-serif;
+        max-width: 640px;
+        width: 100%;
+        min-width: 0;
+        margin: 0 auto;
+        position: relative;
+        z-index: 1;
+        background-color: transparent;
+        color: #1F161A;
+        padding: 20px 20px 30px 20px;
+        box-sizing: border-box;
+    }
+
+    #chart-container-wrapper h1 {
+        font-size: 22px;
+        font-weight: 700;
+        margin: 0 0 8px 0;
+        color: #1F161A;
+        line-height: 1.25;
+        letter-spacing: -0.01em;
+    }
+
+    #chart-container-wrapper p.subtitle {
+        font-size: 14px;
+        color: #574F54;
+        line-height: 1.45;
+        margin: 0 0 14px 0;
+        font-weight: 400;
+    }
+
+    #chart-legend {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 6px 18px;
+        margin-bottom: 12px;
+        font-size: 11.5px;
+        color: #574F54;
+    }
+    #chart-legend .legend-item {
+        display: flex;
+        align-items: center;
+        gap: 6px;
+        min-width: 0;
+    }
+    #chart-legend .legend-swatch {
+        display: block;
+        width: 18px;
+        height: 3px;
+        flex: 0 0 auto;
+    }
+
+    #chart-container {
+        position: relative;
+        width: 100%;
+        margin: 0 auto;
+        z-index: 10;
+    }
+
+    #chart-svg {
+        display: block;
+        width: 100%;
+        height: auto;
+        overflow: visible;
+    }
+
+    .grid-line {
+        stroke: #DCD4CE;
+        stroke-width: 1px;
+    }
+    .axis-label {
+        font-size: 11px;
+        fill: #6E656A;
+        font-family: "Halyard Text", "halyard-text", "Inter", Arial, sans-serif;
+    }
+    .axis-line {
+        stroke: #B9B0AB;
+        stroke-width: 1px;
+    }
+    .city-label {
+        font-size: 13px;
+        fill: #1F161A;
+        font-family: "Halyard Text", "halyard-text", "Inter", Arial, sans-serif;
+    }
+    .axis-title {
+        font-size: 11.5px;
+        font-weight: 600;
+        fill: #574F54;
+        font-family: "Halyard Text", "halyard-text", "Inter", Arial, sans-serif;
+    }
+    .series-line {
+        fill: none;
+        stroke-width: 2.5px;
+        stroke-linejoin: round;
+        stroke-linecap: round;
+    }
+    .series-dot {
+        stroke: #FFFFFF;
+        stroke-width: 1.5px;
+    }
+    .end-label {
+        font-size: 12px;
+        font-weight: 700;
+        font-family: "Halyard Text", "halyard-text", "Inter", Arial, sans-serif;
+        paint-order: stroke;
+        stroke: #FFFFFF;
+        stroke-width: 4px;
+        stroke-linejoin: round;
+    }
+    .hover-rule {
+        stroke: #1F161A;
+        stroke-width: 1px;
+        stroke-dasharray: 3 3;
+        opacity: 0.45;
+        pointer-events: none;
+    }
+    .hover-band { fill: transparent; cursor: default; }
+    #chart-tooltip {
+        position: absolute;
+        pointer-events: none;
+        display: none;
+        background-color: #FFFFFF;
+        border: 1px solid #B9B0AB;
+        box-shadow: 3px 3px 0 rgba(31, 22, 26, 0.12);
+        padding: 8px 11px;
+        font-size: 12px;
+        color: #1F161A;
+        z-index: 100;
+        line-height: 1.45;
+        max-width: 260px;
+    }
+    #chart-tooltip .tooltip-header { font-weight: 700; margin-bottom: 4px; }
+    #chart-tooltip .tooltip-row { display: flex; align-items: baseline; gap: 6px; white-space: nowrap; }
+    #chart-tooltip .tooltip-swatch { width: 8px; height: 8px; flex: 0 0 auto; border-radius: 50%; }
+    #chart-tooltip .tooltip-name { color: #574F54; }
+    #chart-tooltip .tooltip-value { font-weight: 700; margin-left: auto; padding-left: 10px; }
+    #chart-tooltip .tooltip-count { color: #6E656A; font-size: 11px; padding-left: 14px; }
+    .value-label {
+        font-size: 12.5px;
+        font-weight: 700;
+        fill: #1F161A;
+        font-family: "Halyard Text", "halyard-text", "Inter", Arial, sans-serif;
+    }
+
+    .graph-footer {
+        margin-top: 18px;
+        padding-top: 12px;
+        border-top: 1px solid #DCD4CE;
+        font-size: 11px;
+        color: #6E656A;
+        line-height: 1.4;
+        position: relative;
+        z-index: 1;
+    }
+    .graph-footer a {
+        color: inherit;
+        text-decoration: underline;
+    }
+    .graph-footer .footer-note {
+        margin-bottom: 5px;
+    }
+
+    .iap-logo {
+        position: absolute;
+        bottom: 10px;
+        right: 10px;
+        width: 150px;
+        opacity: 0.09;
+        z-index: -99999;
+        pointer-events: none;
+    }
+
+    @media (max-width: 500px) {
+        #chart-container-wrapper { padding: 15px 15px 25px 15px; }
+        #chart-container-wrapper h1 { font-size: 18px; }
+        #chart-container-wrapper p.subtitle { font-size: 12.5px; margin-bottom: 12px; }
+        #chart-legend { font-size: 10.5px; gap: 4px 14px; }
+        .graph-footer { font-size: 10px; }
+        .iap-logo { width: 110px; }
+        .axis-label { font-size: 10px; }
+        .end-label { font-size: 11px; }
+        .axis-title { font-size: 10.5px; }
+        .value-label { font-size: 11.5px; }
+    }
+    #measure-toggle {
+        display: inline-flex;
+        margin: 0 0 14px 0;
+        border: 1px solid #B9B0AB;
+        border-radius: 3px;
+        overflow: hidden;
+    }
+    #measure-toggle button {
+        font-family: "Halyard Text", "halyard-text", "Inter", Arial, sans-serif;
+        font-size: 12.5px;
+        font-weight: 600;
+        padding: 6px 14px;
+        margin: 0;
+        border: 0;
+        background: #FFFFFF;
+        color: #574F54;
+        cursor: pointer;
+        line-height: 1.2;
+    }
+    #measure-toggle button + button { border-left: 1px solid #B9B0AB; }
+    #measure-toggle button:hover { background: #F2EFEC; color: #1F161A; }
+    #measure-toggle button[aria-pressed="true"] { background: #003282; color: #FFFFFF; cursor: default; }
+    #measure-toggle button:focus-visible { outline: 2px solid #fac346; outline-offset: -2px; }
+    @media (max-width: 500px) {
+        #measure-toggle button { font-size: 11.5px; padding: 6px 10px; }
+    }
+</style>
+</head>
+<body>
+
+<div id="chart-container-wrapper">
+
+    <h1>Chicago’s most expensive homes are the most likely to not use the city’s trash pickup service</h1>
+    <p class="subtitle">More expensive properties have lower proportions of using city trash pickup services. A property not appearing on the city’s trash pickup list could be because they use private trash services, are unoccupied or because of data collection issues. Among townhomes and mixed-use properties, more expensive properties also tend to refuse city trash services, although not every property in those categories is eligible.</p>
+
+    <div id="measure-toggle" role="group" aria-label="Building types shown"></div>
+    <div id="chart-legend"></div>
+
+    <div id="chart-wrapper" style="position: relative;">
+        <div id="chart-container">
+            <svg id="chart-svg" role="img" aria-label="Line chart of the share of Chicago single-family homes, two- to four-unit buildings, rowhouses and townhomes, and mixed-use buildings not on the city's garbage pickup list, by estimated market value."></svg>
+        </div>
+        <div id="chart-tooltip"></div>
+    </div>
+
+    <footer class="graph-footer">
+        Chart: Andrew Adams, Illinois Answers Project &middot; Source: Illinois Answers Project analysis of City of Chicago refuse service list and <a href="https://datacatalog.cookcountyil.gov/stories/s/Cook-County-Assessor-Valuation-Data-Release/p2kt-hk36" target="_blank" rel="noopener">Cook County Assessor data</a>; <a href="https://github.com/mansueto-institute/garbage_fee_analysis" target="_blank" rel="noopener">Mansueto Institute for Urban Innovation analysis</a> &middot; <a href="https://cdn.jsdelivr.net/gh/aadams-bga/garbageFee@main/valueBands/valueBands.csv" target="_blank" rel="noopener">Download the data</a>
+    </footer>
+    <img src="https://raw.githubusercontent.com/aadams-bga/images/bffe8cc967881aeed4fbdee8328f4b2e056159b9/iaplogo.svg" class="iap-logo" alt="Illinois Answers Project logo">
+</div>
+
+<script>
+(function () {
+    const SERIES = [
+        { key: "Rowhouses and townhomes", label: "Rowhouses and townhomes", short: "Townhomes", color: "#86A7D3" },
+        { key: "Mixed-use buildings", label: "Mixed-use buildings", short: "Mixed-use", color: "#8A817C" },
+        { key: "Two- to four-unit buildings", label: "Two- to four-unit buildings", short: "2-4 units", color: "#D29B1E" },
+        { key: "Single-family homes", label: "Single-family homes", short: "Single-family", color: "#003282" }
+    ];
+    const BAND_SHORT = ["Under $150k", "$150k–250k", "$250k–400k", "$400k–700k", "$700k+"];
+
+    const VIEWS = {
+        all: { button: "Include townhomes and mixed-use", keys: SERIES.map(s => s.key) },
+        homes: { button: "Only homes eligible for city pickup", keys: ["Single-family homes", "Two- to four-unit buildings"] }
+    };
+    let view = "all";
+
+    function renderLegend() {
+        const items = d3.select("#chart-legend").selectAll(".legend-item")
+            .data(SERIES.filter(s => VIEWS[view].keys.includes(s.key)), s => s.key);
+        items.exit().remove();
+        items.enter()
+            .append("span")
+            .attr("class", "legend-item")
+            .html(s => '<span class="legend-swatch" style="background:' + s.color + '"></span><span>' + s.label + "</span>");
+        d3.select("#chart-legend").selectAll(".legend-item").order();
+    }
+    renderLegend();
+
+    const toggle = d3.select("#measure-toggle");
+    toggle.selectAll("button")
+        .data(Object.keys(VIEWS))
+        .enter()
+        .append("button")
+        .attr("type", "button")
+        .attr("aria-pressed", d => d === view ? "true" : "false")
+        .text(d => VIEWS[d].button)
+        .on("click", function (event, d) {
+            if (d === view) return;
+            view = d;
+            toggle.selectAll("button").attr("aria-pressed", k => k === view ? "true" : "false");
+            tooltip.style("display", "none");
+            renderLegend();
+            render();
+        });
+
+    const container = d3.select("#chart-container");
+    const svg = d3.select("#chart-svg");
+    const tooltip = d3.select("#chart-tooltip");
+    const wrapperNode = d3.select("#chart-wrapper").node();
+    const fmt = d3.format(",");
+
+    function placeTooltip(event, width, height) {
+        const node = tooltip.node();
+        const tw = node.offsetWidth;
+        const th = node.offsetHeight;
+        const [px, py] = d3.pointer(event, wrapperNode);
+        let left = px + 16;
+        if (left + tw > width - 4) left = px - tw - 16;
+        if (left < 4) left = 4;
+        let top = py - th / 2;
+        if (top < 4) top = 4;
+        if (top + th > height - 4) top = height - th - 4;
+        tooltip.style("left", left + "px").style("top", top + "px");
+    }
+
+    let allGroups = null;
+
+    d3.csv("valueBands.csv", { cache: "no-cache" }).then(function (rows) {
+        const parsed = rows.map(d => ({
+            group: d.series,
+            band: +d.band_order - 1,
+            pct: +d.pct_not_on_list,
+            missing: +d.not_on_list,
+            total: +d.buildings
+        }));
+        allGroups = SERIES.map(s => ({
+            series: s,
+            values: parsed.filter(d => d.group === s.key).sort((a, b) => a.band - b.band)
+        })).filter(d => d.values.length);
+        render();
+        let lastW = 0;
+        window.addEventListener("resize", function () {
+            const w = container.node().getBoundingClientRect().width;
+            if (Math.abs(w - lastW) > 1) { lastW = w; render(); }
+        });
+    });
+
+    function render() {
+        if (!allGroups) return;
+        const byGroup = allGroups.filter(d => VIEWS[view].keys.includes(d.series.key));
+        svg.selectAll("*").remove();
+        const width = container.node().getBoundingClientRect().width;
+        if (!width) return;
+        const isMobile = width < 500;
+
+        const height = isMobile ? 340 : 380;
+        const margin = { top: 28, right: isMobile ? 14 : 112, bottom: isMobile ? 62 : 52, left: 34 };
+        const innerW = width - margin.left - margin.right;
+        const innerH = height - margin.top - margin.bottom;
+
+        svg.attr("width", width)
+            .attr("height", height)
+            .attr("viewBox", "0 0 " + width + " " + height)
+            .attr("preserveAspectRatio", "xMidYMid meet");
+
+        const x = d3.scalePoint().domain(d3.range(BAND_SHORT.length)).range([0, innerW]).padding(0.35);
+        const yRaw = d3.max(byGroup, s => d3.max(s.values, d => d.pct));
+        const yStep = yRaw > 30 ? 10 : 2;
+        const yMax = Math.ceil(yRaw / yStep) * yStep;
+        const y = d3.scaleLinear().domain([0, yMax]).range([innerH, 0]);
+        const g = svg.append("g").attr("transform", "translate(" + margin.left + "," + margin.top + ")");
+
+        const yTicks = d3.range(0, yMax + 0.01, yStep);
+        g.selectAll(".grid-line")
+            .data(yTicks)
+            .enter()
+            .append("line")
+            .attr("class", "grid-line")
+            .attr("x1", 0).attr("x2", innerW)
+            .attr("y1", d => y(d)).attr("y2", d => y(d));
+        g.selectAll(".y-label")
+            .data(yTicks)
+            .enter()
+            .append("text")
+            .attr("class", "axis-label")
+            .attr("x", -6)
+            .attr("y", d => y(d))
+            .attr("dy", "0.32em")
+            .attr("text-anchor", "end")
+            .text((d, i) => d + (i === yTicks.length - 1 ? "%" : ""));
+        g.append("text")
+            .attr("class", "axis-title")
+            .attr("x", -margin.left)
+            .attr("y", -14)
+            .text("Share not on the city’s pickup list");
+
+        g.append("line")
+            .attr("class", "axis-line")
+            .attr("x1", 0).attr("x2", innerW)
+            .attr("y1", innerH).attr("y2", innerH);
+        const xl = g.selectAll(".x-label")
+            .data(BAND_SHORT)
+            .enter()
+            .append("text")
+            .attr("class", "axis-label")
+            .attr("x", (d, i) => x(i))
+            .attr("y", innerH + 16)
+            .attr("text-anchor", "middle");
+        xl.each(function (d) {
+            const t = d3.select(this);
+            const parts = isMobile && d.includes("–") ? [d.split("–")[0] + "–", d.split("–")[1]]
+                        : (isMobile && d.startsWith("Under") ? ["Under", d.slice(6)] : [d]);
+            parts.forEach((p, i) => t.append("tspan").attr("x", t.attr("x")).attr("dy", i === 0 ? 0 : 12).text(p));
+        });
+        g.append("text")
+            .attr("class", "axis-title")
+            .attr("x", innerW / 2)
+            .attr("y", innerH + (isMobile ? 52 : 40))
+            .attr("text-anchor", "middle")
+            .text("Estimated market value of the building");
+
+        const hoverRule = g.append("line").attr("class", "hover-rule")
+            .attr("y1", 0).attr("y2", innerH).style("display", "none");
+
+        const line = d3.line().x(d => x(d.band)).y(d => y(d.pct)).curve(d3.curveMonotoneX);
+        const s = g.selectAll(".series").data(byGroup).enter().append("g").attr("class", "series");
+        s.append("path")
+            .attr("class", "series-line")
+            .attr("stroke", d => d.series.color)
+            .attr("d", d => line(d.values));
+
+        if (!isMobile) {
+            // Direct labels at the right end, nudged apart if they collide.
+            const ends = byGroup.map(d => ({ y: y(d.values[d.values.length - 1].pct), s: d.series }))
+                .sort((a, b) => a.y - b.y);
+            for (let i = 1; i < ends.length; i++) {
+                if (ends[i].y - ends[i - 1].y < 15) ends[i].y = ends[i - 1].y + 15;
+            }
+            g.selectAll(".end-label")
+                .data(ends)
+                .enter()
+                .append("text")
+                .attr("class", "end-label")
+                .attr("x", x(BAND_SHORT.length - 1) + 10)
+                .attr("y", d => d.y)
+                .attr("dy", "0.35em")
+                .attr("fill", d => d.s.color)
+                .text(d => d.s.short);
+        }
+
+        // Hover: one band at a time, all three series in the tooltip.
+        const step = x.step();
+        g.selectAll(".hover-band")
+            .data(d3.range(BAND_SHORT.length))
+            .enter()
+            .append("rect")
+            .attr("class", "hover-band")
+            .attr("x", i => x(i) - step / 2)
+            .attr("y", 0)
+            .attr("width", step)
+            .attr("height", innerH)
+            .on("mouseenter mousemove", function (event, i) {
+                hoverRule.style("display", null).attr("x1", x(i)).attr("x2", x(i));
+                let html = '<div class="tooltip-header">' + BAND_SHORT[i] + "</div>";
+                byGroup.forEach(function (d) {
+                    const v = d.values.find(v => v.band === i);
+                    if (!v) return;
+                    html += '<div class="tooltip-row"><span class="tooltip-swatch" style="background:' + d.series.color + '"></span>'
+                        + '<span class="tooltip-name">' + d.series.label + '</span><span class="tooltip-value">' + v.pct + "%</span></div>"
+                        + '<div class="tooltip-count">' + fmt(v.missing) + " of " + fmt(v.total) + " not on the list</div>";
+                });
+                tooltip.style("display", "block").html(html);
+                placeTooltip(event, width, height);
+            })
+            .on("mouseleave", function () {
+                hoverRule.style("display", "none");
+                tooltip.style("display", "none");
+            });
+    }
+
+
+    (function () {
+        if (window.parent === window) return;
+        let last = 0;
+        function send(force) {
+            const h = Math.ceil(document.documentElement.getBoundingClientRect().height);
+            if (!h || (!force && Math.abs(h - last) < 2)) return;
+            last = h;
+            window.parent.postMessage({ type: "iap-graphic-height", id: "valueBands", height: h }, "*");
+        }
+        window.addEventListener("load", send);
+        window.addEventListener("resize", send);
+        if (window.ResizeObserver) new ResizeObserver(send).observe(document.body);
+        setTimeout(send, 300);
+        setTimeout(send, 1200);
+        window.addEventListener("message", function (e) {
+            if (e.data && e.data.type === "iap-graphic-request") send(true);
+        });
+    })();
+})();
+</script>
+</body>
+</html>

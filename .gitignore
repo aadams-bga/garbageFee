@@ -1,0 +1,16 @@
+# Private source data and working outputs: never publish
+Garbage Fee/
+Garbage Fee.zip
+
+# Re-downloadable inputs (see README)
+data/
+
+.venv/
+__pycache__/
+.DS_Store
+
+# Secrets
+census_api_key.txt
+
+# Private working notes
+analysis/
