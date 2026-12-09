@@ -3,7 +3,7 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>PIN MATCH ONLY: Chicago’s most expensive homes are the most likely to not use the city’s trash pickup service</title>
+<title>Chicago’s most expensive homes are the most likely to not use the city’s trash pickup service</title>
 
 <script src="https://d3js.org/d3.v7.min.js"></script>
 
@@ -237,7 +237,7 @@
 
 <div id="chart-container-wrapper">
 
-    <h1>PIN MATCH ONLY (comparison): Chicago’s most expensive homes are the most likely to not use the city’s trash pickup service</h1>
+    <h1>Chicago’s most expensive homes are the most likely to not use the city’s trash pickup service</h1>
     <p class="subtitle">More expensive properties have lower proportions of using city trash pickup services. A property not appearing on the city’s trash pickup list could be because they use private trash services, are unoccupied or because of data collection issues. Among townhomes and mixed-use properties, more expensive properties also tend to refuse city trash services, although not every property in those categories is eligible.</p>
 
     <div id="measure-toggle" role="group" aria-label="Building types shown"></div>
@@ -363,7 +363,7 @@
 
         const x = d3.scalePoint().domain(d3.range(BAND_SHORT.length)).range([0, innerW]).padding(0.35);
         const yRaw = d3.max(byGroup, s => d3.max(s.values, d => d.pct));
-        const yStep = yRaw > 30 ? 10 : 2;
+        const yStep = yRaw > 30 ? 10 : yRaw > 12 ? 5 : 2;
         const yMax = Math.ceil(yRaw / yStep) * yStep;
         const y = d3.scaleLinear().domain([0, yMax]).range([innerH, 0]);
         const g = svg.append("g").attr("transform", "translate(" + margin.left + "," + margin.top + ")");
