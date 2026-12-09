@@ -427,7 +427,6 @@
             .attr("d", d => line(d.values));
 
         if (!isMobile) {
-            // Direct labels at the right end, nudged apart if they collide.
             const ends = byGroup.map(d => ({ y: y(d.values[d.values.length - 1].pct), s: d.series }))
                 .sort((a, b) => a.y - b.y);
             for (let i = 1; i < ends.length; i++) {
@@ -445,7 +444,6 @@
                 .text(d => d.s.short);
         }
 
-        // Hover: one band at a time, all three series in the tooltip.
         const step = x.step();
         g.selectAll(".hover-band")
             .data(d3.range(BAND_SHORT.length))

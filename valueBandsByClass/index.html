@@ -248,7 +248,6 @@
 
 <script>
 (function () {
-    // Panel order and short descriptions of each Cook County Assessor class.
     const CLASSES = [
         { code: "202", desc: "One-story, up to 999 sq ft" },
         { code: "203", desc: "One-story, 1,000–1,800 sq ft" },
@@ -269,8 +268,8 @@
     };
     const BANDS = ["Under $150k", "$150k–250k", "$250k–400k", "$400k–700k", "$700k+"];
     const BANDS_MINI = ["<150k", "150k", "250k", "400k", "700k+"];
-    const MIN_SHOW = 50;    // fewer buildings than this: not drawn
-    const MIN_SOLID = 100;  // fewer than this: hollow dot, dashed line
+    const MIN_SHOW = 50;
+    const MIN_SOLID = 100;
 
     const container = d3.select("#chart-container");
     const svg = d3.select("#chart-svg");
@@ -340,7 +339,6 @@
                 "translate(" + (i % cols) * (panelW + gapX) + "," + Math.floor(i / cols) * (panelH + gapY) + ")");
 
             g.append("text").attr("class", "panel-title").attr("x", 0).attr("y", 12).text("Class " + p.code);
-            // Description: one line on desktop; on phones, split at the comma nearest the middle.
             const sub = g.append("text").attr("class", "panel-sub").attr("x", 0).attr("y", 26);
             let parts = [p.desc];
             if (isMobile && p.desc.length > 22 && p.desc.includes(", ")) {
@@ -365,8 +363,6 @@
                 .attr("text-anchor", "middle")
                 .text((d, k) => (isMobile && (k === 1 || k === 3)) ? "" : d);
 
-            // One smooth curve per class (monotone: never overshoots the real values). Drawn twice and
-            // clipped by x range: solid where both ends of a segment have MIN_SOLID+ buildings, dashed elsewhere.
             const curve = d3.line().x(d => x(d.band)).y(d => y(d.pct)).curve(d3.curveMonotoneX);
             const runs = { solid: [], thin: [] };
             for (let k = 1; k < p.values.length; k++) {

@@ -334,7 +334,6 @@
     let rows = null, fit = null;
     const radius = d3.scaleSqrt().domain([0, 2500]).range([0, 11]);
 
-    // Size legend: three reference circles
     (function () {
         const g = d3.select("#size-legend");
         [{ n: 50, x: 4 }, { n: 500, x: 17 }, { n: 2000, x: 38 }].forEach(function (d) {
@@ -407,7 +406,7 @@
         const innerH = height - margin.top - margin.bottom;
 
         const pts = rows.filter(r => r[measure].count > 0 && r[measure].pct != null)
-            .sort((a, b) => b[measure].count - a[measure].count);   // big circles underneath
+            .sort((a, b) => b[measure].count - a[measure].count);
         d3.select("#clipped-legend").style("display", pts.some(r => r[measure].pct > m.yMax) ? null : "none");
 
         svg.attr("width", width)
@@ -422,7 +421,6 @@
         svg.selectAll("*").remove();
         const g = svg.append("g").attr("transform", "translate(" + margin.left + "," + margin.top + ")");
 
-        // y grid + labels
         g.selectAll(".grid-line")
             .data(m.yTicks)
             .enter()
@@ -446,7 +444,6 @@
             .attr("y", -12)
             .text(m.yTitle);
 
-        // x axis
         g.append("line")
             .attr("class", "axis-line")
             .attr("x1", 0).attr("x2", innerW)
@@ -467,7 +464,6 @@
             .attr("text-anchor", "middle")
             .text("Median household income (log scale)");
 
-        // dots
         const hover = g.append("circle").attr("class", "dot-hover").style("display", "none");
         const dots = g.insert("g", ".dot-hover")
             .selectAll("circle")
@@ -500,7 +496,6 @@
             dots.attr("opacity", 0).transition().duration(400).attr("opacity", 1);
         }
 
-        // fitted trend (income-only fractional logit, weighted by building count)
         const line = d3.line()
             .x(d => x(Math.min(d.income, 250000)))
             .y(d => y(d.pct))

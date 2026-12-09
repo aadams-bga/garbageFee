@@ -195,7 +195,6 @@
 
 <script>
 (function () {
-    // Residential building groups shown on the chart (vacant land, garages, commercial and exempt property are in the CSV only).
     const SHOW = [
         "Other single-family houses", "2-4 unit buildings", "Newer two-story houses",
         "Rowhouses and townhomes", "Mixed-use buildings",
@@ -306,7 +305,6 @@
             .attr("x", 0).attr("y", labelH)
             .attr("width", innerW).attr("height", barH);
 
-        // Grid lines only behind each bar, so they never cross the text labels.
         row.selectAll(".grid-line")
             .data(ticks.slice(1))
             .enter()

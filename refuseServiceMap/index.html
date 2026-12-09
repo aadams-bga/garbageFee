@@ -242,10 +242,8 @@
 
 <script>
 (function () {
-    // Continuous blue ramp ending on Illinois Answers brand navy (#003282).
     const RAMP = d3.interpolateRgbBasis(["#E5ECF6", "#BACDE8", "#86A7D3", "#527FBA", "#22559B", "#003282"]);
 
-    // Each measure has its own top of scale: tracts above it get the darkest color (about 5% of tracts in each).
     const MEASURES = {
         all: {
             button: "All residences",
@@ -307,7 +305,6 @@
 
     let tractPaths = null, hoverPath = null;
 
-    // Toggle buttons
     const toggle = d3.select("#measure-toggle");
     toggle.selectAll("button")
         .data(Object.keys(MEASURES))
@@ -366,7 +363,6 @@
     function fillFor(d) {
         const row = lookup.get(d.properties.GEOID);
         const v = row && row[measure];
-        // Every tract with at least one building in the active measure is shaded; zero-building tracts are left blank.
         return (!v || v.pct == null) ? BLANK : colorFor(measure)(v.pct);
     }
 
@@ -460,7 +456,6 @@
             .attr("dy", (d, i) => i === 0 ? 0 : 14)
             .text(d => d);
 
-        // Airports, parks and other areas with no tract in the data are left blank inside the city outline.
 
         hoverPath = svg.append("path").attr("class", "map-hover");
 
