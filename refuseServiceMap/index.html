@@ -143,8 +143,7 @@
     }
 
     .tract {
-        stroke: #FFFFFF;
-        stroke-width: 0.35px;
+        stroke-width: 0.5px;
         stroke-linejoin: round;
     }
     .city-outline {
@@ -322,7 +321,7 @@
             const width = container.node().getBoundingClientRect().width;
             renderLegend(width, width < 500);
             if (tractPaths) {
-                tractPaths.transition().duration(450).attr("fill", fillFor);
+                tractPaths.transition().duration(450).attr("fill", fillFor).attr("stroke", fillFor);
             }
         });
 
@@ -467,20 +466,22 @@
             .attr("class", "tract")
             .attr("d", path)
             .attr("fill", fillFor)
+            .attr("stroke", fillFor)
             .on("mouseenter mousemove", function (event, d) {
                 const row = lookup.get(d.properties.GEOID);
                 if (!row) return;
                 const v = row[measure];
+                if (v.count === 0) {
+                    hoverPath.attr("d", null);
+                    tooltip.style("display", "none");
+                    return;
+                }
                 hoverPath.attr("d", path(d));
                 const noun = MEASURES[measure].noun;
                 let html = '<div class="tooltip-header">' + esc(row.community) + "</div>";
-                if (v.count === 0) {
-                    html += '<div class="tooltip-text">There are no ' + noun + " here.</div>";
-                } else {
-                    const share = v.pct > 0 && v.pct < 1 ? "Less than 1%" : pctText(v.pct);
-                    html += '<div class="tooltip-text">' + share + " of " + noun
-                        + " here do not appear on the city\u2019s trash pickup list.</div>";
-                }
+                const share = v.pct > 0 && v.pct < 1 ? "Less than 1%" : pctText(v.pct);
+                html += '<div class="tooltip-text">' + share + " of " + noun
+                    + " here do not appear on the city\u2019s trash pickup list.</div>";
                 tooltip.style("display", "block").html(html);
                 placeTooltip(event, width, height);
             })

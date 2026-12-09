@@ -157,6 +157,7 @@
     #chart-tooltip .tooltip-name { color: #574F54; }
     #chart-tooltip .tooltip-value { font-weight: 700; margin-left: auto; padding-left: 10px; }
     #chart-tooltip .tooltip-count { color: #6E656A; font-size: 11px; padding-left: 14px; }
+    #chart-tooltip .tooltip-text { white-space: normal; margin-top: 2px; }
     .value-label {
         font-size: 12.5px;
         font-weight: 700;
@@ -258,18 +259,18 @@
 <script>
 (function () {
     const SERIES = [
-        { key: "Rowhouses and townhomes", label: "Rowhouses and townhomes", short: "Townhomes", color: "#86A7D3" },
-        { key: "Mixed-use buildings", label: "Mixed-use buildings", short: "Mixed-use", color: "#8A817C" },
-        { key: "Two- to four-unit buildings", label: "Two- to four-unit buildings", short: "2-4 units", color: "#D29B1E" },
-        { key: "Single-family homes", label: "Single-family homes", short: "Single-family", color: "#003282" }
+        { key: "Rowhouses and townhomes", label: "Rowhouses and townhomes", noun: "rowhouses and townhomes", short: "Townhomes", color: "#86A7D3" },
+        { key: "Mixed-use buildings", label: "Mixed-use buildings", noun: "mixed-use buildings", short: "Mixed-use", color: "#8A817C" },
+        { key: "Two- to four-unit buildings", label: "Two- to four-unit buildings", noun: "two- to four-unit buildings", short: "2-4 units", color: "#D29B1E" },
+        { key: "Single-family homes", label: "Single-family homes", noun: "single-family homes", short: "Single-family", color: "#003282" }
     ];
     const BAND_SHORT = ["Under $150k", "$150k–250k", "$250k–400k", "$400k–700k", "$700k+"];
 
     const VIEWS = {
-        all: { button: "Include townhomes and mixed-use", keys: SERIES.map(s => s.key) },
-        homes: { button: "Only homes eligible for city pickup", keys: ["Single-family homes", "Two- to four-unit buildings"] }
+        homes: { button: "Eligible homes", keys: ["Single-family homes", "Two- to four-unit buildings"] },
+        all: { button: "Plus townhomes, mixed-use", keys: SERIES.map(s => s.key) }
     };
-    let view = "all";
+    let view = "homes";
 
     function renderLegend() {
         const items = d3.select("#chart-legend").selectAll(".legend-item")
@@ -456,14 +457,14 @@
             .attr("height", innerH)
             .on("mouseenter mousemove", function (event, i) {
                 hoverRule.style("display", null).attr("x1", x(i)).attr("x2", x(i));
-                let html = '<div class="tooltip-header">' + BAND_SHORT[i] + "</div>";
+                let html = '<div class="tooltip-header">Properties worth ' + (i === 0 ? "under $150k" : BAND_SHORT[i]) + "</div>";
                 byGroup.forEach(function (d) {
                     const v = d.values.find(v => v.band === i);
                     if (!v) return;
                     html += '<div class="tooltip-row"><span class="tooltip-swatch" style="background:' + d.series.color + '"></span>'
-                        + '<span class="tooltip-name">' + d.series.label + '</span><span class="tooltip-value">' + v.pct + "%</span></div>"
-                        + '<div class="tooltip-count">' + fmt(v.missing) + " of " + fmt(v.total) + " not on the list</div>";
+                        + "<span>" + v.pct + "% of " + d.series.noun + "</span></div>";
                 });
+                html += '<div class="tooltip-text">do not appear on the city\u2019s trash pickup list.</div>';
                 tooltip.style("display", "block").html(html);
                 placeTooltip(event, width, height);
             })
