@@ -1,0 +1,47 @@
+[
+ {
+  "name": "Rogers Park",
+  "lon": -87.6709,
+  "lat": 42.0105
+ },
+ {
+  "name": "Lincoln Park",
+  "lon": -87.6486,
+  "lat": 41.9219
+ },
+ {
+  "name": "Austin",
+  "lon": -87.758,
+  "lat": 41.8943
+ },
+ {
+  "name": "Loop",
+  "lon": -87.6272,
+  "lat": 41.8789
+ },
+ {
+  "name": "Hyde Park",
+  "lon": -87.5926,
+  "lat": 41.7942
+ },
+ {
+  "name": "South Deering",
+  "lon": -87.5719,
+  "lat": 41.6917
+ },
+ {
+  "name": "Garfield Ridge",
+  "lon": -87.7455,
+  "lat": 41.8033
+ },
+ {
+  "name": "Englewood",
+  "lon": -87.6422,
+  "lat": 41.7754
+ },
+ {
+  "name": "Beverly",
+  "lon": -87.6718,
+  "lat": 41.7171
+ }
+]

@@ -3,7 +3,7 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Lorem ipsum dolor sit amet</title>
+<title>PIN MATCH ONLY: Chicago’s most expensive homes are the most likely to not use the city’s trash pickup service</title>
 
 <script src="https://d3js.org/d3.v7.min.js"></script>
 
@@ -157,6 +157,7 @@
     #chart-tooltip .tooltip-name { color: #574F54; }
     #chart-tooltip .tooltip-value { font-weight: 700; margin-left: auto; padding-left: 10px; }
     #chart-tooltip .tooltip-count { color: #6E656A; font-size: 11px; padding-left: 14px; }
+    #chart-tooltip .tooltip-text { white-space: normal; margin-top: 2px; }
     .value-label {
         font-size: 12.5px;
         font-weight: 700;
@@ -236,21 +237,21 @@
 
 <div id="chart-container-wrapper">
 
-    <h1>Lorem ipsum dolor sit amet consectetur adipiscing</h1>
-    <p class="subtitle">Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.</p>
+    <h1>PIN MATCH ONLY (comparison): Chicago’s most expensive homes are the most likely to not use the city’s trash pickup service</h1>
+    <p class="subtitle">More expensive properties have lower proportions of using city trash pickup services. A property not appearing on the city’s trash pickup list could be because they use private trash services, are unoccupied or because of data collection issues. Among townhomes and mixed-use properties, more expensive properties also tend to refuse city trash services, although not every property in those categories is eligible.</p>
 
     <div id="measure-toggle" role="group" aria-label="Building types shown"></div>
     <div id="chart-legend"></div>
 
     <div id="chart-wrapper" style="position: relative;">
         <div id="chart-container">
-            <svg id="chart-svg" role="img" aria-label="Line chart of the number of Chicago single-family homes, two- to four-unit buildings, rowhouses and townhomes, and mixed-use buildings not on the city's garbage pickup list, by estimated market value."></svg>
+            <svg id="chart-svg" role="img" aria-label="Line chart of the share of Chicago single-family homes, two- to four-unit buildings, rowhouses and townhomes, and mixed-use buildings not on the city's garbage pickup list, by estimated market value."></svg>
         </div>
         <div id="chart-tooltip"></div>
     </div>
 
     <footer class="graph-footer">
-        Chart: Andrew Adams, Illinois Answers Project &middot; Source: Illinois Answers Project analysis of City of Chicago refuse service list and <a href="https://datacatalog.cookcountyil.gov/stories/s/Cook-County-Assessor-Valuation-Data-Release/p2kt-hk36" target="_blank" rel="noopener">Cook County Assessor data</a>; <a href="https://github.com/mansueto-institute/garbage_fee_analysis" target="_blank" rel="noopener">Mansueto Institute for Urban Innovation analysis</a> &middot; <a href="https://cdn.jsdelivr.net/gh/aadams-bga/garbageFee@main/valueBands/valueBands.csv" target="_blank" rel="noopener">Download the data</a>
+        Chart: Andrew Adams, Illinois Answers Project &middot; Source: Illinois Answers Project analysis of City of Chicago refuse service list and <a href="https://datacatalog.cookcountyil.gov/stories/s/Cook-County-Assessor-Valuation-Data-Release/p2kt-hk36" target="_blank" rel="noopener">Cook County Assessor data</a>; <a href="https://github.com/mansueto-institute/garbage_fee_analysis" target="_blank" rel="noopener">Mansueto Institute for Urban Innovation analysis</a> &middot; <a href="https://cdn.jsdelivr.net/gh/aadams-bga/garbageFee@main/valueBandsPinOnly/valueBands.csv" target="_blank" rel="noopener">Download the data</a>
     </footer>
     <img src="https://raw.githubusercontent.com/aadams-bga/images/bffe8cc967881aeed4fbdee8328f4b2e056159b9/iaplogo.svg" class="iap-logo" alt="Illinois Answers Project logo">
 </div>
@@ -258,18 +259,18 @@
 <script>
 (function () {
     const SERIES = [
-        { key: "Rowhouses and townhomes", label: "Rowhouses and townhomes", short: "Townhomes", color: "#86A7D3" },
-        { key: "Mixed-use buildings", label: "Mixed-use buildings", short: "Mixed-use", color: "#8A817C" },
-        { key: "Two- to four-unit buildings", label: "Two- to four-unit buildings", short: "2-4 units", color: "#D29B1E" },
-        { key: "Single-family homes", label: "Single-family homes", short: "Single-family", color: "#003282" }
+        { key: "Rowhouses and townhomes", label: "Rowhouses and townhomes", noun: "rowhouses and townhomes", short: "Townhomes", color: "#86A7D3" },
+        { key: "Mixed-use buildings", label: "Mixed-use buildings", noun: "mixed-use buildings", short: "Mixed-use", color: "#8A817C" },
+        { key: "Two- to four-unit buildings", label: "Two- to four-unit buildings", noun: "two- to four-unit buildings", short: "2-4 units", color: "#D29B1E" },
+        { key: "Single-family homes", label: "Single-family homes", noun: "single-family homes", short: "Single-family", color: "#003282" }
     ];
     const BAND_SHORT = ["Under $150k", "$150k–250k", "$250k–400k", "$400k–700k", "$700k+"];
 
     const VIEWS = {
-        all: { button: "Include townhomes and mixed-use", keys: SERIES.map(s => s.key) },
-        homes: { button: "Only homes eligible for city pickup", keys: ["Single-family homes", "Two- to four-unit buildings"] }
+        homes: { button: "Small residential buildings", keys: ["Single-family homes", "Two- to four-unit buildings"] },
+        all: { button: "Townhomes, mixed-use", keys: ["Rowhouses and townhomes", "Mixed-use buildings"] }
     };
-    let view = "all";
+    let view = "homes";
 
     function renderLegend() {
         const items = d3.select("#chart-legend").selectAll(".legend-item")
@@ -322,12 +323,11 @@
 
     let allGroups = null;
 
-    d3.csv("../valueBands/valueBands.csv", { cache: "no-cache" }).then(function (rows) {
+    d3.csv("valueBands.csv", { cache: "no-cache" }).then(function (rows) {
         const parsed = rows.map(d => ({
             group: d.series,
             band: +d.band_order - 1,
             pct: +d.pct_not_on_list,
-            val: +d.not_on_list,
             missing: +d.not_on_list,
             total: +d.buildings
         }));
@@ -352,7 +352,7 @@
         const isMobile = width < 500;
 
         const height = isMobile ? 340 : 380;
-        const margin = { top: 28, right: isMobile ? 14 : 112, bottom: isMobile ? 62 : 52, left: 42 };
+        const margin = { top: 28, right: isMobile ? 14 : 112, bottom: isMobile ? 62 : 52, left: 34 };
         const innerW = width - margin.left - margin.right;
         const innerH = height - margin.top - margin.bottom;
 
@@ -362,8 +362,8 @@
             .attr("preserveAspectRatio", "xMidYMid meet");
 
         const x = d3.scalePoint().domain(d3.range(BAND_SHORT.length)).range([0, innerW]).padding(0.35);
-        const yRaw = d3.max(byGroup, s => d3.max(s.values, d => d.val));
-        const yStep = yRaw > 2500 ? 1000 : 500;
+        const yRaw = d3.max(byGroup, s => d3.max(s.values, d => d.pct));
+        const yStep = yRaw > 30 ? 10 : 2;
         const yMax = Math.ceil(yRaw / yStep) * yStep;
         const y = d3.scaleLinear().domain([0, yMax]).range([innerH, 0]);
         const g = svg.append("g").attr("transform", "translate(" + margin.left + "," + margin.top + ")");
@@ -385,12 +385,12 @@
             .attr("y", d => y(d))
             .attr("dy", "0.32em")
             .attr("text-anchor", "end")
-            .text(d => fmt(d));
+            .text((d, i) => d + (i === yTicks.length - 1 ? "%" : ""));
         g.append("text")
             .attr("class", "axis-title")
             .attr("x", -margin.left)
             .attr("y", -14)
-            .text("Buildings not on the city’s pickup list");
+            .text("Percentage not using city trash services");
 
         g.append("line")
             .attr("class", "axis-line")
@@ -415,12 +415,12 @@
             .attr("x", innerW / 2)
             .attr("y", innerH + (isMobile ? 52 : 40))
             .attr("text-anchor", "middle")
-            .text("Estimated market value of the building");
+            .text("Estimated property value");
 
         const hoverRule = g.append("line").attr("class", "hover-rule")
             .attr("y1", 0).attr("y2", innerH).style("display", "none");
 
-        const line = d3.line().x(d => x(d.band)).y(d => y(d.val)).curve(d3.curveMonotoneX);
+        const line = d3.line().x(d => x(d.band)).y(d => y(d.pct)).curve(d3.curveMonotoneX);
         const s = g.selectAll(".series").data(byGroup).enter().append("g").attr("class", "series");
         s.append("path")
             .attr("class", "series-line")
@@ -428,7 +428,7 @@
             .attr("d", d => line(d.values));
 
         if (!isMobile) {
-            const ends = byGroup.map(d => ({ y: y(d.values[d.values.length - 1].val), s: d.series }))
+            const ends = byGroup.map(d => ({ y: y(d.values[d.values.length - 1].pct), s: d.series }))
                 .sort((a, b) => a.y - b.y);
             for (let i = 1; i < ends.length; i++) {
                 if (ends[i].y - ends[i - 1].y < 15) ends[i].y = ends[i - 1].y + 15;
@@ -457,14 +457,14 @@
             .attr("height", innerH)
             .on("mouseenter mousemove", function (event, i) {
                 hoverRule.style("display", null).attr("x1", x(i)).attr("x2", x(i));
-                let html = '<div class="tooltip-header">' + BAND_SHORT[i] + "</div>";
+                let html = '<div class="tooltip-header">Properties worth ' + (i === 0 ? "under $150k" : BAND_SHORT[i]) + "</div>";
                 byGroup.forEach(function (d) {
                     const v = d.values.find(v => v.band === i);
                     if (!v) return;
                     html += '<div class="tooltip-row"><span class="tooltip-swatch" style="background:' + d.series.color + '"></span>'
-                        + '<span class="tooltip-name">' + d.series.label + '</span><span class="tooltip-value">' + fmt(v.missing) + "</span></div>"
-                        + '<div class="tooltip-count">' + v.pct + "% of " + fmt(v.total) + " buildings</div>";
+                        + "<span>" + v.pct + "% of " + d.series.noun + "</span></div>";
                 });
+                html += '<div class="tooltip-text">do not appear on the city\u2019s trash pickup list.</div>';
                 tooltip.style("display", "block").html(html);
                 placeTooltip(event, width, height);
             })
@@ -482,7 +482,7 @@
             const h = Math.ceil(document.documentElement.getBoundingClientRect().height);
             if (!h || (!force && Math.abs(h - last) < 2)) return;
             last = h;
-            window.parent.postMessage({ type: "iap-graphic-height", id: "valueBandsCounts", height: h }, "*");
+            window.parent.postMessage({ type: "iap-graphic-height", id: "valueBands", height: h }, "*");
         }
         window.addEventListener("load", send);
         window.addEventListener("resize", send);

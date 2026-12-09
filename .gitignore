@@ -4,4 +4,6 @@
 !/peerCityComparison/
 !/refuseServiceMap/
 !/valueBands/
+!/refuseServiceMapPinOnly/
+!/valueBandsPinOnly/
 .DS_Store
