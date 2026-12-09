@@ -146,13 +146,6 @@
         stroke-width: 0.5px;
         stroke-linejoin: round;
     }
-    .city-outline {
-        fill: none;
-        stroke: #1F161A;
-        stroke-width: 1px;
-        stroke-linejoin: round;
-        pointer-events: none;
-    }
     .map-hover {
         fill: none;
         stroke: #1F161A;
@@ -489,11 +482,6 @@
                 hoverPath.attr("d", null);
                 tooltip.style("display", "none");
             });
-
-        svg.insert("path", ".map-hover")
-            .datum(city)
-            .attr("class", "city-outline")
-            .attr("d", path);
 
         svg.append("g")
             .selectAll("text")
