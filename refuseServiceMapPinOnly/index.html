@@ -239,27 +239,27 @@
     const MEASURES = {
         all: {
             button: "All residences",
-            legend: "Percentage not using city trash services",
+            legend: "Percentage using city trash services",
             none: "No residences",
             noun: "residences",
             count: "residences", missing: "residences_not_on_list",
-            pct: "pct_residences_not_on_list",
-            max: 60, ticks: [0, 15, 30, 45, 60]
+            pct: "pct_residences_on_list",
+            min: 40, max: 100, ticks: [40, 55, 70, 85, 100]
         },
         sf: {
             button: "Single-family homes",
-            legend: "Percentage not using city trash services",
+            legend: "Percentage using city trash services",
             none: "No single-family homes",
             noun: "single-family homes",
             count: "single_family_homes", missing: "single_family_not_on_list",
-            pct: "pct_single_family_not_on_list",
-            max: 25, ticks: [0, 5, 10, 15, 20, 25]
+            pct: "pct_single_family_on_list",
+            min: 75, max: 100, ticks: [75, 80, 85, 90, 95, 100]
         }
     };
     let measure = "all";
 
     function colorFor(m) {
-        return d3.scaleSequential(RAMP).domain([0, MEASURES[m].max]).clamp(true);
+        return d3.scaleSequential(RAMP).domain([MEASURES[m].min, MEASURES[m].max]).clamp(true);
     }
 
     const container = d3.select("#chart-container");
@@ -385,7 +385,7 @@
             .attr("width", barW).attr("height", barH)
             .attr("fill", "url(#legend-gradient)");
 
-        const x = d3.scaleLinear().domain([0, m.max]).range([0, barW]);
+        const x = d3.scaleLinear().domain([m.min, m.max]).range([0, barW]);
         const mid = Math.floor((m.ticks.length - 1) / 2);
         const ticks = isMobile
             ? m.ticks.filter((d, i) => i === 0 || i === mid || i === m.ticks.length - 1)
@@ -399,7 +399,7 @@
             .attr("x", d => x(d))
             .attr("y", top + barH + 13)
             .attr("text-anchor", (d, i) => i === 0 ? "start" : (i === last ? "end" : "middle"))
-            .text((d, i) => i === 0 ? "0%" : (i === last ? d + "%+" : d));
+            .text((d, i) => i === 0 ? "\u2264" + d + "%" : (i === last ? d + "%" : d));
 
         const hx = barW + (isMobile ? 14 : 24);
         legendSvg.append("rect")
@@ -472,9 +472,9 @@
                 hoverPath.attr("d", path(d));
                 const noun = MEASURES[measure].noun;
                 let html = '<div class="tooltip-header">' + esc(row.community) + "</div>";
-                const share = v.pct > 0 && v.pct < 1 ? "Less than 1%" : pctText(v.pct);
+                const share = v.pct > 0 && v.pct < 1 ? "Less than 1%" : (v.pct > 99 && v.pct < 100 ? "More than 99%" : pctText(v.pct));
                 html += '<div class="tooltip-text">' + share + " of " + noun
-                    + " here do not appear on the city\u2019s trash pickup list.</div>";
+                    + " here appear on the city\u2019s trash pickup list.</div>";
                 tooltip.style("display", "block").html(html);
                 placeTooltip(event, width, height);
             })

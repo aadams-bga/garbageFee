@@ -327,7 +327,7 @@
         const parsed = rows.map(d => ({
             group: d.series,
             band: +d.band_order - 1,
-            pct: +d.pct_not_on_list,
+            pct: +d.pct_on_list,
             missing: +d.not_on_list,
             total: +d.buildings
         }));
@@ -362,13 +362,15 @@
             .attr("preserveAspectRatio", "xMidYMid meet");
 
         const x = d3.scalePoint().domain(d3.range(BAND_SHORT.length)).range([0, innerW]).padding(0.35);
-        const yRaw = d3.max(byGroup, s => d3.max(s.values, d => d.pct));
-        const yStep = yRaw > 30 ? 10 : 2;
-        const yMax = Math.ceil(yRaw / yStep) * yStep;
-        const y = d3.scaleLinear().domain([0, yMax]).range([innerH, 0]);
+        const yLow = d3.min(byGroup, s => d3.min(s.values, d => d.pct));
+        const yHigh = d3.max(byGroup, s => d3.max(s.values, d => d.pct));
+        const yStep = 100 - yLow > 30 ? 10 : (100 - yLow > 12 ? 5 : 2);
+        const yMin = Math.floor(yLow / yStep) * yStep;
+        const yMax = Math.min(100, Math.ceil(yHigh / yStep) * yStep);
+        const y = d3.scaleLinear().domain([yMin, yMax]).range([innerH, 0]);
         const g = svg.append("g").attr("transform", "translate(" + margin.left + "," + margin.top + ")");
 
-        const yTicks = d3.range(0, yMax + 0.01, yStep);
+        const yTicks = d3.range(yMin, yMax + 0.01, yStep);
         g.selectAll(".grid-line")
             .data(yTicks)
             .enter()
@@ -390,7 +392,7 @@
             .attr("class", "axis-title")
             .attr("x", -margin.left)
             .attr("y", -14)
-            .text("Percentage not using city trash services");
+            .text("Percentage using city trash services");
 
         g.append("line")
             .attr("class", "axis-line")
@@ -464,7 +466,7 @@
                     html += '<div class="tooltip-row"><span class="tooltip-swatch" style="background:' + d.series.color + '"></span>'
                         + "<span>" + v.pct + "% of " + d.series.noun + "</span></div>";
                 });
-                html += '<div class="tooltip-text">do not appear on the city\u2019s trash pickup list.</div>';
+                html += '<div class="tooltip-text">appear on the city\u2019s trash pickup list.</div>';
                 tooltip.style("display", "block").html(html);
                 placeTooltip(event, width, height);
             })

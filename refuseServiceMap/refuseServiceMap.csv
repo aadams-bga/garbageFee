@@ -1,790 +1,790 @@
-GEOID,tract_name,community_area,residences,residences_not_on_list,pct_residences_not_on_list,too_few_residences,single_family_homes,single_family_not_on_list,pct_single_family_not_on_list,too_few_single_family
-17031010100,Census Tract 101,Rogers Park,235,137,58.3,False,36,1,2.8,False
-17031010201,Census Tract 102.01,Rogers Park,511,218,42.7,False,113,3,2.7,False
-17031010202,Census Tract 102.02,Rogers Park,168,72,42.9,False,58,5,8.6,False
-17031010300,Census Tract 103,Rogers Park,329,154,46.8,False,104,4,3.8,False
-17031010400,Census Tract 104,Rogers Park,183,97,53.0,False,35,1,2.9,False
-17031010501,Census Tract 105.01,Rogers Park,131,90,68.7,False,12,0,0.0,True
-17031010502,Census Tract 105.02,Rogers Park,171,81,47.4,False,22,1,4.5,True
-17031010503,Census Tract 105.03,Rogers Park,198,38,19.2,False,3,0,0.0,True
-17031010600,Census Tract 106,Rogers Park,453,219,48.3,False,129,1,0.8,False
-17031010701,Census Tract 107.01,Rogers Park,455,100,22.0,False,220,8,3.6,False
-17031010702,Census Tract 107.02,Rogers Park,267,134,50.2,False,49,1,2.0,False
-17031020100,Census Tract 201,West Ridge,415,130,31.3,False,72,0,0.0,False
-17031020200,Census Tract 202,West Ridge,1711,175,10.2,False,1410,37,2.6,False
-17031020301,Census Tract 203.01,West Ridge,654,92,14.1,False,563,81,14.4,False
-17031020302,Census Tract 203.02,West Ridge,714,101,14.1,False,478,9,1.9,False
-17031020400,Census Tract 204,West Ridge,543,106,19.5,False,246,4,1.6,False
-17031020500,Census Tract 205,West Ridge,370,122,33.0,False,26,0,0.0,False
-17031020601,Census Tract 206.01,West Ridge,800,125,15.6,False,456,9,2.0,False
-17031020602,Census Tract 206.02,West Ridge,695,50,7.2,False,336,3,0.9,False
-17031020701,Census Tract 207.01,West Ridge,454,34,7.5,False,308,8,2.6,False
-17031020702,Census Tract 207.02,West Ridge,826,123,14.9,False,330,3,0.9,False
-17031020801,Census Tract 208.01,West Ridge,951,73,7.7,False,296,0,0.0,False
-17031020802,Census Tract 208.02,West Ridge,781,108,13.8,False,329,1,0.3,False
-17031020901,Census Tract 209.01,West Ridge,395,111,28.1,False,35,0,0.0,False
-17031020902,Census Tract 209.02,West Ridge,196,91,46.4,False,22,1,4.5,True
-17031030101,Census Tract 301.01,Edgewater,58,47,81.0,False,2,0,0.0,True
-17031030102,Census Tract 301.02,Edgewater,64,58,90.6,False,1,0,0.0,True
-17031030103,Census Tract 301.03,Edgewater,14,14,100.0,True,0,0,,True
-17031030104,Census Tract 301.04,Edgewater,20,19,95.0,True,1,1,100.0,True
-17031030200,Census Tract 302,Edgewater,903,190,21.0,False,434,2,0.5,False
-17031030300,Census Tract 303,Edgewater,399,68,17.0,False,126,3,2.4,False
-17031030400,Census Tract 304,Edgewater,425,84,19.8,False,253,9,3.6,False
-17031030500,Census Tract 305,Edgewater,744,201,27.0,False,169,7,4.1,False
-17031030601,Census Tract 306.01,Edgewater,75,49,65.3,False,4,0,0.0,True
-17031030603,Census Tract 306.03,Edgewater,58,40,69.0,False,0,0,,True
-17031030604,Census Tract 306.04,Edgewater,31,28,90.3,False,2,2,100.0,True
-17031030701,Census Tract 307.01,Edgewater,33,26,78.8,False,1,0,0.0,True
-17031030702,Census Tract 307.02,Edgewater,3,2,66.7,True,0,0,,True
-17031030703,Census Tract 307.03,Edgewater,141,102,72.3,False,4,1,25.0,True
-17031030706,Census Tract 307.06,Edgewater,31,30,96.8,False,0,0,,True
-17031030800,Census Tract 308,Edgewater,753,127,16.9,False,274,3,1.1,False
-17031030900,Census Tract 309,Edgewater,528,86,16.3,False,171,9,5.3,False
-17031031000,Census Tract 310,Uptown,511,166,32.5,False,192,6,3.1,False
-17031031100,Census Tract 311,Uptown,447,168,37.6,False,63,1,1.6,False
-17031031200,Census Tract 312,Uptown,176,106,60.2,False,6,0,0.0,True
-17031031300,Census Tract 313,Uptown,178,96,53.9,False,35,2,5.7,False
-17031031400,Census Tract 314,Uptown,105,60,57.1,False,29,3,10.3,False
-17031031501,Census Tract 315.01,Uptown,87,58,66.7,False,4,0,0.0,True
-17031031502,Census Tract 315.02,Uptown,100,84,84.0,False,1,0,0.0,True
-17031031700,Census Tract 317,Uptown,356,239,67.1,False,53,3,5.7,False
-17031031800,Census Tract 318,Uptown,198,72,36.4,False,62,3,4.8,False
-17031031900,Census Tract 319,Uptown,249,87,34.9,False,108,5,4.6,False
-17031032100,Census Tract 321,Uptown,266,171,64.3,False,52,3,5.8,False
-17031040100,Census Tract 401,Lincoln Square,689,108,15.7,False,420,11,2.6,False
-17031040201,Census Tract 402.01,Lincoln Square,901,194,21.5,False,276,11,4.0,False
-17031040202,Census Tract 402.02,Lincoln Square,676,204,30.2,False,168,1,0.6,False
-17031040300,Census Tract 403,Lincoln Square,674,61,9.1,False,419,21,5.0,False
-17031040401,Census Tract 404.01,Lincoln Square,628,85,13.5,False,318,17,5.3,False
-17031040402,Census Tract 404.02,Lincoln Square,454,148,32.6,False,151,7,4.6,False
-17031040600,Census Tract 406,Lincoln Square,402,85,21.1,False,145,5,3.4,False
-17031040700,Census Tract 407,Lincoln Square,474,84,17.7,False,139,1,0.7,False
-17031040800,Census Tract 408,Lincoln Square,275,39,14.2,False,97,0,0.0,False
-17031040900,Census Tract 409,Lincoln Square,309,70,22.7,False,167,13,7.8,False
-17031050100,Census Tract 501,North Center,412,64,15.5,False,166,3,1.8,False
-17031050200,Census Tract 502,North Center,1061,139,13.1,False,586,38,6.5,False
-17031050300,Census Tract 503,North Center,603,60,10.0,False,356,14,3.9,False
-17031050500,Census Tract 505,North Center,1011,162,16.0,False,472,43,9.1,False
-17031050600,Census Tract 506,North Center,359,94,26.2,False,130,10,7.7,False
-17031050700,Census Tract 507,North Center,279,29,10.4,False,102,6,5.9,False
-17031050800,Census Tract 508,North Center,317,34,10.7,False,167,16,9.6,False
-17031050900,Census Tract 509,North Center,288,36,12.5,False,109,15,13.8,False
-17031051000,Census Tract 510,North Center,277,54,19.5,False,122,16,13.1,False
-17031051100,Census Tract 511,North Center,309,44,14.2,False,151,12,7.9,False
-17031051200,Census Tract 512,North Center,310,47,15.2,False,144,8,5.6,False
-17031051300,Census Tract 513,North Center,632,205,32.4,False,425,127,29.9,False
-17031051400,Census Tract 514,North Center,370,75,20.3,False,193,15,7.8,False
-17031060100,Census Tract 601,Lake View,459,89,19.4,False,219,11,5.0,False
-17031060200,Census Tract 602,Lake View,296,74,25.0,False,149,11,7.4,False
-17031060300,Census Tract 603,Lake View,600,86,14.3,False,300,15,5.0,False
-17031060400,Census Tract 604,Lake View,487,150,30.8,False,173,16,9.2,False
-17031060500,Census Tract 605,Lake View,158,50,31.6,False,61,2,3.3,False
-17031060800,Census Tract 608,Lake View,59,43,72.9,False,1,0,0.0,True
-17031060900,Census Tract 609,Lake View,79,75,94.9,False,0,0,,True
-17031061000,Census Tract 610,Lake View,173,98,56.6,False,8,0,0.0,True
-17031061100,Census Tract 611,Lake View,176,62,35.2,False,19,0,0.0,True
-17031061200,Census Tract 612,Lake View,293,50,17.1,False,96,3,3.1,False
-17031061500,Census Tract 615,Lake View,263,37,14.1,False,56,1,1.8,False
-17031061800,Census Tract 618,Lake View,45,40,88.9,False,0,0,,True
-17031061901,Census Tract 619.01,Lake View,124,98,79.0,False,16,4,25.0,True
-17031061902,Census Tract 619.02,Lake View,53,48,90.6,False,2,0,0.0,True
-17031062000,Census Tract 620,Lake View,218,140,64.2,False,20,1,5.0,True
-17031062100,Census Tract 621,Lake View,316,167,52.8,False,6,1,16.7,True
-17031062200,Census Tract 622,Lake View,383,199,52.0,False,17,3,17.6,True
-17031062300,Census Tract 623,Lake View,311,61,19.6,False,128,8,6.2,False
-17031062400,Census Tract 624,Lake View,244,54,22.1,False,77,5,6.5,False
-17031062500,Census Tract 625,Lake View,197,51,25.9,False,72,4,5.6,False
-17031062600,Census Tract 626,Lake View,471,195,41.4,False,217,45,20.7,False
-17031062700,Census Tract 627,Lake View,503,105,20.9,False,199,13,6.5,False
-17031062800,Census Tract 628,Lake View,605,152,25.1,False,197,19,9.6,False
-17031062900,Census Tract 629,Lake View,577,134,23.2,False,146,4,2.7,False
-17031063000,Census Tract 630,Lake View,255,119,46.7,False,39,0,0.0,False
-17031063100,Census Tract 631,Lake View,163,95,58.3,False,15,1,6.7,True
-17031063200,Census Tract 632,Lake View,162,125,77.2,False,18,2,11.1,True
-17031063301,Census Tract 633.01,Lake View,59,38,64.4,False,7,1,14.3,True
-17031063302,Census Tract 633.02,Lake View,94,66,70.2,False,6,1,16.7,True
-17031063303,Census Tract 633.03,Lake View,6,3,50.0,True,4,1,25.0,True
-17031063400,Census Tract 634,Lake View,179,108,60.3,False,12,2,16.7,True
-17031070101,Census Tract 701.01,Lincoln Park,96,39,40.6,False,29,4,13.8,False
-17031070102,Census Tract 701.02,Lincoln Park,96,72,75.0,False,13,10,76.9,True
-17031070103,Census Tract 701.03,Lincoln Park,77,23,29.9,False,12,0,0.0,True
-17031070200,Census Tract 702,Lincoln Park,453,147,32.5,False,157,24,15.3,False
-17031070300,Census Tract 703,Lincoln Park,446,187,41.9,False,102,3,2.9,False
-17031070400,Census Tract 704,Lincoln Park,473,159,33.6,False,167,5,3.0,False
-17031070500,Census Tract 705,Lincoln Park,513,173,33.7,False,225,21,9.3,False
-17031070600,Census Tract 706,Lincoln Park,634,319,50.3,False,204,19,9.3,False
-17031070700,Census Tract 707,Lincoln Park,520,255,49.0,False,190,50,26.3,False
-17031071000,Census Tract 710,Lincoln Park,395,101,25.6,False,167,9,5.4,False
-17031071100,Census Tract 711,Lincoln Park,524,151,28.8,False,159,12,7.5,False
-17031071200,Census Tract 712,Lincoln Park,283,123,43.5,False,80,7,8.8,False
-17031071300,Census Tract 713,Lincoln Park,526,234,44.5,False,154,14,9.1,False
-17031071400,Census Tract 714,Lincoln Park,157,88,56.1,False,20,2,10.0,True
-17031071500,Census Tract 715,Lincoln Park,444,147,33.1,False,137,11,8.0,False
-17031071600,Census Tract 716,Lincoln Park,321,117,36.4,False,130,13,10.0,False
-17031071700,Census Tract 717,Lincoln Park,259,66,25.5,False,87,9,10.3,False
-17031071800,Census Tract 718,Lincoln Park,430,148,34.4,False,234,45,19.2,False
-17031080100,Census Tract 801,Near North Side,169,73,43.2,False,69,18,26.1,False
-17031080201,Census Tract 802.01,Near North Side,85,39,45.9,False,27,4,14.8,False
-17031080202,Census Tract 802.02,Near North Side,192,135,70.3,False,9,1,11.1,True
-17031080300,Census Tract 803,Near North Side,511,348,68.1,False,100,49,49.0,False
-17031080400,Census Tract 804,Near North Side,305,177,58.0,False,56,2,3.6,False
-17031081000,Census Tract 810,Near North Side,141,108,76.6,False,9,2,22.2,True
-17031081100,Census Tract 811,Near North Side,91,76,83.5,False,4,3,75.0,True
-17031081201,Census Tract 812.01,Near North Side,57,32,56.1,False,13,0,0.0,True
-17031081202,Census Tract 812.02,Near North Side,124,48,38.7,False,27,4,14.8,False
-17031081300,Census Tract 813,Near North Side,27,27,100.0,False,0,0,,True
-17031081401,Census Tract 814.01,Near North Side,16,16,100.0,True,1,1,100.0,True
-17031081402,Census Tract 814.02,Near North Side,16,16,100.0,True,0,0,,True
-17031081403,Census Tract 814.03,Near North Side,110,110,100.0,False,0,0,,True
-17031081500,Census Tract 815,Near North Side,34,33,97.1,False,0,0,,True
-17031081600,Census Tract 816,Near North Side,28,28,100.0,False,0,0,,True
-17031081700,Census Tract 817,Near North Side,120,107,89.2,False,0,0,,True
-17031081800,Census Tract 818,Near North Side,138,97,70.3,False,18,1,5.6,True
-17031081900,Census Tract 819,Near North Side,36,36,100.0,False,0,0,,True
-17031090100,Census Tract 901,Edison Park,1323,37,2.8,False,1285,11,0.9,False
-17031090200,Census Tract 902,Edison Park,1778,156,8.8,False,1578,30,1.9,False
-17031090300,Census Tract 903,Edison Park,490,9,1.8,False,401,4,1.0,False
-17031100100,Census Tract 1001,Norwood Park,1601,66,4.1,False,1146,8,0.7,False
-17031100200,Census Tract 1002,Norwood Park,1888,95,5.0,False,1646,16,1.0,False
-17031100300,Census Tract 1003,Norwood Park,1803,57,3.2,False,1733,26,1.5,False
-17031100400,Census Tract 1004,Norwood Park,1224,32,2.6,False,1195,8,0.7,False
-17031100500,Census Tract 1005,Norwood Park,2091,70,3.3,False,1813,16,0.9,False
-17031100600,Census Tract 1006,Norwood Park,1745,86,4.9,False,1632,32,2.0,False
-17031100700,Census Tract 1007,Norwood Park,1802,11,0.6,False,1791,7,0.4,False
-17031110100,Census Tract 1101,Jefferson Park,1620,119,7.3,False,1276,69,5.4,False
-17031110200,Census Tract 1102,Jefferson Park,669,22,3.3,False,351,2,0.6,False
-17031110300,Census Tract 1103,Jefferson Park,1698,25,1.5,False,1590,9,0.6,False
-17031110400,Census Tract 1104,Jefferson Park,1095,81,7.4,False,665,13,2.0,False
-17031110501,Census Tract 1105.01,Jefferson Park,1307,27,2.1,False,1007,8,0.8,False
-17031110502,Census Tract 1105.02,Jefferson Park,587,97,16.5,False,306,11,3.6,False
-17031120100,Census Tract 1201,Forest Glen,1585,52,3.3,False,1548,39,2.5,False
-17031120200,Census Tract 1202,Forest Glen,1619,50,3.1,False,1518,21,1.4,False
-17031120300,Census Tract 1203,Forest Glen,2381,202,8.5,False,2109,32,1.5,False
-17031120400,Census Tract 1204,Forest Glen,1104,25,2.3,False,933,12,1.3,False
-17031130100,Census Tract 1301,North Park,1123,67,6.0,False,1074,42,3.9,False
-17031130200,Census Tract 1302,North Park,300,4,1.3,False,234,2,0.9,False
-17031130300,Census Tract 1303,North Park,889,78,8.8,False,537,16,3.0,False
-17031140100,Census Tract 1401,Albany Park,247,42,17.0,False,33,0,0.0,False
-17031140200,Census Tract 1402,Albany Park,369,70,19.0,False,144,2,1.4,False
-17031140301,Census Tract 1403.01,Albany Park,244,51,20.9,False,56,0,0.0,False
-17031140302,Census Tract 1403.02,Albany Park,500,60,12.0,False,231,4,1.7,False
-17031140400,Census Tract 1404,Albany Park,1529,62,4.1,False,1191,12,1.0,False
-17031140500,Census Tract 1405,Albany Park,643,33,5.1,False,334,3,0.9,False
-17031140601,Census Tract 1406.01,Albany Park,414,22,5.3,False,249,1,0.4,False
-17031140602,Census Tract 1406.02,Albany Park,483,79,16.4,False,196,4,2.0,False
-17031140701,Census Tract 1407.01,Albany Park,237,53,22.4,False,44,0,0.0,False
-17031140702,Census Tract 1407.02,Albany Park,582,87,14.9,False,170,3,1.8,False
-17031140800,Census Tract 1408,Albany Park,980,111,11.3,False,553,6,1.1,False
-17031150200,Census Tract 1502,Portage Park,1443,110,7.6,False,907,35,3.9,False
-17031150300,Census Tract 1503,Portage Park,1568,110,7.0,False,901,6,0.7,False
-17031150401,Census Tract 1504.01,Portage Park,1134,79,7.0,False,784,7,0.9,False
-17031150402,Census Tract 1504.02,Portage Park,984,30,3.0,False,768,1,0.1,False
-17031150501,Census Tract 1505.01,Portage Park,1037,34,3.3,False,889,8,0.9,False
-17031150502,Census Tract 1505.02,Portage Park,996,69,6.9,False,739,4,0.5,False
-17031150600,Census Tract 1506,Portage Park,1013,33,3.3,False,842,4,0.5,False
-17031150700,Census Tract 1507,Portage Park,1066,28,2.6,False,830,2,0.2,False
-17031150800,Census Tract 1508,Portage Park,1025,36,3.5,False,691,2,0.3,False
-17031151001,Census Tract 1510.01,Portage Park,492,18,3.7,False,245,2,0.8,False
-17031151002,Census Tract 1510.02,Portage Park,742,55,7.4,False,439,6,1.4,False
-17031151100,Census Tract 1511,Portage Park,948,66,7.0,False,518,1,0.2,False
-17031151200,Census Tract 1512,Portage Park,933,21,2.3,False,828,1,0.1,False
-17031160100,Census Tract 1601,Irving Park,497,26,5.2,False,323,1,0.3,False
-17031160200,Census Tract 1602,Irving Park,873,121,13.9,False,641,58,9.0,False
-17031160300,Census Tract 1603,Irving Park,306,132,43.1,False,92,4,4.3,False
-17031160400,Census Tract 1604,Irving Park,892,100,11.2,False,528,9,1.7,False
-17031160501,Census Tract 1605.01,Irving Park,561,60,10.7,False,252,9,3.6,False
-17031160502,Census Tract 1605.02,Irving Park,537,57,10.6,False,247,10,4.0,False
-17031160601,Census Tract 1606.01,Irving Park,454,77,17.0,False,177,5,2.8,False
-17031160602,Census Tract 1606.02,Irving Park,499,89,17.8,False,252,11,4.4,False
-17031160700,Census Tract 1607,Irving Park,1126,138,12.3,False,572,16,2.8,False
-17031160800,Census Tract 1608,Irving Park,924,72,7.8,False,350,6,1.7,False
-17031160900,Census Tract 1609,Irving Park,593,51,8.6,False,418,7,1.7,False
-17031161000,Census Tract 1610,Irving Park,372,39,10.5,False,247,8,3.2,False
-17031161100,Census Tract 1611,Irving Park,549,114,20.8,False,365,41,11.2,False
-17031161200,Census Tract 1612,Irving Park,664,146,22.0,False,364,14,3.8,False
-17031161300,Census Tract 1613,Irving Park,651,70,10.8,False,292,0,0.0,False
-17031170100,Census Tract 1701,Dunning,52,19,36.5,False,24,2,8.3,True
-17031170200,Census Tract 1702,Dunning,1027,18,1.8,False,851,2,0.2,False
-17031170300,Census Tract 1703,Dunning,1434,58,4.0,False,1252,14,1.1,False
-17031170400,Census Tract 1704,Dunning,1233,47,3.8,False,1139,15,1.3,False
-17031170500,Census Tract 1705,Dunning,1627,59,3.6,False,1401,15,1.1,False
-17031170600,Census Tract 1706,Dunning,864,33,3.8,False,825,18,2.2,False
-17031170700,Census Tract 1707,Dunning,958,29,3.0,False,854,6,0.7,False
-17031170800,Census Tract 1708,Dunning,1083,45,4.2,False,992,8,0.8,False
-17031170900,Census Tract 1709,Dunning,462,19,4.1,False,395,1,0.3,False
-17031171000,Census Tract 1710,Dunning,2037,104,5.1,False,1782,12,0.7,False
-17031171100,Census Tract 1711,Dunning,1063,32,3.0,False,946,8,0.8,False
-17031180100,Census Tract 1801,Montclare,1501,82,5.5,False,1242,5,0.4,False
-17031190100,Census Tract 1901,Belmont Cragin,307,14,4.6,False,141,2,1.4,False
-17031190200,Census Tract 1902,Belmont Cragin,966,37,3.8,False,640,1,0.2,False
-17031190300,Census Tract 1903,Belmont Cragin,1014,96,9.5,False,729,4,0.5,False
-17031190401,Census Tract 1904.01,Belmont Cragin,968,48,5.0,False,813,4,0.5,False
-17031190402,Census Tract 1904.02,Belmont Cragin,990,51,5.2,False,684,2,0.3,False
-17031190601,Census Tract 1906.01,Belmont Cragin,706,23,3.3,False,480,5,1.0,False
-17031190602,Census Tract 1906.02,Belmont Cragin,959,23,2.4,False,735,1,0.1,False
-17031190701,Census Tract 1907.01,Belmont Cragin,405,27,6.7,False,183,0,0.0,False
-17031190702,Census Tract 1907.02,Belmont Cragin,615,32,5.2,False,175,0,0.0,False
-17031190800,Census Tract 1908,Belmont Cragin,951,73,7.7,False,575,0,0.0,False
-17031190900,Census Tract 1909,Belmont Cragin,361,28,7.8,False,257,2,0.8,False
-17031191000,Census Tract 1910,Belmont Cragin,412,22,5.3,False,297,4,1.3,False
-17031191100,Census Tract 1911,Belmont Cragin,1049,64,6.1,False,546,6,1.1,False
-17031191200,Census Tract 1912,Belmont Cragin,476,11,2.3,False,133,3,2.3,False
-17031191301,Census Tract 1913.01,Belmont Cragin,802,17,2.1,False,526,2,0.4,False
-17031191302,Census Tract 1913.02,Belmont Cragin,777,36,4.6,False,436,10,2.3,False
-17031200100,Census Tract 2001,Hermosa,752,33,4.4,False,622,1,0.2,False
-17031200200,Census Tract 2002,Hermosa,713,43,6.0,False,307,0,0.0,False
-17031200300,Census Tract 2003,Hermosa,309,17,5.5,False,163,1,0.6,False
-17031200401,Census Tract 2004.01,Hermosa,525,21,4.0,False,299,2,0.7,False
-17031200402,Census Tract 2004.02,Hermosa,581,37,6.4,False,277,2,0.7,False
-17031210100,Census Tract 2101,Avondale,822,220,26.8,False,311,8,2.6,False
-17031210400,Census Tract 2104,Avondale,423,40,9.5,False,152,0,0.0,False
-17031210501,Census Tract 2105.01,Avondale,442,44,10.0,False,42,1,2.4,False
-17031210502,Census Tract 2105.02,Avondale,589,44,7.5,False,86,4,4.7,False
-17031210601,Census Tract 2106.01,Avondale,474,31,6.5,False,201,6,3.0,False
-17031210602,Census Tract 2106.02,Avondale,677,64,9.5,False,203,11,5.4,False
-17031210700,Census Tract 2107,Avondale,687,60,8.7,False,282,4,1.4,False
-17031210800,Census Tract 2108,Avondale,181,29,16.0,False,75,3,4.0,False
-17031210900,Census Tract 2109,Avondale,597,111,18.6,False,257,8,3.1,False
-17031220300,Census Tract 2203,Logan Square,369,65,17.6,False,133,8,6.0,False
-17031220400,Census Tract 2204,Logan Square,514,40,7.8,False,172,3,1.7,False
-17031220500,Census Tract 2205,Logan Square,401,70,17.5,False,101,2,2.0,False
-17031220601,Census Tract 2206.01,Logan Square,274,27,9.9,False,98,0,0.0,False
-17031220602,Census Tract 2206.02,Logan Square,569,79,13.9,False,208,1,0.5,False
-17031220701,Census Tract 2207.01,Logan Square,447,40,8.9,False,128,2,1.6,False
-17031220702,Census Tract 2207.02,Logan Square,545,52,9.5,False,114,1,0.9,False
-17031220901,Census Tract 2209.01,Logan Square,416,31,7.5,False,160,1,0.6,False
-17031220902,Census Tract 2209.02,Logan Square,468,28,6.0,False,135,1,0.7,False
-17031221000,Census Tract 2210,Logan Square,375,53,14.1,False,115,5,4.3,False
-17031221100,Census Tract 2211,Logan Square,568,122,21.5,False,139,6,4.3,False
-17031221200,Census Tract 2212,Logan Square,363,90,24.8,False,106,8,7.5,False
-17031221300,Census Tract 2213,Logan Square,420,145,34.5,False,70,0,0.0,False
-17031221400,Census Tract 2214,Logan Square,533,127,23.8,False,194,18,9.3,False
-17031221500,Census Tract 2215,Logan Square,436,71,16.3,False,143,10,7.0,False
-17031221600,Census Tract 2216,Logan Square,667,141,21.1,False,260,21,8.1,False
-17031222200,Census Tract 2222,Logan Square,449,96,21.4,False,214,16,7.5,False
-17031222500,Census Tract 2225,Logan Square,237,37,15.6,False,71,3,4.2,False
-17031222600,Census Tract 2226,Logan Square,222,50,22.5,False,83,7,8.4,False
-17031222700,Census Tract 2227,Logan Square,250,59,23.6,False,54,2,3.7,False
-17031222800,Census Tract 2228,Logan Square,138,16,11.6,False,54,3,5.6,False
-17031222900,Census Tract 2229,Logan Square,184,8,4.3,False,75,0,0.0,False
-17031230100,Census Tract 2301,Humboldt Park,274,45,16.4,False,118,7,5.9,False
-17031230200,Census Tract 2302,Humboldt Park,280,26,9.3,False,83,5,6.0,False
-17031230300,Census Tract 2303,Humboldt Park,136,16,11.8,False,37,3,8.1,False
-17031230400,Census Tract 2304,Humboldt Park,442,30,6.8,False,248,6,2.4,False
-17031230500,Census Tract 2305,Humboldt Park,403,32,7.9,False,119,0,0.0,False
-17031230600,Census Tract 2306,Humboldt Park,830,84,10.1,False,232,6,2.6,False
-17031230700,Census Tract 2307,Humboldt Park,930,63,6.8,False,370,5,1.4,False
-17031230800,Census Tract 2308,Humboldt Park,255,8,3.1,False,163,0,0.0,False
-17031230900,Census Tract 2309,Humboldt Park,772,70,9.1,False,261,9,3.4,False
-17031231100,Census Tract 2311,Humboldt Park,228,4,1.8,False,121,2,1.7,False
-17031231200,Census Tract 2312,Humboldt Park,949,45,4.7,False,297,3,1.0,False
-17031231500,Census Tract 2315,Humboldt Park,983,75,7.6,False,368,9,2.4,False
-17031240200,Census Tract 2402,West Town,244,54,22.1,False,141,14,9.9,False
-17031240300,Census Tract 2403,West Town,324,81,25.0,False,171,24,14.0,False
-17031240500,Census Tract 2405,West Town,296,137,46.3,False,61,1,1.6,False
-17031240600,Census Tract 2406,West Town,264,67,25.4,False,117,6,5.1,False
-17031240700,Census Tract 2407,West Town,250,49,19.6,False,90,4,4.4,False
-17031240800,Census Tract 2408,West Town,248,45,18.1,False,78,2,2.6,False
-17031240900,Census Tract 2409,West Town,155,44,28.4,False,38,2,5.3,False
-17031241000,Census Tract 2410,West Town,279,84,30.1,False,38,2,5.3,False
-17031241100,Census Tract 2411,West Town,550,175,31.8,False,81,0,0.0,False
-17031241200,Census Tract 2412,West Town,303,57,18.8,False,98,1,1.0,False
-17031241300,Census Tract 2413,West Town,246,80,32.5,False,51,3,5.9,False
-17031241400,Census Tract 2414,West Town,756,276,36.5,False,160,9,5.6,False
-17031241500,Census Tract 2415,West Town,547,208,38.0,False,106,6,5.7,False
-17031241600,Census Tract 2416,West Town,440,264,60.0,False,18,0,0.0,True
-17031242000,Census Tract 2420,West Town,509,243,47.7,False,28,3,10.7,False
-17031242100,Census Tract 2421,West Town,536,307,57.3,False,20,0,0.0,True
-17031242200,Census Tract 2422,West Town,593,249,42.0,False,61,3,4.9,False
-17031242300,Census Tract 2423,West Town,582,168,28.9,False,144,6,4.2,False
-17031242400,Census Tract 2424,West Town,396,149,37.6,False,26,0,0.0,False
-17031242500,Census Tract 2425,West Town,491,182,37.1,False,71,1,1.4,False
-17031242600,Census Tract 2426,West Town,815,289,35.5,False,117,5,4.3,False
-17031242700,Census Tract 2427,West Town,249,50,20.1,False,54,5,9.3,False
-17031242800,Census Tract 2428,West Town,370,42,11.4,False,168,7,4.2,False
-17031242900,Census Tract 2429,West Town,354,86,24.3,False,118,8,6.8,False
-17031243000,Census Tract 2430,West Town,481,95,19.8,False,186,17,9.1,False
-17031243100,Census Tract 2431,West Town,490,71,14.5,False,222,10,4.5,False
-17031243200,Census Tract 2432,West Town,441,121,27.4,False,159,14,8.8,False
-17031243300,Census Tract 2433,West Town,392,175,44.6,False,54,4,7.4,False
-17031243400,Census Tract 2434,West Town,428,180,42.1,False,46,4,8.7,False
-17031243500,Census Tract 2435,West Town,402,255,63.4,False,10,2,20.0,True
-17031250200,Census Tract 2502,Austin,553,16,2.9,False,400,4,1.0,False
-17031250300,Census Tract 2503,Austin,861,126,14.6,False,281,27,9.6,False
-17031250400,Census Tract 2504,Austin,1152,45,3.9,False,455,1,0.2,False
-17031250500,Census Tract 2505,Austin,2175,53,2.4,False,1920,15,0.8,False
-17031250600,Census Tract 2506,Austin,964,17,1.8,False,737,2,0.3,False
-17031250700,Census Tract 2507,Austin,1023,80,7.8,False,403,1,0.2,False
-17031250800,Census Tract 2508,Austin,539,18,3.3,False,343,4,1.2,False
-17031251000,Census Tract 2510,Austin,189,17,9.0,False,92,1,1.1,False
-17031251100,Census Tract 2511,Austin,697,57,8.2,False,258,3,1.2,False
-17031251200,Census Tract 2512,Austin,910,35,3.8,False,671,9,1.3,False
-17031251300,Census Tract 2513,Austin,909,50,5.5,False,415,9,2.2,False
-17031251400,Census Tract 2514,Austin,594,85,14.3,False,311,11,3.5,False
-17031251500,Census Tract 2515,Austin,651,63,9.7,False,360,14,3.9,False
-17031251600,Census Tract 2516,Austin,723,31,4.3,False,333,8,2.4,False
-17031251700,Census Tract 2517,Austin,280,18,6.4,False,163,5,3.1,False
-17031251800,Census Tract 2518,Austin,669,59,8.8,False,115,3,2.6,False
-17031251900,Census Tract 2519,Austin,524,91,17.4,False,267,10,3.7,False
-17031252000,Census Tract 2520,Austin,493,124,25.2,False,194,11,5.7,False
-17031252101,Census Tract 2521.01,Austin,184,28,15.2,False,61,1,1.6,False
-17031252102,Census Tract 2521.02,Austin,936,67,7.2,False,314,6,1.9,False
-17031252201,Census Tract 2522.01,Austin,560,95,17.0,False,136,1,0.7,False
-17031252202,Census Tract 2522.02,Austin,655,54,8.2,False,160,3,1.9,False
-17031260100,Census Tract 2601,West Garfield Park,142,22,15.5,False,38,5,13.2,False
-17031260200,Census Tract 2602,West Garfield Park,169,24,14.2,False,57,0,0.0,False
-17031260300,Census Tract 2603,West Garfield Park,185,22,11.9,False,50,2,4.0,False
-17031260400,Census Tract 2604,West Garfield Park,196,15,7.7,False,38,1,2.6,False
-17031260500,Census Tract 2605,West Garfield Park,311,15,4.8,False,65,2,3.1,False
-17031260600,Census Tract 2606,West Garfield Park,361,19,5.3,False,30,2,6.7,False
-17031260700,Census Tract 2607,West Garfield Park,291,21,7.2,False,46,2,4.3,False
-17031260800,Census Tract 2608,West Garfield Park,300,35,11.7,False,9,3,33.3,True
-17031260900,Census Tract 2609,West Garfield Park,227,15,6.6,False,21,1,4.8,True
-17031261000,Census Tract 2610,West Garfield Park,446,26,5.8,False,181,3,1.7,False
-17031270500,Census Tract 2705,East Garfield Park,137,39,28.5,False,5,0,0.0,True
-17031271200,Census Tract 2712,East Garfield Park,168,24,14.3,False,34,0,0.0,False
-17031271300,Census Tract 2713,East Garfield Park,121,27,22.3,False,10,1,10.0,True
-17031271400,Census Tract 2714,East Garfield Park,167,46,27.5,False,21,2,9.5,True
-17031271500,Census Tract 2715,East Garfield Park,273,155,56.8,False,96,92,95.8,False
-17031271800,Census Tract 2718,East Garfield Park,147,16,10.9,False,23,4,17.4,True
-17031280100,Census Tract 2801,Near West Side,74,68,91.9,False,0,0,,True
-17031280400,Census Tract 2804,Near West Side,10,5,50.0,True,2,1,50.0,True
-17031280800,Census Tract 2808,Near West Side,80,22,27.5,False,22,1,4.5,True
-17031280900,Census Tract 2809,Near West Side,64,27,42.2,False,10,0,0.0,True
-17031281900,Census Tract 2819,Near West Side,22,22,100.0,True,0,0,,True
-17031282700,Census Tract 2827,Near West Side,527,140,26.6,False,145,40,27.6,False
-17031282800,Census Tract 2828,Near West Side,282,50,17.7,False,50,1,2.0,False
-17031283100,Census Tract 2831,Near West Side,254,104,40.9,False,7,0,0.0,True
-17031283200,Census Tract 2832,Near West Side,213,132,62.0,False,1,0,0.0,True
-17031283800,Census Tract 2838,Near West Side,28,21,75.0,False,0,0,,True
-17031290900,Census Tract 2909,North Lawndale,676,58,8.6,False,259,9,3.5,False
-17031291200,Census Tract 2912,North Lawndale,289,48,16.6,False,42,4,9.5,False
-17031291600,Census Tract 2916,North Lawndale,128,24,18.8,False,35,0,0.0,False
-17031292200,Census Tract 2922,North Lawndale,474,25,5.3,False,96,3,3.1,False
-17031292400,Census Tract 2924,North Lawndale,332,29,8.7,False,57,2,3.5,False
-17031292500,Census Tract 2925,North Lawndale,751,34,4.5,False,204,6,2.9,False
-17031300500,Census Tract 3005,South Lawndale,373,16,4.3,False,27,1,3.7,False
-17031300600,Census Tract 3006,South Lawndale,403,24,6.0,False,161,5,3.1,False
-17031300700,Census Tract 3007,South Lawndale,559,36,6.4,False,102,3,2.9,False
-17031300800,Census Tract 3008,South Lawndale,510,59,11.6,False,103,5,4.9,False
-17031300900,Census Tract 3009,South Lawndale,514,55,10.7,False,115,2,1.7,False
-17031301100,Census Tract 3011,South Lawndale,260,26,10.0,False,63,1,1.6,False
-17031301200,Census Tract 3012,South Lawndale,457,43,9.4,False,97,5,5.2,False
-17031301600,Census Tract 3016,South Lawndale,628,26,4.1,False,188,3,1.6,False
-17031301701,Census Tract 3017.01,South Lawndale,563,41,7.3,False,183,1,0.5,False
-17031301702,Census Tract 3017.02,South Lawndale,542,10,1.8,False,164,0,0.0,False
-17031301801,Census Tract 3018.01,South Lawndale,566,15,2.7,False,214,3,1.4,False
-17031301802,Census Tract 3018.02,South Lawndale,460,41,8.9,False,179,3,1.7,False
-17031301803,Census Tract 3018.03,South Lawndale,652,15,2.3,False,234,0,0.0,False
-17031310200,Census Tract 3102,Lower West Side,295,60,20.3,False,59,9,15.3,False
-17031310300,Census Tract 3103,Lower West Side,288,58,20.1,False,62,1,1.6,False
-17031310400,Census Tract 3104,Lower West Side,195,34,17.4,False,35,1,2.9,False
-17031310500,Census Tract 3105,Lower West Side,221,46,20.8,False,23,2,8.7,True
-17031310600,Census Tract 3106,Lower West Side,620,189,30.5,False,68,2,2.9,False
-17031310700,Census Tract 3107,Lower West Side,174,44,25.3,False,13,0,0.0,True
-17031310800,Census Tract 3108,Lower West Side,550,114,20.7,False,69,2,2.9,False
-17031310900,Census Tract 3109,Lower West Side,651,82,12.6,False,130,2,1.5,False
-17031320101,Census Tract 3201.01,Loop,19,19,100.0,True,0,0,,True
-17031320102,Census Tract 3201.02,Loop,17,16,94.1,True,0,0,,True
-17031320400,Census Tract 3204,Loop,24,24,100.0,True,0,0,,True
-17031320600,Census Tract 3206,Loop,51,51,100.0,False,0,0,,True
-17031330101,Census Tract 3301.01,Near South Side,123,117,95.1,False,0,0,,True
-17031330102,Census Tract 3301.02,Near South Side,203,200,98.5,False,0,0,,True
-17031330103,Census Tract 3301.03,Near South Side,389,300,77.1,False,7,4,57.1,True
-17031330200,Census Tract 3302,Near South Side,569,315,55.4,False,109,43,39.4,False
-17031340300,Census Tract 3403,Armour Square,320,42,13.1,False,73,5,6.8,False
-17031340400,Census Tract 3404,Armour Square,218,28,12.8,False,31,1,3.2,False
-17031340500,Census Tract 3405,Armour Square,252,70,27.8,False,40,1,2.5,False
-17031351000,Census Tract 3510,Douglas,95,49,51.6,False,10,1,10.0,True
-17031351100,Census Tract 3511,Douglas,39,19,48.7,False,6,1,16.7,True
-17031351400,Census Tract 3514,Douglas,161,61,37.9,False,14,3,21.4,True
-17031351500,Census Tract 3515,Douglas,22,10,45.5,True,12,0,0.0,True
-17031360200,Census Tract 3602,Oakland,83,54,65.1,False,2,0,0.0,True
-17031380100,Census Tract 3801,Grand Boulevard,326,84,25.8,False,91,8,8.8,False
-17031380200,Census Tract 3802,Grand Boulevard,142,50,35.2,False,43,4,9.3,False
-17031380600,Census Tract 3806,Grand Boulevard,296,107,36.1,False,69,14,20.3,False
-17031381200,Census Tract 3812,Grand Boulevard,203,56,27.6,False,46,4,8.7,False
-17031381400,Census Tract 3814,Grand Boulevard,162,78,48.1,False,24,5,20.8,True
-17031381500,Census Tract 3815,Grand Boulevard,36,24,66.7,False,5,0,0.0,True
-17031381800,Census Tract 3818,Grand Boulevard,119,45,37.8,False,16,0,0.0,True
-17031381900,Census Tract 3819,Grand Boulevard,159,45,28.3,False,38,8,21.1,False
-17031390100,Census Tract 3901,Kenwood,234,76,32.5,False,90,4,4.4,False
-17031390200,Census Tract 3902,Kenwood,363,129,35.5,False,71,5,7.0,False
-17031390300,Census Tract 3903,Kenwood,120,50,41.7,False,10,2,20.0,True
-17031390400,Census Tract 3904,Kenwood,253,127,50.2,False,47,6,12.8,False
-17031390500,Census Tract 3905,Kenwood,175,44,25.1,False,122,13,10.7,False
-17031390600,Census Tract 3906,Kenwood,263,68,25.9,False,128,19,14.8,False
-17031390700,Census Tract 3907,Kenwood,138,89,64.5,False,74,49,66.2,False
-17031400300,Census Tract 4003,Washington Park,124,43,34.7,False,11,2,18.2,True
-17031400400,Census Tract 4004,Washington Park,126,72,57.1,False,10,0,0.0,True
-17031400500,Census Tract 4005,Washington Park,171,59,34.5,False,14,1,7.1,True
-17031400800,Census Tract 4008,Washington Park,120,55,45.8,False,14,1,7.1,True
-17031410100,Census Tract 4101,Hyde Park,56,35,62.5,False,3,1,33.3,True
-17031410200,Census Tract 4102,Hyde Park,70,32,45.7,False,12,1,8.3,True
-17031410500,Census Tract 4105,Hyde Park,240,121,50.4,False,30,16,53.3,False
-17031410600,Census Tract 4106,Hyde Park,244,89,36.5,False,29,0,0.0,False
-17031410700,Census Tract 4107,Hyde Park,209,66,31.6,False,57,0,0.0,False
-17031410800,Census Tract 4108,Hyde Park,172,43,25.0,False,35,0,0.0,False
-17031410900,Census Tract 4109,Hyde Park,136,116,85.3,False,6,2,33.3,True
-17031411000,Census Tract 4110,Hyde Park,69,35,50.7,False,26,0,0.0,False
-17031411100,Census Tract 4111,Hyde Park,304,41,13.5,False,50,0,0.0,False
-17031411200,Census Tract 4112,Hyde Park,256,56,21.9,False,96,3,3.1,False
-17031420100,Census Tract 4201,Woodlawn,32,16,50.0,False,1,0,0.0,True
-17031420200,Census Tract 4202,Woodlawn,118,48,40.7,False,32,2,6.2,False
-17031420300,Census Tract 4203,Woodlawn,176,92,52.3,False,44,16,36.4,False
-17031420400,Census Tract 4204,Woodlawn,89,54,60.7,False,6,2,33.3,True
-17031420500,Census Tract 4205,Woodlawn,228,37,16.2,False,17,1,5.9,True
-17031420600,Census Tract 4206,Woodlawn,258,58,22.5,False,9,0,0.0,True
-17031420700,Census Tract 4207,Woodlawn,755,87,11.5,False,178,12,6.7,False
-17031420800,Census Tract 4208,Woodlawn,372,76,20.4,False,55,1,1.8,False
-17031421200,Census Tract 4212,Woodlawn,318,26,8.2,False,147,5,3.4,False
-17031430101,Census Tract 4301.01,South Shore,270,126,46.7,False,36,4,11.1,False
-17031430102,Census Tract 4301.02,South Shore,69,53,76.8,False,2,0,0.0,True
-17031430200,Census Tract 4302,South Shore,545,152,27.9,False,326,32,9.8,False
-17031430300,Census Tract 4303,South Shore,267,89,33.3,False,44,1,2.3,False
-17031430400,Census Tract 4304,South Shore,589,62,10.5,False,247,5,2.0,False
-17031430500,Census Tract 4305,South Shore,363,98,27.0,False,102,2,2.0,False
-17031430600,Census Tract 4306,South Shore,272,54,19.9,False,199,10,5.0,False
-17031430700,Census Tract 4307,South Shore,132,49,37.1,False,33,3,9.1,False
-17031430800,Census Tract 4308,South Shore,373,47,12.6,False,210,3,1.4,False
-17031430900,Census Tract 4309,South Shore,298,41,13.8,False,196,6,3.1,False
-17031431200,Census Tract 4312,South Shore,953,53,5.6,False,777,8,1.0,False
-17031431301,Census Tract 4313.01,South Shore,432,100,23.1,False,119,6,5.0,False
-17031431302,Census Tract 4313.02,South Shore,397,126,31.7,False,104,1,1.0,False
-17031431400,Census Tract 4314,South Shore,506,161,31.8,False,188,9,4.8,False
-17031440101,Census Tract 4401.01,Chatham,387,160,41.3,False,49,0,0.0,False
-17031440102,Census Tract 4401.02,Chatham,556,164,29.5,False,181,3,1.7,False
-17031440201,Census Tract 4402.01,Chatham,739,157,21.2,False,136,1,0.7,False
-17031440202,Census Tract 4402.02,Chatham,655,37,5.6,False,471,5,1.1,False
-17031440300,Census Tract 4403,Chatham,1459,113,7.7,False,1210,18,1.5,False
-17031440600,Census Tract 4406,Chatham,874,34,3.9,False,759,27,3.6,False
-17031440700,Census Tract 4407,Chatham,540,21,3.9,False,476,8,1.7,False
-17031440800,Census Tract 4408,Chatham,323,72,22.3,False,151,1,0.7,False
-17031440900,Census Tract 4409,Chatham,827,31,3.7,False,625,9,1.4,False
-17031450300,Census Tract 4503,Avalon Park,1189,41,3.4,False,1018,10,1.0,False
-17031460100,Census Tract 4601,South Chicago,781,71,9.1,False,339,6,1.8,False
-17031460200,Census Tract 4602,South Chicago,448,28,6.2,False,124,6,4.8,False
-17031460301,Census Tract 4603.01,South Chicago,739,32,4.3,False,369,10,2.7,False
-17031460302,Census Tract 4603.02,South Chicago,870,66,7.6,False,542,14,2.6,False
-17031460400,Census Tract 4604,South Chicago,925,66,7.1,False,645,14,2.2,False
-17031460500,Census Tract 4605,South Chicago,1702,116,6.8,False,1426,37,2.6,False
-17031460800,Census Tract 4608,South Chicago,590,36,6.1,False,202,7,3.5,False
-17031461000,Census Tract 4610,South Chicago,140,28,20.0,False,24,0,0.0,True
-17031470100,Census Tract 4701,Burnside,823,40,4.9,False,680,18,2.6,False
-17031480100,Census Tract 4801,Calumet Heights,826,25,3.0,False,803,8,1.0,False
-17031480200,Census Tract 4802,Calumet Heights,362,5,1.4,False,154,0,0.0,False
-17031480300,Census Tract 4803,Calumet Heights,432,5,1.2,False,345,3,0.9,False
-17031480400,Census Tract 4804,Calumet Heights,2383,57,2.4,False,2267,43,1.9,False
-17031480500,Census Tract 4805,Calumet Heights,1023,37,3.6,False,888,17,1.9,False
-17031490200,Census Tract 4902,Roseland,1297,48,3.7,False,908,35,3.9,False
-17031490500,Census Tract 4905,Roseland,731,23,3.1,False,650,13,2.0,False
-17031490600,Census Tract 4906,Roseland,588,14,2.4,False,566,12,2.1,False
-17031490700,Census Tract 4907,Roseland,1003,30,3.0,False,963,24,2.5,False
-17031490800,Census Tract 4908,Roseland,1267,26,2.1,False,1134,12,1.1,False
-17031490901,Census Tract 4909.01,Roseland,800,80,10.0,False,485,8,1.6,False
-17031490902,Census Tract 4909.02,Roseland,1559,63,4.0,False,1336,25,1.9,False
-17031491000,Census Tract 4910,Roseland,1357,71,5.2,False,1172,53,4.5,False
-17031491100,Census Tract 4911,Roseland,1528,19,1.2,False,1493,18,1.2,False
-17031491200,Census Tract 4912,Roseland,712,22,3.1,False,664,14,2.1,False
-17031491300,Census Tract 4913,Roseland,659,28,4.2,False,486,12,2.5,False
-17031491400,Census Tract 4914,Roseland,549,67,12.2,False,187,5,2.7,False
-17031500100,Census Tract 5001,Pullman,871,8,0.9,False,843,6,0.7,False
-17031500200,Census Tract 5002,Pullman,546,45,8.2,False,145,2,1.4,False
-17031500300,Census Tract 5003,Pullman,595,22,3.7,False,34,1,2.9,False
-17031510100,Census Tract 5101,South Deering,834,40,4.8,False,621,11,1.8,False
-17031510200,Census Tract 5102,South Deering,1114,11,1.0,False,766,8,1.0,False
-17031510300,Census Tract 5103,South Deering,1964,27,1.4,False,671,4,0.6,False
-17031520100,Census Tract 5201,East Side,402,26,6.5,False,241,8,3.3,False
-17031520200,Census Tract 5202,East Side,679,40,5.9,False,352,10,2.8,False
-17031520300,Census Tract 5203,East Side,1453,43,3.0,False,1204,22,1.8,False
-17031520400,Census Tract 5204,East Side,1040,21,2.0,False,879,8,0.9,False
-17031520500,Census Tract 5205,East Side,1438,28,1.9,False,1365,21,1.5,False
-17031520600,Census Tract 5206,East Side,783,9,1.1,False,673,7,1.0,False
-17031530100,Census Tract 5301,West Pullman,467,44,9.4,False,265,10,3.8,False
-17031530200,Census Tract 5302,West Pullman,1417,65,4.6,False,1087,44,4.0,False
-17031530300,Census Tract 5303,West Pullman,1542,23,1.5,False,1302,16,1.2,False
-17031530400,Census Tract 5304,West Pullman,719,27,3.8,False,695,25,3.6,False
-17031530501,Census Tract 5305.01,West Pullman,1544,75,4.9,False,1305,40,3.1,False
-17031530502,Census Tract 5305.02,West Pullman,586,9,1.5,False,580,8,1.4,False
-17031530503,Census Tract 5305.03,West Pullman,1917,50,2.6,False,1869,37,2.0,False
-17031530600,Census Tract 5306,West Pullman,817,39,4.8,False,703,20,2.8,False
-17031540101,Census Tract 5401.01,Riverdale,159,13,8.2,False,139,7,5.0,False
-17031540102,Census Tract 5401.02,Riverdale,330,7,2.1,False,216,5,2.3,False
-17031550100,Census Tract 5501,Hegewisch,1991,120,6.0,False,1657,69,4.2,False
-17031550200,Census Tract 5502,Hegewisch,1031,20,1.9,False,988,12,1.2,False
-17031560100,Census Tract 5601,Garfield Ridge,274,10,3.6,False,239,8,3.3,False
-17031560200,Census Tract 5602,Garfield Ridge,524,2,0.4,False,518,2,0.4,False
-17031560300,Census Tract 5603,Garfield Ridge,959,18,1.9,False,937,1,0.1,False
-17031560400,Census Tract 5604,Garfield Ridge,446,22,4.9,False,419,0,0.0,False
-17031560700,Census Tract 5607,Garfield Ridge,941,39,4.1,False,746,4,0.5,False
-17031560800,Census Tract 5608,Garfield Ridge,1794,63,3.5,False,1627,18,1.1,False
-17031560900,Census Tract 5609,Garfield Ridge,1897,24,1.3,False,1851,7,0.4,False
-17031561000,Census Tract 5610,Garfield Ridge,1897,42,2.2,False,1813,15,0.8,False
-17031561100,Census Tract 5611,Garfield Ridge,1900,19,1.0,False,1835,13,0.7,False
-17031570100,Census Tract 5701,Archer Heights,256,8,3.1,False,182,0,0.0,False
-17031570200,Census Tract 5702,Archer Heights,486,11,2.3,False,423,3,0.7,False
-17031570300,Census Tract 5703,Archer Heights,1180,31,2.6,False,739,2,0.3,False
-17031570400,Census Tract 5704,Archer Heights,294,25,8.5,False,164,3,1.8,False
-17031570500,Census Tract 5705,Archer Heights,470,15,3.2,False,317,0,0.0,False
-17031580100,Census Tract 5801,Brighton Park,639,115,18.0,False,341,3,0.9,False
-17031580200,Census Tract 5802,Brighton Park,626,20,3.2,False,405,8,2.0,False
-17031580300,Census Tract 5803,Brighton Park,435,11,2.5,False,239,4,1.7,False
-17031580400,Census Tract 5804,Brighton Park,829,29,3.5,False,454,2,0.4,False
-17031580501,Census Tract 5805.01,Brighton Park,764,21,2.7,False,191,2,1.0,False
-17031580502,Census Tract 5805.02,Brighton Park,757,24,3.2,False,230,5,2.2,False
-17031580600,Census Tract 5806,Brighton Park,775,17,2.2,False,242,2,0.8,False
-17031580700,Census Tract 5807,Brighton Park,952,20,2.1,False,449,4,0.9,False
-17031580800,Census Tract 5808,Brighton Park,283,7,2.5,False,102,0,0.0,False
-17031590500,Census Tract 5905,McKinley Park,384,61,15.9,False,132,5,3.8,False
-17031590600,Census Tract 5906,McKinley Park,674,36,5.3,False,297,3,1.0,False
-17031590700,Census Tract 5907,McKinley Park,566,44,7.8,False,207,6,2.9,False
-17031600400,Census Tract 6004,Bridgeport,705,100,14.2,False,241,10,4.1,False
-17031600600,Census Tract 6006,Bridgeport,617,40,6.5,False,303,17,5.6,False
-17031600700,Census Tract 6007,Bridgeport,644,75,11.6,False,365,20,5.5,False
-17031600900,Census Tract 6009,Bridgeport,692,114,16.5,False,247,6,2.4,False
-17031610300,Census Tract 6103,New City,570,61,10.7,False,158,2,1.3,False
-17031610400,Census Tract 6104,New City,228,37,16.2,False,41,3,7.3,False
-17031610800,Census Tract 6108,New City,424,17,4.0,False,256,13,5.1,False
-17031611200,Census Tract 6112,New City,368,21,5.7,False,97,1,1.0,False
-17031611300,Census Tract 6113,New City,459,32,7.0,False,146,3,2.1,False
-17031611400,Census Tract 6114,New City,479,23,4.8,False,140,0,0.0,False
-17031611500,Census Tract 6115,New City,482,31,6.4,False,174,2,1.1,False
-17031611600,Census Tract 6116,New City,376,9,2.4,False,217,5,2.3,False
-17031611700,Census Tract 6117,New City,354,17,4.8,False,127,4,3.1,False
-17031611800,Census Tract 6118,New City,415,18,4.3,False,156,4,2.6,False
-17031611900,Census Tract 6119,New City,345,24,7.0,False,119,5,4.2,False
-17031612000,Census Tract 6120,New City,330,8,2.4,False,134,3,2.2,False
-17031612100,Census Tract 6121,New City,277,10,3.6,False,157,4,2.5,False
-17031612200,Census Tract 6122,New City,617,31,5.0,False,255,6,2.4,False
-17031620100,Census Tract 6201,West Elsdon,1069,35,3.3,False,1011,7,0.7,False
-17031620200,Census Tract 6202,West Elsdon,504,22,4.4,False,396,1,0.3,False
-17031620300,Census Tract 6203,West Elsdon,1554,55,3.5,False,1234,8,0.6,False
-17031620400,Census Tract 6204,West Elsdon,1119,30,2.7,False,1003,20,2.0,False
-17031630300,Census Tract 6303,Gage Park,855,32,3.7,False,633,11,1.7,False
-17031630400,Census Tract 6304,Gage Park,1109,27,2.4,False,722,6,0.8,False
-17031630500,Census Tract 6305,Gage Park,946,26,2.7,False,546,12,2.2,False
-17031630600,Census Tract 6306,Gage Park,515,32,6.2,False,266,3,1.1,False
-17031630800,Census Tract 6308,Gage Park,1108,52,4.7,False,924,5,0.5,False
-17031630900,Census Tract 6309,Gage Park,932,29,3.1,False,810,5,0.6,False
-17031640100,Census Tract 6401,Clearing,307,40,13.0,False,181,1,0.6,False
-17031640300,Census Tract 6403,Clearing,1893,42,2.2,False,1722,10,0.6,False
-17031640400,Census Tract 6404,Clearing,1032,35,3.4,False,971,7,0.7,False
-17031640500,Census Tract 6405,Clearing,995,166,16.7,False,796,3,0.4,False
-17031640600,Census Tract 6406,Clearing,951,120,12.6,False,723,4,0.6,False
-17031640700,Census Tract 6407,Clearing,1015,71,7.0,False,511,2,0.4,False
-17031640800,Census Tract 6408,Clearing,431,9,2.1,False,393,0,0.0,False
-17031650100,Census Tract 6501,West Lawn,1006,40,4.0,False,891,9,1.0,False
-17031650200,Census Tract 6502,West Lawn,1557,26,1.7,False,1222,3,0.2,False
-17031650301,Census Tract 6503.01,West Lawn,1364,26,1.9,False,1263,6,0.5,False
-17031650302,Census Tract 6503.02,West Lawn,1006,26,2.6,False,963,10,1.0,False
-17031650400,Census Tract 6504,West Lawn,1559,22,1.4,False,1492,10,0.7,False
-17031650500,Census Tract 6505,West Lawn,924,25,2.7,False,859,12,1.4,False
-17031660301,Census Tract 6603.01,Chicago Lawn,234,22,9.4,False,134,0,0.0,False
-17031660302,Census Tract 6603.02,Chicago Lawn,813,48,5.9,False,595,3,0.5,False
-17031660400,Census Tract 6604,Chicago Lawn,1016,37,3.6,False,867,8,0.9,False
-17031660500,Census Tract 6605,Chicago Lawn,923,46,5.0,False,751,15,2.0,False
-17031660600,Census Tract 6606,Chicago Lawn,1023,101,9.9,False,674,5,0.7,False
-17031660700,Census Tract 6607,Chicago Lawn,537,17,3.2,False,485,6,1.2,False
-17031660800,Census Tract 6608,Chicago Lawn,997,68,6.8,False,647,3,0.5,False
-17031660900,Census Tract 6609,Chicago Lawn,785,71,9.0,False,292,8,2.7,False
-17031661000,Census Tract 6610,Chicago Lawn,1390,37,2.7,False,1067,8,0.7,False
-17031661100,Census Tract 6611,Chicago Lawn,1612,30,1.9,False,1427,5,0.4,False
-17031670100,Census Tract 6701,West Englewood,314,12,3.8,False,136,1,0.7,False
-17031670200,Census Tract 6702,West Englewood,280,14,5.0,False,136,4,2.9,False
-17031670300,Census Tract 6703,West Englewood,282,13,4.6,False,119,3,2.5,False
-17031670400,Census Tract 6704,West Englewood,403,15,3.7,False,253,6,2.4,False
-17031670500,Census Tract 6705,West Englewood,288,14,4.9,False,222,4,1.8,False
-17031670600,Census Tract 6706,West Englewood,359,22,6.1,False,304,15,4.9,False
-17031670700,Census Tract 6707,West Englewood,298,13,4.4,False,214,4,1.9,False
-17031670800,Census Tract 6708,West Englewood,376,22,5.9,False,223,6,2.7,False
-17031670900,Census Tract 6709,West Englewood,342,19,5.6,False,196,9,4.6,False
-17031671100,Census Tract 6711,West Englewood,257,15,5.8,False,149,6,4.0,False
-17031671200,Census Tract 6712,West Englewood,234,13,5.6,False,124,2,1.6,False
-17031671300,Census Tract 6713,West Englewood,551,22,4.0,False,429,14,3.3,False
-17031671400,Census Tract 6714,West Englewood,464,16,3.4,False,414,9,2.2,False
-17031671500,Census Tract 6715,West Englewood,737,30,4.1,False,554,15,2.7,False
-17031671600,Census Tract 6716,West Englewood,452,36,8.0,False,274,8,2.9,False
-17031671800,Census Tract 6718,West Englewood,401,20,5.0,False,353,13,3.7,False
-17031671900,Census Tract 6719,West Englewood,333,7,2.1,False,287,6,2.1,False
-17031672000,Census Tract 6720,West Englewood,1129,17,1.5,False,1078,13,1.2,False
-17031680500,Census Tract 6805,Englewood,299,20,6.7,False,112,5,4.5,False
-17031680600,Census Tract 6806,Englewood,269,26,9.7,False,102,6,5.9,False
-17031680900,Census Tract 6809,Englewood,383,99,25.8,False,160,7,4.4,False
-17031681000,Census Tract 6810,Englewood,629,45,7.2,False,220,9,4.1,False
-17031681100,Census Tract 6811,Englewood,660,47,7.1,False,278,8,2.9,False
-17031681200,Census Tract 6812,Englewood,435,66,15.2,False,182,8,4.4,False
-17031681300,Census Tract 6813,Englewood,422,42,10.0,False,114,2,1.8,False
-17031681400,Census Tract 6814,Englewood,801,38,4.7,False,608,20,3.3,False
-17031690300,Census Tract 6903,Greater Grand Crossing,186,37,19.9,False,75,1,1.3,False
-17031690400,Census Tract 6904,Greater Grand Crossing,683,68,10.0,False,295,5,1.7,False
-17031690500,Census Tract 6905,Greater Grand Crossing,193,19,9.8,False,71,2,2.8,False
-17031690900,Census Tract 6909,Greater Grand Crossing,903,87,9.6,False,307,10,3.3,False
-17031691000,Census Tract 6910,Greater Grand Crossing,640,43,6.7,False,358,2,0.6,False
-17031691100,Census Tract 6911,Greater Grand Crossing,510,58,11.4,False,184,8,4.3,False
-17031691200,Census Tract 6912,Greater Grand Crossing,468,51,10.9,False,228,7,3.1,False
-17031691300,Census Tract 6913,Greater Grand Crossing,691,40,5.8,False,588,9,1.5,False
-17031691400,Census Tract 6914,Greater Grand Crossing,1018,60,5.9,False,758,9,1.2,False
-17031691500,Census Tract 6915,Greater Grand Crossing,401,33,8.2,False,242,9,3.7,False
-17031700100,Census Tract 7001,Ashburn,944,24,2.5,False,903,2,0.2,False
-17031700200,Census Tract 7002,Ashburn,1695,14,0.8,False,1665,2,0.1,False
-17031700301,Census Tract 7003.01,Ashburn,1640,7,0.4,False,1622,2,0.1,False
-17031700302,Census Tract 7003.02,Ashburn,1657,16,1.0,False,1603,0,0.0,False
-17031700401,Census Tract 7004.01,Ashburn,1812,57,3.1,False,1721,22,1.3,False
-17031700402,Census Tract 7004.02,Ashburn,1280,28,2.2,False,1264,23,1.8,False
-17031700501,Census Tract 7005.01,Ashburn,2325,54,2.3,False,2229,13,0.6,False
-17031700502,Census Tract 7005.02,Ashburn,960,13,1.4,False,946,3,0.3,False
-17031710100,Census Tract 7101,Auburn Gresham,192,26,13.5,False,70,5,7.1,False
-17031710200,Census Tract 7102,Auburn Gresham,788,68,8.6,False,419,5,1.2,False
-17031710300,Census Tract 7103,Auburn Gresham,250,22,8.8,False,165,3,1.8,False
-17031710400,Census Tract 7104,Auburn Gresham,1469,37,2.5,False,1239,3,0.2,False
-17031710500,Census Tract 7105,Auburn Gresham,787,82,10.4,False,496,11,2.2,False
-17031710600,Census Tract 7106,Auburn Gresham,320,26,8.1,False,185,1,0.5,False
-17031710700,Census Tract 7107,Auburn Gresham,657,60,9.1,False,389,0,0.0,False
-17031710800,Census Tract 7108,Auburn Gresham,1016,58,5.7,False,346,5,1.4,False
-17031710900,Census Tract 7109,Auburn Gresham,524,38,7.3,False,404,11,2.7,False
-17031711000,Census Tract 7110,Auburn Gresham,870,51,5.9,False,657,10,1.5,False
-17031711100,Census Tract 7111,Auburn Gresham,737,46,6.2,False,629,8,1.3,False
-17031711200,Census Tract 7112,Auburn Gresham,1578,66,4.2,False,1396,24,1.7,False
-17031711300,Census Tract 7113,Auburn Gresham,455,40,8.8,False,394,14,3.6,False
-17031711400,Census Tract 7114,Auburn Gresham,735,20,2.7,False,637,8,1.3,False
-17031711500,Census Tract 7115,Auburn Gresham,842,13,1.5,False,792,10,1.3,False
-17031720100,Census Tract 7201,Beverly,1297,56,4.3,False,1263,45,3.6,False
-17031720200,Census Tract 7202,Beverly,1309,64,4.9,False,1213,18,1.5,False
-17031720300,Census Tract 7203,Beverly,1375,34,2.5,False,1338,23,1.7,False
-17031720400,Census Tract 7204,Beverly,743,9,1.2,False,731,1,0.1,False
-17031720500,Census Tract 7205,Beverly,731,38,5.2,False,675,7,1.0,False
-17031720600,Census Tract 7206,Beverly,599,17,2.8,False,552,12,2.2,False
-17031720700,Census Tract 7207,Beverly,800,81,10.1,False,697,8,1.1,False
-17031730100,Census Tract 7301,Washington Heights,959,13,1.4,False,952,12,1.3,False
-17031730201,Census Tract 7302.01,Washington Heights,1307,115,8.8,False,962,6,0.6,False
-17031730202,Census Tract 7302.02,Washington Heights,1007,27,2.7,False,925,16,1.7,False
-17031730300,Census Tract 7303,Washington Heights,338,14,4.1,False,325,3,0.9,False
-17031730400,Census Tract 7304,Washington Heights,1265,20,1.6,False,1194,9,0.8,False
-17031730500,Census Tract 7305,Washington Heights,1646,43,2.6,False,1600,34,2.1,False
-17031730600,Census Tract 7306,Washington Heights,1150,28,2.4,False,1076,18,1.7,False
-17031730700,Census Tract 7307,Washington Heights,870,50,5.7,False,841,49,5.8,False
-17031740100,Census Tract 7401,Mount Greenwood,1341,110,8.2,False,1295,80,6.2,False
-17031740200,Census Tract 7402,Mount Greenwood,1942,30,1.5,False,1932,24,1.2,False
-17031740300,Census Tract 7403,Mount Greenwood,1692,34,2.0,False,1652,20,1.2,False
-17031740400,Census Tract 7404,Mount Greenwood,1540,43,2.8,False,1509,33,2.2,False
-17031750100,Census Tract 7501,Morgan Park,1327,39,2.9,False,1226,27,2.2,False
-17031750200,Census Tract 7502,Morgan Park,903,47,5.2,False,841,22,2.6,False
-17031750300,Census Tract 7503,Morgan Park,834,44,5.3,False,752,13,1.7,False
-17031750400,Census Tract 7504,Morgan Park,1121,53,4.7,False,1065,23,2.2,False
-17031750500,Census Tract 7505,Morgan Park,1578,105,6.7,False,1443,35,2.4,False
-17031750600,Census Tract 7506,Morgan Park,1392,54,3.9,False,1226,42,3.4,False
-17031760801,Census Tract 7608.01,O'Hare,114,105,92.1,False,0,0,,True
-17031760802,Census Tract 7608.02,O'Hare,690,11,1.6,False,613,8,1.3,False
-17031760803,Census Tract 7608.03,O'Hare,466,202,43.3,False,95,0,0.0,False
-17031770902,Census Tract 7709.02,O'Hare,9,9,100.0,True,0,0,,True
-17031810400,Census Tract 8104,Norwood Park,72,8,11.1,False,71,7,9.9,False
-17031823304,Census Tract 8233.04,Morgan Park,1,0,0.0,True,0,0,,True
-17031830500,Census Tract 8305,South Lawndale,783,7,0.9,False,568,2,0.4,False
-17031830600,Census Tract 8306,Rogers Park,418,114,27.3,False,138,1,0.7,False
-17031830700,Census Tract 8307,Uptown,169,127,75.1,False,11,1,9.1,True
-17031830800,Census Tract 8308,Lincoln Square,198,87,43.9,False,64,1,1.6,False
-17031830900,Census Tract 8309,Logan Square,526,155,29.5,False,174,16,9.2,False
-17031831000,Census Tract 8310,Logan Square,492,170,34.6,False,211,19,9.0,False
-17031831100,Census Tract 8311,Avondale,1195,167,14.0,False,315,5,1.6,False
-17031831200,Census Tract 8312,Hermosa,692,32,4.6,False,273,1,0.4,False
-17031831300,Census Tract 8313,Austin,216,7,3.2,False,137,0,0.0,False
-17031831400,Census Tract 8314,Austin,520,38,7.3,False,281,8,2.8,False
-17031831500,Census Tract 8315,Belmont Cragin,765,47,6.1,False,606,2,0.3,False
-17031831600,Census Tract 8316,Montclare,1350,82,6.1,False,1051,10,1.0,False
-17031831700,Census Tract 8317,Portage Park,516,78,15.1,False,378,27,7.1,False
-17031831800,Census Tract 8318,North Park,950,72,7.6,False,558,2,0.4,False
-17031831900,Census Tract 8319,Lake View,452,135,29.9,False,157,9,5.7,False
-17031832000,Census Tract 8320,Lake View,204,110,53.9,False,5,0,0.0,True
-17031832100,Census Tract 8321,Lake View,240,111,46.2,False,5,0,0.0,True
-17031832200,Census Tract 8322,Logan Square,682,166,24.3,False,245,19,7.8,False
-17031832300,Census Tract 8323,Logan Square,419,140,33.4,False,175,19,10.9,False
-17031832400,Census Tract 8324,Logan Square,616,209,33.9,False,188,17,9.0,False
-17031832500,Census Tract 8325,Lincoln Park,534,135,25.3,False,239,24,10.0,False
-17031832600,Census Tract 8326,Lincoln Park,767,223,29.1,False,265,29,10.9,False
-17031832900,Census Tract 8329,Near West Side,354,159,44.9,False,31,1,3.2,False
-17031833000,Census Tract 8330,Near West Side,268,229,85.4,False,5,0,0.0,True
-17031833100,Census Tract 8331,Near West Side,518,343,66.2,False,20,3,15.0,True
-17031833300,Census Tract 8333,Near West Side,460,255,55.4,False,33,4,12.1,False
-17031833900,Census Tract 8339,South Chicago,340,45,13.2,False,96,3,3.1,False
-17031834000,Census Tract 8340,Roseland,380,41,10.8,False,308,11,3.6,False
-17031834200,Census Tract 8342,South Shore,998,86,8.6,False,435,6,1.4,False
-17031834300,Census Tract 8343,Avalon Park,2253,214,9.5,False,1964,105,5.3,False
-17031834400,Census Tract 8344,Woodlawn,538,147,27.3,False,161,6,3.7,False
-17031834500,Census Tract 8345,Washington Park,155,42,27.1,False,40,3,7.5,False
-17031834600,Census Tract 8346,Englewood,553,63,11.4,False,248,14,5.6,False
-17031834700,Census Tract 8347,Englewood,396,34,8.6,False,133,2,1.5,False
-17031834800,Census Tract 8348,Englewood,379,25,6.6,False,139,2,1.4,False
-17031834900,Census Tract 8349,West Englewood,394,37,9.4,False,236,10,4.2,False
-17031835000,Census Tract 8350,Chicago Lawn,995,73,7.3,False,570,6,1.1,False
-17031835100,Census Tract 8351,Gage Park,954,24,2.5,False,720,3,0.4,False
-17031835200,Census Tract 8352,Garfield Ridge,464,29,6.2,False,398,2,0.5,False
-17031835500,Census Tract 8355,Fuller Park,365,38,10.4,False,123,10,8.1,False
-17031835600,Census Tract 8356,Fuller Park,227,12,5.3,False,111,3,2.7,False
-17031835800,Census Tract 8358,Grand Boulevard,242,115,47.5,False,55,4,7.3,False
-17031836000,Census Tract 8360,Grand Boulevard,419,119,28.4,False,139,16,11.5,False
-17031836100,Census Tract 8361,Washington Park,169,80,47.3,False,18,1,5.6,True
-17031836200,Census Tract 8362,Hyde Park,30,8,26.7,False,15,0,0.0,True
-17031836300,Census Tract 8363,Hyde Park,98,53,54.1,False,16,4,25.0,True
-17031836400,Census Tract 8364,Oakland,369,104,28.2,False,141,9,6.4,False
-17031836500,Census Tract 8365,Oakland,125,73,58.4,False,23,2,8.7,True
-17031836600,Census Tract 8366,Humboldt Park,465,40,8.6,False,223,6,2.7,False
-17031836700,Census Tract 8367,Humboldt Park,374,67,17.9,False,98,3,3.1,False
-17031836800,Census Tract 8368,East Garfield Park,378,59,15.6,False,59,2,3.4,False
-17031836900,Census Tract 8369,East Garfield Park,166,52,31.3,False,20,1,5.0,True
-17031837000,Census Tract 8370,East Garfield Park,344,65,18.9,False,45,0,0.0,False
-17031837100,Census Tract 8371,East Garfield Park,349,31,8.9,False,77,2,2.6,False
-17031837300,Census Tract 8373,East Garfield Park,374,71,19.0,False,60,18,30.0,False
-17031837400,Census Tract 8374,East Garfield Park,370,54,14.6,False,60,1,1.7,False
-17031837800,Census Tract 8378,Near West Side,211,67,31.8,False,56,3,5.4,False
-17031838000,Census Tract 8380,Near West Side,347,160,46.1,False,60,3,5.0,False
-17031838100,Census Tract 8381,Near West Side,56,33,58.9,False,7,1,14.3,True
-17031838200,Census Tract 8382,Near West Side,205,19,9.3,False,28,0,0.0,False
-17031838300,Census Tract 8383,Near North Side,75,69,92.0,False,1,0,0.0,True
-17031838600,Census Tract 8386,North Lawndale,165,59,35.8,False,4,0,0.0,True
-17031838700,Census Tract 8387,North Lawndale,545,82,15.0,False,107,2,1.9,False
-17031838800,Census Tract 8388,South Deering,584,33,5.7,False,448,21,4.7,False
-17031839000,Census Tract 8390,Loop,69,68,98.6,False,0,0,,True
-17031839100,Census Tract 8391,Loop,48,47,97.9,False,0,0,,True
-17031839200,Census Tract 8392,Douglas,112,40,35.7,False,2,0,0.0,True
-17031839500,Census Tract 8395,Douglas,293,38,13.0,False,123,7,5.7,False
-17031839600,Census Tract 8396,Douglas,333,60,18.0,False,90,10,11.1,False
-17031839700,Census Tract 8397,Bridgeport,973,188,19.3,False,472,126,26.7,False
-17031839800,Census Tract 8398,Bridgeport,532,48,9.0,False,184,4,2.2,False
-17031839900,Census Tract 8399,Bridgeport,1099,123,11.2,False,585,12,2.1,False
-17031840000,Census Tract 8400,Bridgeport,775,84,10.8,False,501,32,6.4,False
-17031840100,Census Tract 8401,Bridgeport,506,35,6.9,False,139,3,2.2,False
-17031840200,Census Tract 8402,Bridgeport,562,86,15.3,False,309,13,4.2,False
-17031840300,Census Tract 8403,McKinley Park,957,152,15.9,False,586,12,2.0,False
-17031840400,Census Tract 8404,McKinley Park,771,110,14.3,False,383,4,1.0,False
-17031840700,Census Tract 8407,South Lawndale,482,69,14.3,False,149,5,3.4,False
-17031840800,Census Tract 8408,South Lawndale,447,23,5.1,False,120,2,1.7,False
-17031841000,Census Tract 8410,Near South Side,141,140,99.3,False,0,0,,True
-17031841100,Census Tract 8411,Armour Square,919,312,33.9,False,113,18,15.9,False
-17031841200,Census Tract 8412,Lower West Side,679,77,11.3,False,157,1,0.6,False
-17031841300,Census Tract 8413,Lower West Side,677,103,15.2,False,158,3,1.9,False
-17031841500,Census Tract 8415,North Lawndale,356,82,23.0,False,50,4,8.0,False
-17031841700,Census Tract 8417,South Lawndale,190,35,18.4,False,51,1,2.0,False
-17031841800,Census Tract 8418,Greater Grand Crossing,662,36,5.4,False,395,11,2.8,False
-17031841900,Census Tract 8419,Near West Side,324,290,89.5,False,36,23,63.9,False
-17031842000,Census Tract 8420,Douglas,129,30,23.3,False,45,6,13.3,False
-17031842100,Census Tract 8421,Humboldt Park,1206,26,2.2,False,708,2,0.3,False
-17031842200,Census Tract 8422,Near North Side,191,177,92.7,False,8,0,0.0,True
-17031842300,Census Tract 8423,West Town,503,350,69.6,False,33,2,6.1,False
-17031842400,Census Tract 8424,Chatham,1011,46,4.5,False,829,13,1.6,False
-17031842500,Census Tract 8425,Greater Grand Crossing,141,37,26.2,False,70,1,1.4,False
-17031842600,Census Tract 8426,New City,1037,73,7.0,False,582,33,5.7,False
-17031842800,Census Tract 8428,Brighton Park,1064,30,2.8,False,350,5,1.4,False
-17031842900,Census Tract 8429,Near West Side,97,37,38.1,False,45,2,4.4,False
-17031843000,Census Tract 8430,North Lawndale,340,60,17.6,False,72,2,2.8,False
-17031843100,Census Tract 8431,North Lawndale,242,65,26.9,False,20,2,10.0,True
-17031843200,Census Tract 8432,Lower West Side,413,43,10.4,False,125,4,3.2,False
-17031843300,Census Tract 8433,North Lawndale,172,27,15.7,False,43,4,9.3,False
-17031843400,Census Tract 8434,North Lawndale,287,21,7.3,False,113,0,0.0,False
-17031843500,Census Tract 8435,South Lawndale,159,7,4.4,False,74,1,1.4,False
-17031843600,Census Tract 8436,Grand Boulevard,417,123,29.5,False,112,15,13.4,False
-17031843700,Census Tract 8437,North Center,513,72,14.0,False,303,10,3.3,False
-17031843800,Census Tract 8438,New City,513,19,3.7,False,279,5,1.8,False
-17031843900,Census Tract 8439,Woodlawn,199,75,37.7,False,25,2,8.0,False
-17031844600,Census Tract 8446,Grand Boulevard,115,64,55.7,False,13,3,23.1,True
-17031844700,Census Tract 8447,North Lawndale,394,25,6.3,False,89,6,6.7,False
+GEOID,tract_name,community_area,residences,residences_on_list,pct_residences_on_list,residences_not_on_list,pct_residences_not_on_list,too_few_residences,single_family_homes,single_family_on_list,pct_single_family_on_list,single_family_not_on_list,pct_single_family_not_on_list,too_few_single_family
+17031010100,Census Tract 101,Rogers Park,235,98,41.7,137,58.3,False,36,35,97.2,1,2.8,False
+17031010201,Census Tract 102.01,Rogers Park,511,293,57.3,218,42.7,False,113,110,97.3,3,2.7,False
+17031010202,Census Tract 102.02,Rogers Park,168,96,57.1,72,42.9,False,58,53,91.4,5,8.6,False
+17031010300,Census Tract 103,Rogers Park,329,175,53.2,154,46.8,False,104,100,96.2,4,3.8,False
+17031010400,Census Tract 104,Rogers Park,183,86,47.0,97,53.0,False,35,34,97.1,1,2.9,False
+17031010501,Census Tract 105.01,Rogers Park,131,41,31.3,90,68.7,False,12,12,100.0,0,0.0,True
+17031010502,Census Tract 105.02,Rogers Park,171,90,52.6,81,47.4,False,22,21,95.5,1,4.5,True
+17031010503,Census Tract 105.03,Rogers Park,198,160,80.8,38,19.2,False,3,3,100.0,0,0.0,True
+17031010600,Census Tract 106,Rogers Park,453,234,51.7,219,48.3,False,129,128,99.2,1,0.8,False
+17031010701,Census Tract 107.01,Rogers Park,455,355,78.0,100,22.0,False,220,212,96.4,8,3.6,False
+17031010702,Census Tract 107.02,Rogers Park,267,133,49.8,134,50.2,False,49,48,98.0,1,2.0,False
+17031020100,Census Tract 201,West Ridge,415,285,68.7,130,31.3,False,72,72,100.0,0,0.0,False
+17031020200,Census Tract 202,West Ridge,1711,1536,89.8,175,10.2,False,1410,1373,97.4,37,2.6,False
+17031020301,Census Tract 203.01,West Ridge,654,562,85.9,92,14.1,False,563,482,85.6,81,14.4,False
+17031020302,Census Tract 203.02,West Ridge,714,613,85.9,101,14.1,False,478,469,98.1,9,1.9,False
+17031020400,Census Tract 204,West Ridge,543,437,80.5,106,19.5,False,246,242,98.4,4,1.6,False
+17031020500,Census Tract 205,West Ridge,370,248,67.0,122,33.0,False,26,26,100.0,0,0.0,False
+17031020601,Census Tract 206.01,West Ridge,800,675,84.4,125,15.6,False,456,447,98.0,9,2.0,False
+17031020602,Census Tract 206.02,West Ridge,695,645,92.8,50,7.2,False,336,333,99.1,3,0.9,False
+17031020701,Census Tract 207.01,West Ridge,454,420,92.5,34,7.5,False,308,300,97.4,8,2.6,False
+17031020702,Census Tract 207.02,West Ridge,826,703,85.1,123,14.9,False,330,327,99.1,3,0.9,False
+17031020801,Census Tract 208.01,West Ridge,951,878,92.3,73,7.7,False,296,296,100.0,0,0.0,False
+17031020802,Census Tract 208.02,West Ridge,781,673,86.2,108,13.8,False,329,328,99.7,1,0.3,False
+17031020901,Census Tract 209.01,West Ridge,395,284,71.9,111,28.1,False,35,35,100.0,0,0.0,False
+17031020902,Census Tract 209.02,West Ridge,196,105,53.6,91,46.4,False,22,21,95.5,1,4.5,True
+17031030101,Census Tract 301.01,Edgewater,58,11,19.0,47,81.0,False,2,2,100.0,0,0.0,True
+17031030102,Census Tract 301.02,Edgewater,64,6,9.4,58,90.6,False,1,1,100.0,0,0.0,True
+17031030103,Census Tract 301.03,Edgewater,14,0,0.0,14,100.0,True,0,0,,0,,True
+17031030104,Census Tract 301.04,Edgewater,20,1,5.0,19,95.0,True,1,0,0.0,1,100.0,True
+17031030200,Census Tract 302,Edgewater,903,713,79.0,190,21.0,False,434,432,99.5,2,0.5,False
+17031030300,Census Tract 303,Edgewater,399,331,83.0,68,17.0,False,126,123,97.6,3,2.4,False
+17031030400,Census Tract 304,Edgewater,425,341,80.2,84,19.8,False,253,244,96.4,9,3.6,False
+17031030500,Census Tract 305,Edgewater,744,543,73.0,201,27.0,False,169,162,95.9,7,4.1,False
+17031030601,Census Tract 306.01,Edgewater,75,26,34.7,49,65.3,False,4,4,100.0,0,0.0,True
+17031030603,Census Tract 306.03,Edgewater,58,18,31.0,40,69.0,False,0,0,,0,,True
+17031030604,Census Tract 306.04,Edgewater,31,3,9.7,28,90.3,False,2,0,0.0,2,100.0,True
+17031030701,Census Tract 307.01,Edgewater,33,7,21.2,26,78.8,False,1,1,100.0,0,0.0,True
+17031030702,Census Tract 307.02,Edgewater,3,1,33.3,2,66.7,True,0,0,,0,,True
+17031030703,Census Tract 307.03,Edgewater,141,39,27.7,102,72.3,False,4,3,75.0,1,25.0,True
+17031030706,Census Tract 307.06,Edgewater,31,1,3.2,30,96.8,False,0,0,,0,,True
+17031030800,Census Tract 308,Edgewater,753,626,83.1,127,16.9,False,274,271,98.9,3,1.1,False
+17031030900,Census Tract 309,Edgewater,528,442,83.7,86,16.3,False,171,162,94.7,9,5.3,False
+17031031000,Census Tract 310,Uptown,511,345,67.5,166,32.5,False,192,186,96.9,6,3.1,False
+17031031100,Census Tract 311,Uptown,447,279,62.4,168,37.6,False,63,62,98.4,1,1.6,False
+17031031200,Census Tract 312,Uptown,176,70,39.8,106,60.2,False,6,6,100.0,0,0.0,True
+17031031300,Census Tract 313,Uptown,178,82,46.1,96,53.9,False,35,33,94.3,2,5.7,False
+17031031400,Census Tract 314,Uptown,105,45,42.9,60,57.1,False,29,26,89.7,3,10.3,False
+17031031501,Census Tract 315.01,Uptown,87,29,33.3,58,66.7,False,4,4,100.0,0,0.0,True
+17031031502,Census Tract 315.02,Uptown,100,16,16.0,84,84.0,False,1,1,100.0,0,0.0,True
+17031031700,Census Tract 317,Uptown,356,117,32.9,239,67.1,False,53,50,94.3,3,5.7,False
+17031031800,Census Tract 318,Uptown,198,126,63.6,72,36.4,False,62,59,95.2,3,4.8,False
+17031031900,Census Tract 319,Uptown,249,162,65.1,87,34.9,False,108,103,95.4,5,4.6,False
+17031032100,Census Tract 321,Uptown,266,95,35.7,171,64.3,False,52,49,94.2,3,5.8,False
+17031040100,Census Tract 401,Lincoln Square,689,581,84.3,108,15.7,False,420,409,97.4,11,2.6,False
+17031040201,Census Tract 402.01,Lincoln Square,901,707,78.5,194,21.5,False,276,265,96.0,11,4.0,False
+17031040202,Census Tract 402.02,Lincoln Square,676,472,69.8,204,30.2,False,168,167,99.4,1,0.6,False
+17031040300,Census Tract 403,Lincoln Square,674,613,90.9,61,9.1,False,419,398,95.0,21,5.0,False
+17031040401,Census Tract 404.01,Lincoln Square,628,543,86.5,85,13.5,False,318,301,94.7,17,5.3,False
+17031040402,Census Tract 404.02,Lincoln Square,454,306,67.4,148,32.6,False,151,144,95.4,7,4.6,False
+17031040600,Census Tract 406,Lincoln Square,402,317,78.9,85,21.1,False,145,140,96.6,5,3.4,False
+17031040700,Census Tract 407,Lincoln Square,474,390,82.3,84,17.7,False,139,138,99.3,1,0.7,False
+17031040800,Census Tract 408,Lincoln Square,275,236,85.8,39,14.2,False,97,97,100.0,0,0.0,False
+17031040900,Census Tract 409,Lincoln Square,309,239,77.3,70,22.7,False,167,154,92.2,13,7.8,False
+17031050100,Census Tract 501,North Center,412,348,84.5,64,15.5,False,166,163,98.2,3,1.8,False
+17031050200,Census Tract 502,North Center,1061,922,86.9,139,13.1,False,586,548,93.5,38,6.5,False
+17031050300,Census Tract 503,North Center,603,543,90.0,60,10.0,False,356,342,96.1,14,3.9,False
+17031050500,Census Tract 505,North Center,1011,849,84.0,162,16.0,False,472,429,90.9,43,9.1,False
+17031050600,Census Tract 506,North Center,359,265,73.8,94,26.2,False,130,120,92.3,10,7.7,False
+17031050700,Census Tract 507,North Center,279,250,89.6,29,10.4,False,102,96,94.1,6,5.9,False
+17031050800,Census Tract 508,North Center,317,283,89.3,34,10.7,False,167,151,90.4,16,9.6,False
+17031050900,Census Tract 509,North Center,288,252,87.5,36,12.5,False,109,94,86.2,15,13.8,False
+17031051000,Census Tract 510,North Center,277,223,80.5,54,19.5,False,122,106,86.9,16,13.1,False
+17031051100,Census Tract 511,North Center,309,265,85.8,44,14.2,False,151,139,92.1,12,7.9,False
+17031051200,Census Tract 512,North Center,310,263,84.8,47,15.2,False,144,136,94.4,8,5.6,False
+17031051300,Census Tract 513,North Center,632,427,67.6,205,32.4,False,425,298,70.1,127,29.9,False
+17031051400,Census Tract 514,North Center,370,295,79.7,75,20.3,False,193,178,92.2,15,7.8,False
+17031060100,Census Tract 601,Lake View,459,370,80.6,89,19.4,False,219,208,95.0,11,5.0,False
+17031060200,Census Tract 602,Lake View,296,222,75.0,74,25.0,False,149,138,92.6,11,7.4,False
+17031060300,Census Tract 603,Lake View,600,514,85.7,86,14.3,False,300,285,95.0,15,5.0,False
+17031060400,Census Tract 604,Lake View,487,337,69.2,150,30.8,False,173,157,90.8,16,9.2,False
+17031060500,Census Tract 605,Lake View,158,108,68.4,50,31.6,False,61,59,96.7,2,3.3,False
+17031060800,Census Tract 608,Lake View,59,16,27.1,43,72.9,False,1,1,100.0,0,0.0,True
+17031060900,Census Tract 609,Lake View,79,4,5.1,75,94.9,False,0,0,,0,,True
+17031061000,Census Tract 610,Lake View,173,75,43.4,98,56.6,False,8,8,100.0,0,0.0,True
+17031061100,Census Tract 611,Lake View,176,114,64.8,62,35.2,False,19,19,100.0,0,0.0,True
+17031061200,Census Tract 612,Lake View,293,243,82.9,50,17.1,False,96,93,96.9,3,3.1,False
+17031061500,Census Tract 615,Lake View,263,226,85.9,37,14.1,False,56,55,98.2,1,1.8,False
+17031061800,Census Tract 618,Lake View,45,5,11.1,40,88.9,False,0,0,,0,,True
+17031061901,Census Tract 619.01,Lake View,124,26,21.0,98,79.0,False,16,12,75.0,4,25.0,True
+17031061902,Census Tract 619.02,Lake View,53,5,9.4,48,90.6,False,2,2,100.0,0,0.0,True
+17031062000,Census Tract 620,Lake View,218,78,35.8,140,64.2,False,20,19,95.0,1,5.0,True
+17031062100,Census Tract 621,Lake View,316,149,47.2,167,52.8,False,6,5,83.3,1,16.7,True
+17031062200,Census Tract 622,Lake View,383,184,48.0,199,52.0,False,17,14,82.4,3,17.6,True
+17031062300,Census Tract 623,Lake View,311,250,80.4,61,19.6,False,128,120,93.8,8,6.2,False
+17031062400,Census Tract 624,Lake View,244,190,77.9,54,22.1,False,77,72,93.5,5,6.5,False
+17031062500,Census Tract 625,Lake View,197,146,74.1,51,25.9,False,72,68,94.4,4,5.6,False
+17031062600,Census Tract 626,Lake View,471,276,58.6,195,41.4,False,217,172,79.3,45,20.7,False
+17031062700,Census Tract 627,Lake View,503,398,79.1,105,20.9,False,199,186,93.5,13,6.5,False
+17031062800,Census Tract 628,Lake View,605,453,74.9,152,25.1,False,197,178,90.4,19,9.6,False
+17031062900,Census Tract 629,Lake View,577,443,76.8,134,23.2,False,146,142,97.3,4,2.7,False
+17031063000,Census Tract 630,Lake View,255,136,53.3,119,46.7,False,39,39,100.0,0,0.0,False
+17031063100,Census Tract 631,Lake View,163,68,41.7,95,58.3,False,15,14,93.3,1,6.7,True
+17031063200,Census Tract 632,Lake View,162,37,22.8,125,77.2,False,18,16,88.9,2,11.1,True
+17031063301,Census Tract 633.01,Lake View,59,21,35.6,38,64.4,False,7,6,85.7,1,14.3,True
+17031063302,Census Tract 633.02,Lake View,94,28,29.8,66,70.2,False,6,5,83.3,1,16.7,True
+17031063303,Census Tract 633.03,Lake View,6,3,50.0,3,50.0,True,4,3,75.0,1,25.0,True
+17031063400,Census Tract 634,Lake View,179,71,39.7,108,60.3,False,12,10,83.3,2,16.7,True
+17031070101,Census Tract 701.01,Lincoln Park,96,57,59.4,39,40.6,False,29,25,86.2,4,13.8,False
+17031070102,Census Tract 701.02,Lincoln Park,96,24,25.0,72,75.0,False,13,3,23.1,10,76.9,True
+17031070103,Census Tract 701.03,Lincoln Park,77,54,70.1,23,29.9,False,12,12,100.0,0,0.0,True
+17031070200,Census Tract 702,Lincoln Park,453,306,67.5,147,32.5,False,157,133,84.7,24,15.3,False
+17031070300,Census Tract 703,Lincoln Park,446,259,58.1,187,41.9,False,102,99,97.1,3,2.9,False
+17031070400,Census Tract 704,Lincoln Park,473,314,66.4,159,33.6,False,167,162,97.0,5,3.0,False
+17031070500,Census Tract 705,Lincoln Park,513,340,66.3,173,33.7,False,225,204,90.7,21,9.3,False
+17031070600,Census Tract 706,Lincoln Park,634,315,49.7,319,50.3,False,204,185,90.7,19,9.3,False
+17031070700,Census Tract 707,Lincoln Park,520,265,51.0,255,49.0,False,190,140,73.7,50,26.3,False
+17031071000,Census Tract 710,Lincoln Park,395,294,74.4,101,25.6,False,167,158,94.6,9,5.4,False
+17031071100,Census Tract 711,Lincoln Park,524,373,71.2,151,28.8,False,159,147,92.5,12,7.5,False
+17031071200,Census Tract 712,Lincoln Park,283,160,56.5,123,43.5,False,80,73,91.2,7,8.8,False
+17031071300,Census Tract 713,Lincoln Park,526,292,55.5,234,44.5,False,154,140,90.9,14,9.1,False
+17031071400,Census Tract 714,Lincoln Park,157,69,43.9,88,56.1,False,20,18,90.0,2,10.0,True
+17031071500,Census Tract 715,Lincoln Park,444,297,66.9,147,33.1,False,137,126,92.0,11,8.0,False
+17031071600,Census Tract 716,Lincoln Park,321,204,63.6,117,36.4,False,130,117,90.0,13,10.0,False
+17031071700,Census Tract 717,Lincoln Park,259,193,74.5,66,25.5,False,87,78,89.7,9,10.3,False
+17031071800,Census Tract 718,Lincoln Park,430,282,65.6,148,34.4,False,234,189,80.8,45,19.2,False
+17031080100,Census Tract 801,Near North Side,169,96,56.8,73,43.2,False,69,51,73.9,18,26.1,False
+17031080201,Census Tract 802.01,Near North Side,85,46,54.1,39,45.9,False,27,23,85.2,4,14.8,False
+17031080202,Census Tract 802.02,Near North Side,192,57,29.7,135,70.3,False,9,8,88.9,1,11.1,True
+17031080300,Census Tract 803,Near North Side,511,163,31.9,348,68.1,False,100,51,51.0,49,49.0,False
+17031080400,Census Tract 804,Near North Side,305,128,42.0,177,58.0,False,56,54,96.4,2,3.6,False
+17031081000,Census Tract 810,Near North Side,141,33,23.4,108,76.6,False,9,7,77.8,2,22.2,True
+17031081100,Census Tract 811,Near North Side,91,15,16.5,76,83.5,False,4,1,25.0,3,75.0,True
+17031081201,Census Tract 812.01,Near North Side,57,25,43.9,32,56.1,False,13,13,100.0,0,0.0,True
+17031081202,Census Tract 812.02,Near North Side,124,76,61.3,48,38.7,False,27,23,85.2,4,14.8,False
+17031081300,Census Tract 813,Near North Side,27,0,0.0,27,100.0,False,0,0,,0,,True
+17031081401,Census Tract 814.01,Near North Side,16,0,0.0,16,100.0,True,1,0,0.0,1,100.0,True
+17031081402,Census Tract 814.02,Near North Side,16,0,0.0,16,100.0,True,0,0,,0,,True
+17031081403,Census Tract 814.03,Near North Side,110,0,0.0,110,100.0,False,0,0,,0,,True
+17031081500,Census Tract 815,Near North Side,34,1,2.9,33,97.1,False,0,0,,0,,True
+17031081600,Census Tract 816,Near North Side,28,0,0.0,28,100.0,False,0,0,,0,,True
+17031081700,Census Tract 817,Near North Side,120,13,10.8,107,89.2,False,0,0,,0,,True
+17031081800,Census Tract 818,Near North Side,138,41,29.7,97,70.3,False,18,17,94.4,1,5.6,True
+17031081900,Census Tract 819,Near North Side,36,0,0.0,36,100.0,False,0,0,,0,,True
+17031090100,Census Tract 901,Edison Park,1323,1286,97.2,37,2.8,False,1285,1274,99.1,11,0.9,False
+17031090200,Census Tract 902,Edison Park,1778,1622,91.2,156,8.8,False,1578,1548,98.1,30,1.9,False
+17031090300,Census Tract 903,Edison Park,490,481,98.2,9,1.8,False,401,397,99.0,4,1.0,False
+17031100100,Census Tract 1001,Norwood Park,1601,1535,95.9,66,4.1,False,1146,1138,99.3,8,0.7,False
+17031100200,Census Tract 1002,Norwood Park,1888,1793,95.0,95,5.0,False,1646,1630,99.0,16,1.0,False
+17031100300,Census Tract 1003,Norwood Park,1803,1746,96.8,57,3.2,False,1733,1707,98.5,26,1.5,False
+17031100400,Census Tract 1004,Norwood Park,1224,1192,97.4,32,2.6,False,1195,1187,99.3,8,0.7,False
+17031100500,Census Tract 1005,Norwood Park,2091,2021,96.7,70,3.3,False,1813,1797,99.1,16,0.9,False
+17031100600,Census Tract 1006,Norwood Park,1745,1659,95.1,86,4.9,False,1632,1600,98.0,32,2.0,False
+17031100700,Census Tract 1007,Norwood Park,1802,1791,99.4,11,0.6,False,1791,1784,99.6,7,0.4,False
+17031110100,Census Tract 1101,Jefferson Park,1620,1501,92.7,119,7.3,False,1276,1207,94.6,69,5.4,False
+17031110200,Census Tract 1102,Jefferson Park,669,647,96.7,22,3.3,False,351,349,99.4,2,0.6,False
+17031110300,Census Tract 1103,Jefferson Park,1698,1673,98.5,25,1.5,False,1590,1581,99.4,9,0.6,False
+17031110400,Census Tract 1104,Jefferson Park,1095,1014,92.6,81,7.4,False,665,652,98.0,13,2.0,False
+17031110501,Census Tract 1105.01,Jefferson Park,1307,1280,97.9,27,2.1,False,1007,999,99.2,8,0.8,False
+17031110502,Census Tract 1105.02,Jefferson Park,587,490,83.5,97,16.5,False,306,295,96.4,11,3.6,False
+17031120100,Census Tract 1201,Forest Glen,1585,1533,96.7,52,3.3,False,1548,1509,97.5,39,2.5,False
+17031120200,Census Tract 1202,Forest Glen,1619,1569,96.9,50,3.1,False,1518,1497,98.6,21,1.4,False
+17031120300,Census Tract 1203,Forest Glen,2381,2179,91.5,202,8.5,False,2109,2077,98.5,32,1.5,False
+17031120400,Census Tract 1204,Forest Glen,1104,1079,97.7,25,2.3,False,933,921,98.7,12,1.3,False
+17031130100,Census Tract 1301,North Park,1123,1056,94.0,67,6.0,False,1074,1032,96.1,42,3.9,False
+17031130200,Census Tract 1302,North Park,300,296,98.7,4,1.3,False,234,232,99.1,2,0.9,False
+17031130300,Census Tract 1303,North Park,889,811,91.2,78,8.8,False,537,521,97.0,16,3.0,False
+17031140100,Census Tract 1401,Albany Park,247,205,83.0,42,17.0,False,33,33,100.0,0,0.0,False
+17031140200,Census Tract 1402,Albany Park,369,299,81.0,70,19.0,False,144,142,98.6,2,1.4,False
+17031140301,Census Tract 1403.01,Albany Park,244,193,79.1,51,20.9,False,56,56,100.0,0,0.0,False
+17031140302,Census Tract 1403.02,Albany Park,500,440,88.0,60,12.0,False,231,227,98.3,4,1.7,False
+17031140400,Census Tract 1404,Albany Park,1529,1467,95.9,62,4.1,False,1191,1179,99.0,12,1.0,False
+17031140500,Census Tract 1405,Albany Park,643,610,94.9,33,5.1,False,334,331,99.1,3,0.9,False
+17031140601,Census Tract 1406.01,Albany Park,414,392,94.7,22,5.3,False,249,248,99.6,1,0.4,False
+17031140602,Census Tract 1406.02,Albany Park,483,404,83.6,79,16.4,False,196,192,98.0,4,2.0,False
+17031140701,Census Tract 1407.01,Albany Park,237,184,77.6,53,22.4,False,44,44,100.0,0,0.0,False
+17031140702,Census Tract 1407.02,Albany Park,582,495,85.1,87,14.9,False,170,167,98.2,3,1.8,False
+17031140800,Census Tract 1408,Albany Park,980,869,88.7,111,11.3,False,553,547,98.9,6,1.1,False
+17031150200,Census Tract 1502,Portage Park,1443,1333,92.4,110,7.6,False,907,872,96.1,35,3.9,False
+17031150300,Census Tract 1503,Portage Park,1568,1458,93.0,110,7.0,False,901,895,99.3,6,0.7,False
+17031150401,Census Tract 1504.01,Portage Park,1134,1055,93.0,79,7.0,False,784,777,99.1,7,0.9,False
+17031150402,Census Tract 1504.02,Portage Park,984,954,97.0,30,3.0,False,768,767,99.9,1,0.1,False
+17031150501,Census Tract 1505.01,Portage Park,1037,1003,96.7,34,3.3,False,889,881,99.1,8,0.9,False
+17031150502,Census Tract 1505.02,Portage Park,996,927,93.1,69,6.9,False,739,735,99.5,4,0.5,False
+17031150600,Census Tract 1506,Portage Park,1013,980,96.7,33,3.3,False,842,838,99.5,4,0.5,False
+17031150700,Census Tract 1507,Portage Park,1066,1038,97.4,28,2.6,False,830,828,99.8,2,0.2,False
+17031150800,Census Tract 1508,Portage Park,1025,989,96.5,36,3.5,False,691,689,99.7,2,0.3,False
+17031151001,Census Tract 1510.01,Portage Park,492,474,96.3,18,3.7,False,245,243,99.2,2,0.8,False
+17031151002,Census Tract 1510.02,Portage Park,742,687,92.6,55,7.4,False,439,433,98.6,6,1.4,False
+17031151100,Census Tract 1511,Portage Park,948,882,93.0,66,7.0,False,518,517,99.8,1,0.2,False
+17031151200,Census Tract 1512,Portage Park,933,912,97.7,21,2.3,False,828,827,99.9,1,0.1,False
+17031160100,Census Tract 1601,Irving Park,497,471,94.8,26,5.2,False,323,322,99.7,1,0.3,False
+17031160200,Census Tract 1602,Irving Park,873,752,86.1,121,13.9,False,641,583,91.0,58,9.0,False
+17031160300,Census Tract 1603,Irving Park,306,174,56.9,132,43.1,False,92,88,95.7,4,4.3,False
+17031160400,Census Tract 1604,Irving Park,892,792,88.8,100,11.2,False,528,519,98.3,9,1.7,False
+17031160501,Census Tract 1605.01,Irving Park,561,501,89.3,60,10.7,False,252,243,96.4,9,3.6,False
+17031160502,Census Tract 1605.02,Irving Park,537,480,89.4,57,10.6,False,247,237,96.0,10,4.0,False
+17031160601,Census Tract 1606.01,Irving Park,454,377,83.0,77,17.0,False,177,172,97.2,5,2.8,False
+17031160602,Census Tract 1606.02,Irving Park,499,410,82.2,89,17.8,False,252,241,95.6,11,4.4,False
+17031160700,Census Tract 1607,Irving Park,1126,988,87.7,138,12.3,False,572,556,97.2,16,2.8,False
+17031160800,Census Tract 1608,Irving Park,924,852,92.2,72,7.8,False,350,344,98.3,6,1.7,False
+17031160900,Census Tract 1609,Irving Park,593,542,91.4,51,8.6,False,418,411,98.3,7,1.7,False
+17031161000,Census Tract 1610,Irving Park,372,333,89.5,39,10.5,False,247,239,96.8,8,3.2,False
+17031161100,Census Tract 1611,Irving Park,549,435,79.2,114,20.8,False,365,324,88.8,41,11.2,False
+17031161200,Census Tract 1612,Irving Park,664,518,78.0,146,22.0,False,364,350,96.2,14,3.8,False
+17031161300,Census Tract 1613,Irving Park,651,581,89.2,70,10.8,False,292,292,100.0,0,0.0,False
+17031170100,Census Tract 1701,Dunning,52,33,63.5,19,36.5,False,24,22,91.7,2,8.3,True
+17031170200,Census Tract 1702,Dunning,1027,1009,98.2,18,1.8,False,851,849,99.8,2,0.2,False
+17031170300,Census Tract 1703,Dunning,1434,1376,96.0,58,4.0,False,1252,1238,98.9,14,1.1,False
+17031170400,Census Tract 1704,Dunning,1233,1186,96.2,47,3.8,False,1139,1124,98.7,15,1.3,False
+17031170500,Census Tract 1705,Dunning,1627,1568,96.4,59,3.6,False,1401,1386,98.9,15,1.1,False
+17031170600,Census Tract 1706,Dunning,864,831,96.2,33,3.8,False,825,807,97.8,18,2.2,False
+17031170700,Census Tract 1707,Dunning,958,929,97.0,29,3.0,False,854,848,99.3,6,0.7,False
+17031170800,Census Tract 1708,Dunning,1083,1038,95.8,45,4.2,False,992,984,99.2,8,0.8,False
+17031170900,Census Tract 1709,Dunning,462,443,95.9,19,4.1,False,395,394,99.7,1,0.3,False
+17031171000,Census Tract 1710,Dunning,2037,1933,94.9,104,5.1,False,1782,1770,99.3,12,0.7,False
+17031171100,Census Tract 1711,Dunning,1063,1031,97.0,32,3.0,False,946,938,99.2,8,0.8,False
+17031180100,Census Tract 1801,Montclare,1501,1419,94.5,82,5.5,False,1242,1237,99.6,5,0.4,False
+17031190100,Census Tract 1901,Belmont Cragin,307,293,95.4,14,4.6,False,141,139,98.6,2,1.4,False
+17031190200,Census Tract 1902,Belmont Cragin,966,929,96.2,37,3.8,False,640,639,99.8,1,0.2,False
+17031190300,Census Tract 1903,Belmont Cragin,1014,918,90.5,96,9.5,False,729,725,99.5,4,0.5,False
+17031190401,Census Tract 1904.01,Belmont Cragin,968,920,95.0,48,5.0,False,813,809,99.5,4,0.5,False
+17031190402,Census Tract 1904.02,Belmont Cragin,990,939,94.8,51,5.2,False,684,682,99.7,2,0.3,False
+17031190601,Census Tract 1906.01,Belmont Cragin,706,683,96.7,23,3.3,False,480,475,99.0,5,1.0,False
+17031190602,Census Tract 1906.02,Belmont Cragin,959,936,97.6,23,2.4,False,735,734,99.9,1,0.1,False
+17031190701,Census Tract 1907.01,Belmont Cragin,405,378,93.3,27,6.7,False,183,183,100.0,0,0.0,False
+17031190702,Census Tract 1907.02,Belmont Cragin,615,583,94.8,32,5.2,False,175,175,100.0,0,0.0,False
+17031190800,Census Tract 1908,Belmont Cragin,951,878,92.3,73,7.7,False,575,575,100.0,0,0.0,False
+17031190900,Census Tract 1909,Belmont Cragin,361,333,92.2,28,7.8,False,257,255,99.2,2,0.8,False
+17031191000,Census Tract 1910,Belmont Cragin,412,390,94.7,22,5.3,False,297,293,98.7,4,1.3,False
+17031191100,Census Tract 1911,Belmont Cragin,1049,985,93.9,64,6.1,False,546,540,98.9,6,1.1,False
+17031191200,Census Tract 1912,Belmont Cragin,476,465,97.7,11,2.3,False,133,130,97.7,3,2.3,False
+17031191301,Census Tract 1913.01,Belmont Cragin,802,785,97.9,17,2.1,False,526,524,99.6,2,0.4,False
+17031191302,Census Tract 1913.02,Belmont Cragin,777,741,95.4,36,4.6,False,436,426,97.7,10,2.3,False
+17031200100,Census Tract 2001,Hermosa,752,719,95.6,33,4.4,False,622,621,99.8,1,0.2,False
+17031200200,Census Tract 2002,Hermosa,713,670,94.0,43,6.0,False,307,307,100.0,0,0.0,False
+17031200300,Census Tract 2003,Hermosa,309,292,94.5,17,5.5,False,163,162,99.4,1,0.6,False
+17031200401,Census Tract 2004.01,Hermosa,525,504,96.0,21,4.0,False,299,297,99.3,2,0.7,False
+17031200402,Census Tract 2004.02,Hermosa,581,544,93.6,37,6.4,False,277,275,99.3,2,0.7,False
+17031210100,Census Tract 2101,Avondale,822,602,73.2,220,26.8,False,311,303,97.4,8,2.6,False
+17031210400,Census Tract 2104,Avondale,423,383,90.5,40,9.5,False,152,152,100.0,0,0.0,False
+17031210501,Census Tract 2105.01,Avondale,442,398,90.0,44,10.0,False,42,41,97.6,1,2.4,False
+17031210502,Census Tract 2105.02,Avondale,589,545,92.5,44,7.5,False,86,82,95.3,4,4.7,False
+17031210601,Census Tract 2106.01,Avondale,474,443,93.5,31,6.5,False,201,195,97.0,6,3.0,False
+17031210602,Census Tract 2106.02,Avondale,677,613,90.5,64,9.5,False,203,192,94.6,11,5.4,False
+17031210700,Census Tract 2107,Avondale,687,627,91.3,60,8.7,False,282,278,98.6,4,1.4,False
+17031210800,Census Tract 2108,Avondale,181,152,84.0,29,16.0,False,75,72,96.0,3,4.0,False
+17031210900,Census Tract 2109,Avondale,597,486,81.4,111,18.6,False,257,249,96.9,8,3.1,False
+17031220300,Census Tract 2203,Logan Square,369,304,82.4,65,17.6,False,133,125,94.0,8,6.0,False
+17031220400,Census Tract 2204,Logan Square,514,474,92.2,40,7.8,False,172,169,98.3,3,1.7,False
+17031220500,Census Tract 2205,Logan Square,401,331,82.5,70,17.5,False,101,99,98.0,2,2.0,False
+17031220601,Census Tract 2206.01,Logan Square,274,247,90.1,27,9.9,False,98,98,100.0,0,0.0,False
+17031220602,Census Tract 2206.02,Logan Square,569,490,86.1,79,13.9,False,208,207,99.5,1,0.5,False
+17031220701,Census Tract 2207.01,Logan Square,447,407,91.1,40,8.9,False,128,126,98.4,2,1.6,False
+17031220702,Census Tract 2207.02,Logan Square,545,493,90.5,52,9.5,False,114,113,99.1,1,0.9,False
+17031220901,Census Tract 2209.01,Logan Square,416,385,92.5,31,7.5,False,160,159,99.4,1,0.6,False
+17031220902,Census Tract 2209.02,Logan Square,468,440,94.0,28,6.0,False,135,134,99.3,1,0.7,False
+17031221000,Census Tract 2210,Logan Square,375,322,85.9,53,14.1,False,115,110,95.7,5,4.3,False
+17031221100,Census Tract 2211,Logan Square,568,446,78.5,122,21.5,False,139,133,95.7,6,4.3,False
+17031221200,Census Tract 2212,Logan Square,363,273,75.2,90,24.8,False,106,98,92.5,8,7.5,False
+17031221300,Census Tract 2213,Logan Square,420,275,65.5,145,34.5,False,70,70,100.0,0,0.0,False
+17031221400,Census Tract 2214,Logan Square,533,406,76.2,127,23.8,False,194,176,90.7,18,9.3,False
+17031221500,Census Tract 2215,Logan Square,436,365,83.7,71,16.3,False,143,133,93.0,10,7.0,False
+17031221600,Census Tract 2216,Logan Square,667,526,78.9,141,21.1,False,260,239,91.9,21,8.1,False
+17031222200,Census Tract 2222,Logan Square,449,353,78.6,96,21.4,False,214,198,92.5,16,7.5,False
+17031222500,Census Tract 2225,Logan Square,237,200,84.4,37,15.6,False,71,68,95.8,3,4.2,False
+17031222600,Census Tract 2226,Logan Square,222,172,77.5,50,22.5,False,83,76,91.6,7,8.4,False
+17031222700,Census Tract 2227,Logan Square,250,191,76.4,59,23.6,False,54,52,96.3,2,3.7,False
+17031222800,Census Tract 2228,Logan Square,138,122,88.4,16,11.6,False,54,51,94.4,3,5.6,False
+17031222900,Census Tract 2229,Logan Square,184,176,95.7,8,4.3,False,75,75,100.0,0,0.0,False
+17031230100,Census Tract 2301,Humboldt Park,274,229,83.6,45,16.4,False,118,111,94.1,7,5.9,False
+17031230200,Census Tract 2302,Humboldt Park,280,254,90.7,26,9.3,False,83,78,94.0,5,6.0,False
+17031230300,Census Tract 2303,Humboldt Park,136,120,88.2,16,11.8,False,37,34,91.9,3,8.1,False
+17031230400,Census Tract 2304,Humboldt Park,442,412,93.2,30,6.8,False,248,242,97.6,6,2.4,False
+17031230500,Census Tract 2305,Humboldt Park,403,371,92.1,32,7.9,False,119,119,100.0,0,0.0,False
+17031230600,Census Tract 2306,Humboldt Park,830,746,89.9,84,10.1,False,232,226,97.4,6,2.6,False
+17031230700,Census Tract 2307,Humboldt Park,930,867,93.2,63,6.8,False,370,365,98.6,5,1.4,False
+17031230800,Census Tract 2308,Humboldt Park,255,247,96.9,8,3.1,False,163,163,100.0,0,0.0,False
+17031230900,Census Tract 2309,Humboldt Park,772,702,90.9,70,9.1,False,261,252,96.6,9,3.4,False
+17031231100,Census Tract 2311,Humboldt Park,228,224,98.2,4,1.8,False,121,119,98.3,2,1.7,False
+17031231200,Census Tract 2312,Humboldt Park,949,904,95.3,45,4.7,False,297,294,99.0,3,1.0,False
+17031231500,Census Tract 2315,Humboldt Park,983,908,92.4,75,7.6,False,368,359,97.6,9,2.4,False
+17031240200,Census Tract 2402,West Town,244,190,77.9,54,22.1,False,141,127,90.1,14,9.9,False
+17031240300,Census Tract 2403,West Town,324,243,75.0,81,25.0,False,171,147,86.0,24,14.0,False
+17031240500,Census Tract 2405,West Town,296,159,53.7,137,46.3,False,61,60,98.4,1,1.6,False
+17031240600,Census Tract 2406,West Town,264,197,74.6,67,25.4,False,117,111,94.9,6,5.1,False
+17031240700,Census Tract 2407,West Town,250,201,80.4,49,19.6,False,90,86,95.6,4,4.4,False
+17031240800,Census Tract 2408,West Town,248,203,81.9,45,18.1,False,78,76,97.4,2,2.6,False
+17031240900,Census Tract 2409,West Town,155,111,71.6,44,28.4,False,38,36,94.7,2,5.3,False
+17031241000,Census Tract 2410,West Town,279,195,69.9,84,30.1,False,38,36,94.7,2,5.3,False
+17031241100,Census Tract 2411,West Town,550,375,68.2,175,31.8,False,81,81,100.0,0,0.0,False
+17031241200,Census Tract 2412,West Town,303,246,81.2,57,18.8,False,98,97,99.0,1,1.0,False
+17031241300,Census Tract 2413,West Town,246,166,67.5,80,32.5,False,51,48,94.1,3,5.9,False
+17031241400,Census Tract 2414,West Town,756,480,63.5,276,36.5,False,160,151,94.4,9,5.6,False
+17031241500,Census Tract 2415,West Town,547,339,62.0,208,38.0,False,106,100,94.3,6,5.7,False
+17031241600,Census Tract 2416,West Town,440,176,40.0,264,60.0,False,18,18,100.0,0,0.0,True
+17031242000,Census Tract 2420,West Town,509,266,52.3,243,47.7,False,28,25,89.3,3,10.7,False
+17031242100,Census Tract 2421,West Town,536,229,42.7,307,57.3,False,20,20,100.0,0,0.0,True
+17031242200,Census Tract 2422,West Town,593,344,58.0,249,42.0,False,61,58,95.1,3,4.9,False
+17031242300,Census Tract 2423,West Town,582,414,71.1,168,28.9,False,144,138,95.8,6,4.2,False
+17031242400,Census Tract 2424,West Town,396,247,62.4,149,37.6,False,26,26,100.0,0,0.0,False
+17031242500,Census Tract 2425,West Town,491,309,62.9,182,37.1,False,71,70,98.6,1,1.4,False
+17031242600,Census Tract 2426,West Town,815,526,64.5,289,35.5,False,117,112,95.7,5,4.3,False
+17031242700,Census Tract 2427,West Town,249,199,79.9,50,20.1,False,54,49,90.7,5,9.3,False
+17031242800,Census Tract 2428,West Town,370,328,88.6,42,11.4,False,168,161,95.8,7,4.2,False
+17031242900,Census Tract 2429,West Town,354,268,75.7,86,24.3,False,118,110,93.2,8,6.8,False
+17031243000,Census Tract 2430,West Town,481,386,80.2,95,19.8,False,186,169,90.9,17,9.1,False
+17031243100,Census Tract 2431,West Town,490,419,85.5,71,14.5,False,222,212,95.5,10,4.5,False
+17031243200,Census Tract 2432,West Town,441,320,72.6,121,27.4,False,159,145,91.2,14,8.8,False
+17031243300,Census Tract 2433,West Town,392,217,55.4,175,44.6,False,54,50,92.6,4,7.4,False
+17031243400,Census Tract 2434,West Town,428,248,57.9,180,42.1,False,46,42,91.3,4,8.7,False
+17031243500,Census Tract 2435,West Town,402,147,36.6,255,63.4,False,10,8,80.0,2,20.0,True
+17031250200,Census Tract 2502,Austin,553,537,97.1,16,2.9,False,400,396,99.0,4,1.0,False
+17031250300,Census Tract 2503,Austin,861,735,85.4,126,14.6,False,281,254,90.4,27,9.6,False
+17031250400,Census Tract 2504,Austin,1152,1107,96.1,45,3.9,False,455,454,99.8,1,0.2,False
+17031250500,Census Tract 2505,Austin,2175,2122,97.6,53,2.4,False,1920,1905,99.2,15,0.8,False
+17031250600,Census Tract 2506,Austin,964,947,98.2,17,1.8,False,737,735,99.7,2,0.3,False
+17031250700,Census Tract 2507,Austin,1023,943,92.2,80,7.8,False,403,402,99.8,1,0.2,False
+17031250800,Census Tract 2508,Austin,539,521,96.7,18,3.3,False,343,339,98.8,4,1.2,False
+17031251000,Census Tract 2510,Austin,189,172,91.0,17,9.0,False,92,91,98.9,1,1.1,False
+17031251100,Census Tract 2511,Austin,697,640,91.8,57,8.2,False,258,255,98.8,3,1.2,False
+17031251200,Census Tract 2512,Austin,910,875,96.2,35,3.8,False,671,662,98.7,9,1.3,False
+17031251300,Census Tract 2513,Austin,909,859,94.5,50,5.5,False,415,406,97.8,9,2.2,False
+17031251400,Census Tract 2514,Austin,594,509,85.7,85,14.3,False,311,300,96.5,11,3.5,False
+17031251500,Census Tract 2515,Austin,651,588,90.3,63,9.7,False,360,346,96.1,14,3.9,False
+17031251600,Census Tract 2516,Austin,723,692,95.7,31,4.3,False,333,325,97.6,8,2.4,False
+17031251700,Census Tract 2517,Austin,280,262,93.6,18,6.4,False,163,158,96.9,5,3.1,False
+17031251800,Census Tract 2518,Austin,669,610,91.2,59,8.8,False,115,112,97.4,3,2.6,False
+17031251900,Census Tract 2519,Austin,524,433,82.6,91,17.4,False,267,257,96.3,10,3.7,False
+17031252000,Census Tract 2520,Austin,493,369,74.8,124,25.2,False,194,183,94.3,11,5.7,False
+17031252101,Census Tract 2521.01,Austin,184,156,84.8,28,15.2,False,61,60,98.4,1,1.6,False
+17031252102,Census Tract 2521.02,Austin,936,869,92.8,67,7.2,False,314,308,98.1,6,1.9,False
+17031252201,Census Tract 2522.01,Austin,560,465,83.0,95,17.0,False,136,135,99.3,1,0.7,False
+17031252202,Census Tract 2522.02,Austin,655,601,91.8,54,8.2,False,160,157,98.1,3,1.9,False
+17031260100,Census Tract 2601,West Garfield Park,142,120,84.5,22,15.5,False,38,33,86.8,5,13.2,False
+17031260200,Census Tract 2602,West Garfield Park,169,145,85.8,24,14.2,False,57,57,100.0,0,0.0,False
+17031260300,Census Tract 2603,West Garfield Park,185,163,88.1,22,11.9,False,50,48,96.0,2,4.0,False
+17031260400,Census Tract 2604,West Garfield Park,196,181,92.3,15,7.7,False,38,37,97.4,1,2.6,False
+17031260500,Census Tract 2605,West Garfield Park,311,296,95.2,15,4.8,False,65,63,96.9,2,3.1,False
+17031260600,Census Tract 2606,West Garfield Park,361,342,94.7,19,5.3,False,30,28,93.3,2,6.7,False
+17031260700,Census Tract 2607,West Garfield Park,291,270,92.8,21,7.2,False,46,44,95.7,2,4.3,False
+17031260800,Census Tract 2608,West Garfield Park,300,265,88.3,35,11.7,False,9,6,66.7,3,33.3,True
+17031260900,Census Tract 2609,West Garfield Park,227,212,93.4,15,6.6,False,21,20,95.2,1,4.8,True
+17031261000,Census Tract 2610,West Garfield Park,446,420,94.2,26,5.8,False,181,178,98.3,3,1.7,False
+17031270500,Census Tract 2705,East Garfield Park,137,98,71.5,39,28.5,False,5,5,100.0,0,0.0,True
+17031271200,Census Tract 2712,East Garfield Park,168,144,85.7,24,14.3,False,34,34,100.0,0,0.0,False
+17031271300,Census Tract 2713,East Garfield Park,121,94,77.7,27,22.3,False,10,9,90.0,1,10.0,True
+17031271400,Census Tract 2714,East Garfield Park,167,121,72.5,46,27.5,False,21,19,90.5,2,9.5,True
+17031271500,Census Tract 2715,East Garfield Park,273,118,43.2,155,56.8,False,96,4,4.2,92,95.8,False
+17031271800,Census Tract 2718,East Garfield Park,147,131,89.1,16,10.9,False,23,19,82.6,4,17.4,True
+17031280100,Census Tract 2801,Near West Side,74,6,8.1,68,91.9,False,0,0,,0,,True
+17031280400,Census Tract 2804,Near West Side,10,5,50.0,5,50.0,True,2,1,50.0,1,50.0,True
+17031280800,Census Tract 2808,Near West Side,80,58,72.5,22,27.5,False,22,21,95.5,1,4.5,True
+17031280900,Census Tract 2809,Near West Side,64,37,57.8,27,42.2,False,10,10,100.0,0,0.0,True
+17031281900,Census Tract 2819,Near West Side,22,0,0.0,22,100.0,True,0,0,,0,,True
+17031282700,Census Tract 2827,Near West Side,527,387,73.4,140,26.6,False,145,105,72.4,40,27.6,False
+17031282800,Census Tract 2828,Near West Side,282,232,82.3,50,17.7,False,50,49,98.0,1,2.0,False
+17031283100,Census Tract 2831,Near West Side,254,150,59.1,104,40.9,False,7,7,100.0,0,0.0,True
+17031283200,Census Tract 2832,Near West Side,213,81,38.0,132,62.0,False,1,1,100.0,0,0.0,True
+17031283800,Census Tract 2838,Near West Side,28,7,25.0,21,75.0,False,0,0,,0,,True
+17031290900,Census Tract 2909,North Lawndale,676,618,91.4,58,8.6,False,259,250,96.5,9,3.5,False
+17031291200,Census Tract 2912,North Lawndale,289,241,83.4,48,16.6,False,42,38,90.5,4,9.5,False
+17031291600,Census Tract 2916,North Lawndale,128,104,81.2,24,18.8,False,35,35,100.0,0,0.0,False
+17031292200,Census Tract 2922,North Lawndale,474,449,94.7,25,5.3,False,96,93,96.9,3,3.1,False
+17031292400,Census Tract 2924,North Lawndale,332,303,91.3,29,8.7,False,57,55,96.5,2,3.5,False
+17031292500,Census Tract 2925,North Lawndale,751,717,95.5,34,4.5,False,204,198,97.1,6,2.9,False
+17031300500,Census Tract 3005,South Lawndale,373,357,95.7,16,4.3,False,27,26,96.3,1,3.7,False
+17031300600,Census Tract 3006,South Lawndale,403,379,94.0,24,6.0,False,161,156,96.9,5,3.1,False
+17031300700,Census Tract 3007,South Lawndale,559,523,93.6,36,6.4,False,102,99,97.1,3,2.9,False
+17031300800,Census Tract 3008,South Lawndale,510,451,88.4,59,11.6,False,103,98,95.1,5,4.9,False
+17031300900,Census Tract 3009,South Lawndale,514,459,89.3,55,10.7,False,115,113,98.3,2,1.7,False
+17031301100,Census Tract 3011,South Lawndale,260,234,90.0,26,10.0,False,63,62,98.4,1,1.6,False
+17031301200,Census Tract 3012,South Lawndale,457,414,90.6,43,9.4,False,97,92,94.8,5,5.2,False
+17031301600,Census Tract 3016,South Lawndale,628,602,95.9,26,4.1,False,188,185,98.4,3,1.6,False
+17031301701,Census Tract 3017.01,South Lawndale,563,522,92.7,41,7.3,False,183,182,99.5,1,0.5,False
+17031301702,Census Tract 3017.02,South Lawndale,542,532,98.2,10,1.8,False,164,164,100.0,0,0.0,False
+17031301801,Census Tract 3018.01,South Lawndale,566,551,97.3,15,2.7,False,214,211,98.6,3,1.4,False
+17031301802,Census Tract 3018.02,South Lawndale,460,419,91.1,41,8.9,False,179,176,98.3,3,1.7,False
+17031301803,Census Tract 3018.03,South Lawndale,652,637,97.7,15,2.3,False,234,234,100.0,0,0.0,False
+17031310200,Census Tract 3102,Lower West Side,295,235,79.7,60,20.3,False,59,50,84.7,9,15.3,False
+17031310300,Census Tract 3103,Lower West Side,288,230,79.9,58,20.1,False,62,61,98.4,1,1.6,False
+17031310400,Census Tract 3104,Lower West Side,195,161,82.6,34,17.4,False,35,34,97.1,1,2.9,False
+17031310500,Census Tract 3105,Lower West Side,221,175,79.2,46,20.8,False,23,21,91.3,2,8.7,True
+17031310600,Census Tract 3106,Lower West Side,620,431,69.5,189,30.5,False,68,66,97.1,2,2.9,False
+17031310700,Census Tract 3107,Lower West Side,174,130,74.7,44,25.3,False,13,13,100.0,0,0.0,True
+17031310800,Census Tract 3108,Lower West Side,550,436,79.3,114,20.7,False,69,67,97.1,2,2.9,False
+17031310900,Census Tract 3109,Lower West Side,651,569,87.4,82,12.6,False,130,128,98.5,2,1.5,False
+17031320101,Census Tract 3201.01,Loop,19,0,0.0,19,100.0,True,0,0,,0,,True
+17031320102,Census Tract 3201.02,Loop,17,1,5.9,16,94.1,True,0,0,,0,,True
+17031320400,Census Tract 3204,Loop,24,0,0.0,24,100.0,True,0,0,,0,,True
+17031320600,Census Tract 3206,Loop,51,0,0.0,51,100.0,False,0,0,,0,,True
+17031330101,Census Tract 3301.01,Near South Side,123,6,4.9,117,95.1,False,0,0,,0,,True
+17031330102,Census Tract 3301.02,Near South Side,203,3,1.5,200,98.5,False,0,0,,0,,True
+17031330103,Census Tract 3301.03,Near South Side,389,89,22.9,300,77.1,False,7,3,42.9,4,57.1,True
+17031330200,Census Tract 3302,Near South Side,569,254,44.6,315,55.4,False,109,66,60.6,43,39.4,False
+17031340300,Census Tract 3403,Armour Square,320,278,86.9,42,13.1,False,73,68,93.2,5,6.8,False
+17031340400,Census Tract 3404,Armour Square,218,190,87.2,28,12.8,False,31,30,96.8,1,3.2,False
+17031340500,Census Tract 3405,Armour Square,252,182,72.2,70,27.8,False,40,39,97.5,1,2.5,False
+17031351000,Census Tract 3510,Douglas,95,46,48.4,49,51.6,False,10,9,90.0,1,10.0,True
+17031351100,Census Tract 3511,Douglas,39,20,51.3,19,48.7,False,6,5,83.3,1,16.7,True
+17031351400,Census Tract 3514,Douglas,161,100,62.1,61,37.9,False,14,11,78.6,3,21.4,True
+17031351500,Census Tract 3515,Douglas,22,12,54.5,10,45.5,True,12,12,100.0,0,0.0,True
+17031360200,Census Tract 3602,Oakland,83,29,34.9,54,65.1,False,2,2,100.0,0,0.0,True
+17031380100,Census Tract 3801,Grand Boulevard,326,242,74.2,84,25.8,False,91,83,91.2,8,8.8,False
+17031380200,Census Tract 3802,Grand Boulevard,142,92,64.8,50,35.2,False,43,39,90.7,4,9.3,False
+17031380600,Census Tract 3806,Grand Boulevard,296,189,63.9,107,36.1,False,69,55,79.7,14,20.3,False
+17031381200,Census Tract 3812,Grand Boulevard,203,147,72.4,56,27.6,False,46,42,91.3,4,8.7,False
+17031381400,Census Tract 3814,Grand Boulevard,162,84,51.9,78,48.1,False,24,19,79.2,5,20.8,True
+17031381500,Census Tract 3815,Grand Boulevard,36,12,33.3,24,66.7,False,5,5,100.0,0,0.0,True
+17031381800,Census Tract 3818,Grand Boulevard,119,74,62.2,45,37.8,False,16,16,100.0,0,0.0,True
+17031381900,Census Tract 3819,Grand Boulevard,159,114,71.7,45,28.3,False,38,30,78.9,8,21.1,False
+17031390100,Census Tract 3901,Kenwood,234,158,67.5,76,32.5,False,90,86,95.6,4,4.4,False
+17031390200,Census Tract 3902,Kenwood,363,234,64.5,129,35.5,False,71,66,93.0,5,7.0,False
+17031390300,Census Tract 3903,Kenwood,120,70,58.3,50,41.7,False,10,8,80.0,2,20.0,True
+17031390400,Census Tract 3904,Kenwood,253,126,49.8,127,50.2,False,47,41,87.2,6,12.8,False
+17031390500,Census Tract 3905,Kenwood,175,131,74.9,44,25.1,False,122,109,89.3,13,10.7,False
+17031390600,Census Tract 3906,Kenwood,263,195,74.1,68,25.9,False,128,109,85.2,19,14.8,False
+17031390700,Census Tract 3907,Kenwood,138,49,35.5,89,64.5,False,74,25,33.8,49,66.2,False
+17031400300,Census Tract 4003,Washington Park,124,81,65.3,43,34.7,False,11,9,81.8,2,18.2,True
+17031400400,Census Tract 4004,Washington Park,126,54,42.9,72,57.1,False,10,10,100.0,0,0.0,True
+17031400500,Census Tract 4005,Washington Park,171,112,65.5,59,34.5,False,14,13,92.9,1,7.1,True
+17031400800,Census Tract 4008,Washington Park,120,65,54.2,55,45.8,False,14,13,92.9,1,7.1,True
+17031410100,Census Tract 4101,Hyde Park,56,21,37.5,35,62.5,False,3,2,66.7,1,33.3,True
+17031410200,Census Tract 4102,Hyde Park,70,38,54.3,32,45.7,False,12,11,91.7,1,8.3,True
+17031410500,Census Tract 4105,Hyde Park,240,119,49.6,121,50.4,False,30,14,46.7,16,53.3,False
+17031410600,Census Tract 4106,Hyde Park,244,155,63.5,89,36.5,False,29,29,100.0,0,0.0,False
+17031410700,Census Tract 4107,Hyde Park,209,143,68.4,66,31.6,False,57,57,100.0,0,0.0,False
+17031410800,Census Tract 4108,Hyde Park,172,129,75.0,43,25.0,False,35,35,100.0,0,0.0,False
+17031410900,Census Tract 4109,Hyde Park,136,20,14.7,116,85.3,False,6,4,66.7,2,33.3,True
+17031411000,Census Tract 4110,Hyde Park,69,34,49.3,35,50.7,False,26,26,100.0,0,0.0,False
+17031411100,Census Tract 4111,Hyde Park,304,263,86.5,41,13.5,False,50,50,100.0,0,0.0,False
+17031411200,Census Tract 4112,Hyde Park,256,200,78.1,56,21.9,False,96,93,96.9,3,3.1,False
+17031420100,Census Tract 4201,Woodlawn,32,16,50.0,16,50.0,False,1,1,100.0,0,0.0,True
+17031420200,Census Tract 4202,Woodlawn,118,70,59.3,48,40.7,False,32,30,93.8,2,6.2,False
+17031420300,Census Tract 4203,Woodlawn,176,84,47.7,92,52.3,False,44,28,63.6,16,36.4,False
+17031420400,Census Tract 4204,Woodlawn,89,35,39.3,54,60.7,False,6,4,66.7,2,33.3,True
+17031420500,Census Tract 4205,Woodlawn,228,191,83.8,37,16.2,False,17,16,94.1,1,5.9,True
+17031420600,Census Tract 4206,Woodlawn,258,200,77.5,58,22.5,False,9,9,100.0,0,0.0,True
+17031420700,Census Tract 4207,Woodlawn,755,668,88.5,87,11.5,False,178,166,93.3,12,6.7,False
+17031420800,Census Tract 4208,Woodlawn,372,296,79.6,76,20.4,False,55,54,98.2,1,1.8,False
+17031421200,Census Tract 4212,Woodlawn,318,292,91.8,26,8.2,False,147,142,96.6,5,3.4,False
+17031430101,Census Tract 4301.01,South Shore,270,144,53.3,126,46.7,False,36,32,88.9,4,11.1,False
+17031430102,Census Tract 4301.02,South Shore,69,16,23.2,53,76.8,False,2,2,100.0,0,0.0,True
+17031430200,Census Tract 4302,South Shore,545,393,72.1,152,27.9,False,326,294,90.2,32,9.8,False
+17031430300,Census Tract 4303,South Shore,267,178,66.7,89,33.3,False,44,43,97.7,1,2.3,False
+17031430400,Census Tract 4304,South Shore,589,527,89.5,62,10.5,False,247,242,98.0,5,2.0,False
+17031430500,Census Tract 4305,South Shore,363,265,73.0,98,27.0,False,102,100,98.0,2,2.0,False
+17031430600,Census Tract 4306,South Shore,272,218,80.1,54,19.9,False,199,189,95.0,10,5.0,False
+17031430700,Census Tract 4307,South Shore,132,83,62.9,49,37.1,False,33,30,90.9,3,9.1,False
+17031430800,Census Tract 4308,South Shore,373,326,87.4,47,12.6,False,210,207,98.6,3,1.4,False
+17031430900,Census Tract 4309,South Shore,298,257,86.2,41,13.8,False,196,190,96.9,6,3.1,False
+17031431200,Census Tract 4312,South Shore,953,900,94.4,53,5.6,False,777,769,99.0,8,1.0,False
+17031431301,Census Tract 4313.01,South Shore,432,332,76.9,100,23.1,False,119,113,95.0,6,5.0,False
+17031431302,Census Tract 4313.02,South Shore,397,271,68.3,126,31.7,False,104,103,99.0,1,1.0,False
+17031431400,Census Tract 4314,South Shore,506,345,68.2,161,31.8,False,188,179,95.2,9,4.8,False
+17031440101,Census Tract 4401.01,Chatham,387,227,58.7,160,41.3,False,49,49,100.0,0,0.0,False
+17031440102,Census Tract 4401.02,Chatham,556,392,70.5,164,29.5,False,181,178,98.3,3,1.7,False
+17031440201,Census Tract 4402.01,Chatham,739,582,78.8,157,21.2,False,136,135,99.3,1,0.7,False
+17031440202,Census Tract 4402.02,Chatham,655,618,94.4,37,5.6,False,471,466,98.9,5,1.1,False
+17031440300,Census Tract 4403,Chatham,1459,1346,92.3,113,7.7,False,1210,1192,98.5,18,1.5,False
+17031440600,Census Tract 4406,Chatham,874,840,96.1,34,3.9,False,759,732,96.4,27,3.6,False
+17031440700,Census Tract 4407,Chatham,540,519,96.1,21,3.9,False,476,468,98.3,8,1.7,False
+17031440800,Census Tract 4408,Chatham,323,251,77.7,72,22.3,False,151,150,99.3,1,0.7,False
+17031440900,Census Tract 4409,Chatham,827,796,96.3,31,3.7,False,625,616,98.6,9,1.4,False
+17031450300,Census Tract 4503,Avalon Park,1189,1148,96.6,41,3.4,False,1018,1008,99.0,10,1.0,False
+17031460100,Census Tract 4601,South Chicago,781,710,90.9,71,9.1,False,339,333,98.2,6,1.8,False
+17031460200,Census Tract 4602,South Chicago,448,420,93.8,28,6.2,False,124,118,95.2,6,4.8,False
+17031460301,Census Tract 4603.01,South Chicago,739,707,95.7,32,4.3,False,369,359,97.3,10,2.7,False
+17031460302,Census Tract 4603.02,South Chicago,870,804,92.4,66,7.6,False,542,528,97.4,14,2.6,False
+17031460400,Census Tract 4604,South Chicago,925,859,92.9,66,7.1,False,645,631,97.8,14,2.2,False
+17031460500,Census Tract 4605,South Chicago,1702,1586,93.2,116,6.8,False,1426,1389,97.4,37,2.6,False
+17031460800,Census Tract 4608,South Chicago,590,554,93.9,36,6.1,False,202,195,96.5,7,3.5,False
+17031461000,Census Tract 4610,South Chicago,140,112,80.0,28,20.0,False,24,24,100.0,0,0.0,True
+17031470100,Census Tract 4701,Burnside,823,783,95.1,40,4.9,False,680,662,97.4,18,2.6,False
+17031480100,Census Tract 4801,Calumet Heights,826,801,97.0,25,3.0,False,803,795,99.0,8,1.0,False
+17031480200,Census Tract 4802,Calumet Heights,362,357,98.6,5,1.4,False,154,154,100.0,0,0.0,False
+17031480300,Census Tract 4803,Calumet Heights,432,427,98.8,5,1.2,False,345,342,99.1,3,0.9,False
+17031480400,Census Tract 4804,Calumet Heights,2383,2326,97.6,57,2.4,False,2267,2224,98.1,43,1.9,False
+17031480500,Census Tract 4805,Calumet Heights,1023,986,96.4,37,3.6,False,888,871,98.1,17,1.9,False
+17031490200,Census Tract 4902,Roseland,1297,1249,96.3,48,3.7,False,908,873,96.1,35,3.9,False
+17031490500,Census Tract 4905,Roseland,731,708,96.9,23,3.1,False,650,637,98.0,13,2.0,False
+17031490600,Census Tract 4906,Roseland,588,574,97.6,14,2.4,False,566,554,97.9,12,2.1,False
+17031490700,Census Tract 4907,Roseland,1003,973,97.0,30,3.0,False,963,939,97.5,24,2.5,False
+17031490800,Census Tract 4908,Roseland,1267,1241,97.9,26,2.1,False,1134,1122,98.9,12,1.1,False
+17031490901,Census Tract 4909.01,Roseland,800,720,90.0,80,10.0,False,485,477,98.4,8,1.6,False
+17031490902,Census Tract 4909.02,Roseland,1559,1496,96.0,63,4.0,False,1336,1311,98.1,25,1.9,False
+17031491000,Census Tract 4910,Roseland,1357,1286,94.8,71,5.2,False,1172,1119,95.5,53,4.5,False
+17031491100,Census Tract 4911,Roseland,1528,1509,98.8,19,1.2,False,1493,1475,98.8,18,1.2,False
+17031491200,Census Tract 4912,Roseland,712,690,96.9,22,3.1,False,664,650,97.9,14,2.1,False
+17031491300,Census Tract 4913,Roseland,659,631,95.8,28,4.2,False,486,474,97.5,12,2.5,False
+17031491400,Census Tract 4914,Roseland,549,482,87.8,67,12.2,False,187,182,97.3,5,2.7,False
+17031500100,Census Tract 5001,Pullman,871,863,99.1,8,0.9,False,843,837,99.3,6,0.7,False
+17031500200,Census Tract 5002,Pullman,546,501,91.8,45,8.2,False,145,143,98.6,2,1.4,False
+17031500300,Census Tract 5003,Pullman,595,573,96.3,22,3.7,False,34,33,97.1,1,2.9,False
+17031510100,Census Tract 5101,South Deering,834,794,95.2,40,4.8,False,621,610,98.2,11,1.8,False
+17031510200,Census Tract 5102,South Deering,1114,1103,99.0,11,1.0,False,766,758,99.0,8,1.0,False
+17031510300,Census Tract 5103,South Deering,1964,1937,98.6,27,1.4,False,671,667,99.4,4,0.6,False
+17031520100,Census Tract 5201,East Side,402,376,93.5,26,6.5,False,241,233,96.7,8,3.3,False
+17031520200,Census Tract 5202,East Side,679,639,94.1,40,5.9,False,352,342,97.2,10,2.8,False
+17031520300,Census Tract 5203,East Side,1453,1410,97.0,43,3.0,False,1204,1182,98.2,22,1.8,False
+17031520400,Census Tract 5204,East Side,1040,1019,98.0,21,2.0,False,879,871,99.1,8,0.9,False
+17031520500,Census Tract 5205,East Side,1438,1410,98.1,28,1.9,False,1365,1344,98.5,21,1.5,False
+17031520600,Census Tract 5206,East Side,783,774,98.9,9,1.1,False,673,666,99.0,7,1.0,False
+17031530100,Census Tract 5301,West Pullman,467,423,90.6,44,9.4,False,265,255,96.2,10,3.8,False
+17031530200,Census Tract 5302,West Pullman,1417,1352,95.4,65,4.6,False,1087,1043,96.0,44,4.0,False
+17031530300,Census Tract 5303,West Pullman,1542,1519,98.5,23,1.5,False,1302,1286,98.8,16,1.2,False
+17031530400,Census Tract 5304,West Pullman,719,692,96.2,27,3.8,False,695,670,96.4,25,3.6,False
+17031530501,Census Tract 5305.01,West Pullman,1544,1469,95.1,75,4.9,False,1305,1265,96.9,40,3.1,False
+17031530502,Census Tract 5305.02,West Pullman,586,577,98.5,9,1.5,False,580,572,98.6,8,1.4,False
+17031530503,Census Tract 5305.03,West Pullman,1917,1867,97.4,50,2.6,False,1869,1832,98.0,37,2.0,False
+17031530600,Census Tract 5306,West Pullman,817,778,95.2,39,4.8,False,703,683,97.2,20,2.8,False
+17031540101,Census Tract 5401.01,Riverdale,159,146,91.8,13,8.2,False,139,132,95.0,7,5.0,False
+17031540102,Census Tract 5401.02,Riverdale,330,323,97.9,7,2.1,False,216,211,97.7,5,2.3,False
+17031550100,Census Tract 5501,Hegewisch,1991,1871,94.0,120,6.0,False,1657,1588,95.8,69,4.2,False
+17031550200,Census Tract 5502,Hegewisch,1031,1011,98.1,20,1.9,False,988,976,98.8,12,1.2,False
+17031560100,Census Tract 5601,Garfield Ridge,274,264,96.4,10,3.6,False,239,231,96.7,8,3.3,False
+17031560200,Census Tract 5602,Garfield Ridge,524,522,99.6,2,0.4,False,518,516,99.6,2,0.4,False
+17031560300,Census Tract 5603,Garfield Ridge,959,941,98.1,18,1.9,False,937,936,99.9,1,0.1,False
+17031560400,Census Tract 5604,Garfield Ridge,446,424,95.1,22,4.9,False,419,419,100.0,0,0.0,False
+17031560700,Census Tract 5607,Garfield Ridge,941,902,95.9,39,4.1,False,746,742,99.5,4,0.5,False
+17031560800,Census Tract 5608,Garfield Ridge,1794,1731,96.5,63,3.5,False,1627,1609,98.9,18,1.1,False
+17031560900,Census Tract 5609,Garfield Ridge,1897,1873,98.7,24,1.3,False,1851,1844,99.6,7,0.4,False
+17031561000,Census Tract 5610,Garfield Ridge,1897,1855,97.8,42,2.2,False,1813,1798,99.2,15,0.8,False
+17031561100,Census Tract 5611,Garfield Ridge,1900,1881,99.0,19,1.0,False,1835,1822,99.3,13,0.7,False
+17031570100,Census Tract 5701,Archer Heights,256,248,96.9,8,3.1,False,182,182,100.0,0,0.0,False
+17031570200,Census Tract 5702,Archer Heights,486,475,97.7,11,2.3,False,423,420,99.3,3,0.7,False
+17031570300,Census Tract 5703,Archer Heights,1180,1149,97.4,31,2.6,False,739,737,99.7,2,0.3,False
+17031570400,Census Tract 5704,Archer Heights,294,269,91.5,25,8.5,False,164,161,98.2,3,1.8,False
+17031570500,Census Tract 5705,Archer Heights,470,455,96.8,15,3.2,False,317,317,100.0,0,0.0,False
+17031580100,Census Tract 5801,Brighton Park,639,524,82.0,115,18.0,False,341,338,99.1,3,0.9,False
+17031580200,Census Tract 5802,Brighton Park,626,606,96.8,20,3.2,False,405,397,98.0,8,2.0,False
+17031580300,Census Tract 5803,Brighton Park,435,424,97.5,11,2.5,False,239,235,98.3,4,1.7,False
+17031580400,Census Tract 5804,Brighton Park,829,800,96.5,29,3.5,False,454,452,99.6,2,0.4,False
+17031580501,Census Tract 5805.01,Brighton Park,764,743,97.3,21,2.7,False,191,189,99.0,2,1.0,False
+17031580502,Census Tract 5805.02,Brighton Park,757,733,96.8,24,3.2,False,230,225,97.8,5,2.2,False
+17031580600,Census Tract 5806,Brighton Park,775,758,97.8,17,2.2,False,242,240,99.2,2,0.8,False
+17031580700,Census Tract 5807,Brighton Park,952,932,97.9,20,2.1,False,449,445,99.1,4,0.9,False
+17031580800,Census Tract 5808,Brighton Park,283,276,97.5,7,2.5,False,102,102,100.0,0,0.0,False
+17031590500,Census Tract 5905,McKinley Park,384,323,84.1,61,15.9,False,132,127,96.2,5,3.8,False
+17031590600,Census Tract 5906,McKinley Park,674,638,94.7,36,5.3,False,297,294,99.0,3,1.0,False
+17031590700,Census Tract 5907,McKinley Park,566,522,92.2,44,7.8,False,207,201,97.1,6,2.9,False
+17031600400,Census Tract 6004,Bridgeport,705,605,85.8,100,14.2,False,241,231,95.9,10,4.1,False
+17031600600,Census Tract 6006,Bridgeport,617,577,93.5,40,6.5,False,303,286,94.4,17,5.6,False
+17031600700,Census Tract 6007,Bridgeport,644,569,88.4,75,11.6,False,365,345,94.5,20,5.5,False
+17031600900,Census Tract 6009,Bridgeport,692,578,83.5,114,16.5,False,247,241,97.6,6,2.4,False
+17031610300,Census Tract 6103,New City,570,509,89.3,61,10.7,False,158,156,98.7,2,1.3,False
+17031610400,Census Tract 6104,New City,228,191,83.8,37,16.2,False,41,38,92.7,3,7.3,False
+17031610800,Census Tract 6108,New City,424,407,96.0,17,4.0,False,256,243,94.9,13,5.1,False
+17031611200,Census Tract 6112,New City,368,347,94.3,21,5.7,False,97,96,99.0,1,1.0,False
+17031611300,Census Tract 6113,New City,459,427,93.0,32,7.0,False,146,143,97.9,3,2.1,False
+17031611400,Census Tract 6114,New City,479,456,95.2,23,4.8,False,140,140,100.0,0,0.0,False
+17031611500,Census Tract 6115,New City,482,451,93.6,31,6.4,False,174,172,98.9,2,1.1,False
+17031611600,Census Tract 6116,New City,376,367,97.6,9,2.4,False,217,212,97.7,5,2.3,False
+17031611700,Census Tract 6117,New City,354,337,95.2,17,4.8,False,127,123,96.9,4,3.1,False
+17031611800,Census Tract 6118,New City,415,397,95.7,18,4.3,False,156,152,97.4,4,2.6,False
+17031611900,Census Tract 6119,New City,345,321,93.0,24,7.0,False,119,114,95.8,5,4.2,False
+17031612000,Census Tract 6120,New City,330,322,97.6,8,2.4,False,134,131,97.8,3,2.2,False
+17031612100,Census Tract 6121,New City,277,267,96.4,10,3.6,False,157,153,97.5,4,2.5,False
+17031612200,Census Tract 6122,New City,617,586,95.0,31,5.0,False,255,249,97.6,6,2.4,False
+17031620100,Census Tract 6201,West Elsdon,1069,1034,96.7,35,3.3,False,1011,1004,99.3,7,0.7,False
+17031620200,Census Tract 6202,West Elsdon,504,482,95.6,22,4.4,False,396,395,99.7,1,0.3,False
+17031620300,Census Tract 6203,West Elsdon,1554,1499,96.5,55,3.5,False,1234,1226,99.4,8,0.6,False
+17031620400,Census Tract 6204,West Elsdon,1119,1089,97.3,30,2.7,False,1003,983,98.0,20,2.0,False
+17031630300,Census Tract 6303,Gage Park,855,823,96.3,32,3.7,False,633,622,98.3,11,1.7,False
+17031630400,Census Tract 6304,Gage Park,1109,1082,97.6,27,2.4,False,722,716,99.2,6,0.8,False
+17031630500,Census Tract 6305,Gage Park,946,920,97.3,26,2.7,False,546,534,97.8,12,2.2,False
+17031630600,Census Tract 6306,Gage Park,515,483,93.8,32,6.2,False,266,263,98.9,3,1.1,False
+17031630800,Census Tract 6308,Gage Park,1108,1056,95.3,52,4.7,False,924,919,99.5,5,0.5,False
+17031630900,Census Tract 6309,Gage Park,932,903,96.9,29,3.1,False,810,805,99.4,5,0.6,False
+17031640100,Census Tract 6401,Clearing,307,267,87.0,40,13.0,False,181,180,99.4,1,0.6,False
+17031640300,Census Tract 6403,Clearing,1893,1851,97.8,42,2.2,False,1722,1712,99.4,10,0.6,False
+17031640400,Census Tract 6404,Clearing,1032,997,96.6,35,3.4,False,971,964,99.3,7,0.7,False
+17031640500,Census Tract 6405,Clearing,995,829,83.3,166,16.7,False,796,793,99.6,3,0.4,False
+17031640600,Census Tract 6406,Clearing,951,831,87.4,120,12.6,False,723,719,99.4,4,0.6,False
+17031640700,Census Tract 6407,Clearing,1015,944,93.0,71,7.0,False,511,509,99.6,2,0.4,False
+17031640800,Census Tract 6408,Clearing,431,422,97.9,9,2.1,False,393,393,100.0,0,0.0,False
+17031650100,Census Tract 6501,West Lawn,1006,966,96.0,40,4.0,False,891,882,99.0,9,1.0,False
+17031650200,Census Tract 6502,West Lawn,1557,1531,98.3,26,1.7,False,1222,1219,99.8,3,0.2,False
+17031650301,Census Tract 6503.01,West Lawn,1364,1338,98.1,26,1.9,False,1263,1257,99.5,6,0.5,False
+17031650302,Census Tract 6503.02,West Lawn,1006,980,97.4,26,2.6,False,963,953,99.0,10,1.0,False
+17031650400,Census Tract 6504,West Lawn,1559,1537,98.6,22,1.4,False,1492,1482,99.3,10,0.7,False
+17031650500,Census Tract 6505,West Lawn,924,899,97.3,25,2.7,False,859,847,98.6,12,1.4,False
+17031660301,Census Tract 6603.01,Chicago Lawn,234,212,90.6,22,9.4,False,134,134,100.0,0,0.0,False
+17031660302,Census Tract 6603.02,Chicago Lawn,813,765,94.1,48,5.9,False,595,592,99.5,3,0.5,False
+17031660400,Census Tract 6604,Chicago Lawn,1016,979,96.4,37,3.6,False,867,859,99.1,8,0.9,False
+17031660500,Census Tract 6605,Chicago Lawn,923,877,95.0,46,5.0,False,751,736,98.0,15,2.0,False
+17031660600,Census Tract 6606,Chicago Lawn,1023,922,90.1,101,9.9,False,674,669,99.3,5,0.7,False
+17031660700,Census Tract 6607,Chicago Lawn,537,520,96.8,17,3.2,False,485,479,98.8,6,1.2,False
+17031660800,Census Tract 6608,Chicago Lawn,997,929,93.2,68,6.8,False,647,644,99.5,3,0.5,False
+17031660900,Census Tract 6609,Chicago Lawn,785,714,91.0,71,9.0,False,292,284,97.3,8,2.7,False
+17031661000,Census Tract 6610,Chicago Lawn,1390,1353,97.3,37,2.7,False,1067,1059,99.3,8,0.7,False
+17031661100,Census Tract 6611,Chicago Lawn,1612,1582,98.1,30,1.9,False,1427,1422,99.6,5,0.4,False
+17031670100,Census Tract 6701,West Englewood,314,302,96.2,12,3.8,False,136,135,99.3,1,0.7,False
+17031670200,Census Tract 6702,West Englewood,280,266,95.0,14,5.0,False,136,132,97.1,4,2.9,False
+17031670300,Census Tract 6703,West Englewood,282,269,95.4,13,4.6,False,119,116,97.5,3,2.5,False
+17031670400,Census Tract 6704,West Englewood,403,388,96.3,15,3.7,False,253,247,97.6,6,2.4,False
+17031670500,Census Tract 6705,West Englewood,288,274,95.1,14,4.9,False,222,218,98.2,4,1.8,False
+17031670600,Census Tract 6706,West Englewood,359,337,93.9,22,6.1,False,304,289,95.1,15,4.9,False
+17031670700,Census Tract 6707,West Englewood,298,285,95.6,13,4.4,False,214,210,98.1,4,1.9,False
+17031670800,Census Tract 6708,West Englewood,376,354,94.1,22,5.9,False,223,217,97.3,6,2.7,False
+17031670900,Census Tract 6709,West Englewood,342,323,94.4,19,5.6,False,196,187,95.4,9,4.6,False
+17031671100,Census Tract 6711,West Englewood,257,242,94.2,15,5.8,False,149,143,96.0,6,4.0,False
+17031671200,Census Tract 6712,West Englewood,234,221,94.4,13,5.6,False,124,122,98.4,2,1.6,False
+17031671300,Census Tract 6713,West Englewood,551,529,96.0,22,4.0,False,429,415,96.7,14,3.3,False
+17031671400,Census Tract 6714,West Englewood,464,448,96.6,16,3.4,False,414,405,97.8,9,2.2,False
+17031671500,Census Tract 6715,West Englewood,737,707,95.9,30,4.1,False,554,539,97.3,15,2.7,False
+17031671600,Census Tract 6716,West Englewood,452,416,92.0,36,8.0,False,274,266,97.1,8,2.9,False
+17031671800,Census Tract 6718,West Englewood,401,381,95.0,20,5.0,False,353,340,96.3,13,3.7,False
+17031671900,Census Tract 6719,West Englewood,333,326,97.9,7,2.1,False,287,281,97.9,6,2.1,False
+17031672000,Census Tract 6720,West Englewood,1129,1112,98.5,17,1.5,False,1078,1065,98.8,13,1.2,False
+17031680500,Census Tract 6805,Englewood,299,279,93.3,20,6.7,False,112,107,95.5,5,4.5,False
+17031680600,Census Tract 6806,Englewood,269,243,90.3,26,9.7,False,102,96,94.1,6,5.9,False
+17031680900,Census Tract 6809,Englewood,383,284,74.2,99,25.8,False,160,153,95.6,7,4.4,False
+17031681000,Census Tract 6810,Englewood,629,584,92.8,45,7.2,False,220,211,95.9,9,4.1,False
+17031681100,Census Tract 6811,Englewood,660,613,92.9,47,7.1,False,278,270,97.1,8,2.9,False
+17031681200,Census Tract 6812,Englewood,435,369,84.8,66,15.2,False,182,174,95.6,8,4.4,False
+17031681300,Census Tract 6813,Englewood,422,380,90.0,42,10.0,False,114,112,98.2,2,1.8,False
+17031681400,Census Tract 6814,Englewood,801,763,95.3,38,4.7,False,608,588,96.7,20,3.3,False
+17031690300,Census Tract 6903,Greater Grand Crossing,186,149,80.1,37,19.9,False,75,74,98.7,1,1.3,False
+17031690400,Census Tract 6904,Greater Grand Crossing,683,615,90.0,68,10.0,False,295,290,98.3,5,1.7,False
+17031690500,Census Tract 6905,Greater Grand Crossing,193,174,90.2,19,9.8,False,71,69,97.2,2,2.8,False
+17031690900,Census Tract 6909,Greater Grand Crossing,903,816,90.4,87,9.6,False,307,297,96.7,10,3.3,False
+17031691000,Census Tract 6910,Greater Grand Crossing,640,597,93.3,43,6.7,False,358,356,99.4,2,0.6,False
+17031691100,Census Tract 6911,Greater Grand Crossing,510,452,88.6,58,11.4,False,184,176,95.7,8,4.3,False
+17031691200,Census Tract 6912,Greater Grand Crossing,468,417,89.1,51,10.9,False,228,221,96.9,7,3.1,False
+17031691300,Census Tract 6913,Greater Grand Crossing,691,651,94.2,40,5.8,False,588,579,98.5,9,1.5,False
+17031691400,Census Tract 6914,Greater Grand Crossing,1018,958,94.1,60,5.9,False,758,749,98.8,9,1.2,False
+17031691500,Census Tract 6915,Greater Grand Crossing,401,368,91.8,33,8.2,False,242,233,96.3,9,3.7,False
+17031700100,Census Tract 7001,Ashburn,944,920,97.5,24,2.5,False,903,901,99.8,2,0.2,False
+17031700200,Census Tract 7002,Ashburn,1695,1681,99.2,14,0.8,False,1665,1663,99.9,2,0.1,False
+17031700301,Census Tract 7003.01,Ashburn,1640,1633,99.6,7,0.4,False,1622,1620,99.9,2,0.1,False
+17031700302,Census Tract 7003.02,Ashburn,1657,1641,99.0,16,1.0,False,1603,1603,100.0,0,0.0,False
+17031700401,Census Tract 7004.01,Ashburn,1812,1755,96.9,57,3.1,False,1721,1699,98.7,22,1.3,False
+17031700402,Census Tract 7004.02,Ashburn,1280,1252,97.8,28,2.2,False,1264,1241,98.2,23,1.8,False
+17031700501,Census Tract 7005.01,Ashburn,2325,2271,97.7,54,2.3,False,2229,2216,99.4,13,0.6,False
+17031700502,Census Tract 7005.02,Ashburn,960,947,98.6,13,1.4,False,946,943,99.7,3,0.3,False
+17031710100,Census Tract 7101,Auburn Gresham,192,166,86.5,26,13.5,False,70,65,92.9,5,7.1,False
+17031710200,Census Tract 7102,Auburn Gresham,788,720,91.4,68,8.6,False,419,414,98.8,5,1.2,False
+17031710300,Census Tract 7103,Auburn Gresham,250,228,91.2,22,8.8,False,165,162,98.2,3,1.8,False
+17031710400,Census Tract 7104,Auburn Gresham,1469,1432,97.5,37,2.5,False,1239,1236,99.8,3,0.2,False
+17031710500,Census Tract 7105,Auburn Gresham,787,705,89.6,82,10.4,False,496,485,97.8,11,2.2,False
+17031710600,Census Tract 7106,Auburn Gresham,320,294,91.9,26,8.1,False,185,184,99.5,1,0.5,False
+17031710700,Census Tract 7107,Auburn Gresham,657,597,90.9,60,9.1,False,389,389,100.0,0,0.0,False
+17031710800,Census Tract 7108,Auburn Gresham,1016,958,94.3,58,5.7,False,346,341,98.6,5,1.4,False
+17031710900,Census Tract 7109,Auburn Gresham,524,486,92.7,38,7.3,False,404,393,97.3,11,2.7,False
+17031711000,Census Tract 7110,Auburn Gresham,870,819,94.1,51,5.9,False,657,647,98.5,10,1.5,False
+17031711100,Census Tract 7111,Auburn Gresham,737,691,93.8,46,6.2,False,629,621,98.7,8,1.3,False
+17031711200,Census Tract 7112,Auburn Gresham,1578,1512,95.8,66,4.2,False,1396,1372,98.3,24,1.7,False
+17031711300,Census Tract 7113,Auburn Gresham,455,415,91.2,40,8.8,False,394,380,96.4,14,3.6,False
+17031711400,Census Tract 7114,Auburn Gresham,735,715,97.3,20,2.7,False,637,629,98.7,8,1.3,False
+17031711500,Census Tract 7115,Auburn Gresham,842,829,98.5,13,1.5,False,792,782,98.7,10,1.3,False
+17031720100,Census Tract 7201,Beverly,1297,1241,95.7,56,4.3,False,1263,1218,96.4,45,3.6,False
+17031720200,Census Tract 7202,Beverly,1309,1245,95.1,64,4.9,False,1213,1195,98.5,18,1.5,False
+17031720300,Census Tract 7203,Beverly,1375,1341,97.5,34,2.5,False,1338,1315,98.3,23,1.7,False
+17031720400,Census Tract 7204,Beverly,743,734,98.8,9,1.2,False,731,730,99.9,1,0.1,False
+17031720500,Census Tract 7205,Beverly,731,693,94.8,38,5.2,False,675,668,99.0,7,1.0,False
+17031720600,Census Tract 7206,Beverly,599,582,97.2,17,2.8,False,552,540,97.8,12,2.2,False
+17031720700,Census Tract 7207,Beverly,800,719,89.9,81,10.1,False,697,689,98.9,8,1.1,False
+17031730100,Census Tract 7301,Washington Heights,959,946,98.6,13,1.4,False,952,940,98.7,12,1.3,False
+17031730201,Census Tract 7302.01,Washington Heights,1307,1192,91.2,115,8.8,False,962,956,99.4,6,0.6,False
+17031730202,Census Tract 7302.02,Washington Heights,1007,980,97.3,27,2.7,False,925,909,98.3,16,1.7,False
+17031730300,Census Tract 7303,Washington Heights,338,324,95.9,14,4.1,False,325,322,99.1,3,0.9,False
+17031730400,Census Tract 7304,Washington Heights,1265,1245,98.4,20,1.6,False,1194,1185,99.2,9,0.8,False
+17031730500,Census Tract 7305,Washington Heights,1646,1603,97.4,43,2.6,False,1600,1566,97.9,34,2.1,False
+17031730600,Census Tract 7306,Washington Heights,1150,1122,97.6,28,2.4,False,1076,1058,98.3,18,1.7,False
+17031730700,Census Tract 7307,Washington Heights,870,820,94.3,50,5.7,False,841,792,94.2,49,5.8,False
+17031740100,Census Tract 7401,Mount Greenwood,1341,1231,91.8,110,8.2,False,1295,1215,93.8,80,6.2,False
+17031740200,Census Tract 7402,Mount Greenwood,1942,1912,98.5,30,1.5,False,1932,1908,98.8,24,1.2,False
+17031740300,Census Tract 7403,Mount Greenwood,1692,1658,98.0,34,2.0,False,1652,1632,98.8,20,1.2,False
+17031740400,Census Tract 7404,Mount Greenwood,1540,1497,97.2,43,2.8,False,1509,1476,97.8,33,2.2,False
+17031750100,Census Tract 7501,Morgan Park,1327,1288,97.1,39,2.9,False,1226,1199,97.8,27,2.2,False
+17031750200,Census Tract 7502,Morgan Park,903,856,94.8,47,5.2,False,841,819,97.4,22,2.6,False
+17031750300,Census Tract 7503,Morgan Park,834,790,94.7,44,5.3,False,752,739,98.3,13,1.7,False
+17031750400,Census Tract 7504,Morgan Park,1121,1068,95.3,53,4.7,False,1065,1042,97.8,23,2.2,False
+17031750500,Census Tract 7505,Morgan Park,1578,1473,93.3,105,6.7,False,1443,1408,97.6,35,2.4,False
+17031750600,Census Tract 7506,Morgan Park,1392,1338,96.1,54,3.9,False,1226,1184,96.6,42,3.4,False
+17031760801,Census Tract 7608.01,O'Hare,114,9,7.9,105,92.1,False,0,0,,0,,True
+17031760802,Census Tract 7608.02,O'Hare,690,679,98.4,11,1.6,False,613,605,98.7,8,1.3,False
+17031760803,Census Tract 7608.03,O'Hare,466,264,56.7,202,43.3,False,95,95,100.0,0,0.0,False
+17031770902,Census Tract 7709.02,O'Hare,9,0,0.0,9,100.0,True,0,0,,0,,True
+17031810400,Census Tract 8104,Norwood Park,72,64,88.9,8,11.1,False,71,64,90.1,7,9.9,False
+17031823304,Census Tract 8233.04,Morgan Park,1,1,100.0,0,0.0,True,0,0,,0,,True
+17031830500,Census Tract 8305,South Lawndale,783,776,99.1,7,0.9,False,568,566,99.6,2,0.4,False
+17031830600,Census Tract 8306,Rogers Park,418,304,72.7,114,27.3,False,138,137,99.3,1,0.7,False
+17031830700,Census Tract 8307,Uptown,169,42,24.9,127,75.1,False,11,10,90.9,1,9.1,True
+17031830800,Census Tract 8308,Lincoln Square,198,111,56.1,87,43.9,False,64,63,98.4,1,1.6,False
+17031830900,Census Tract 8309,Logan Square,526,371,70.5,155,29.5,False,174,158,90.8,16,9.2,False
+17031831000,Census Tract 8310,Logan Square,492,322,65.4,170,34.6,False,211,192,91.0,19,9.0,False
+17031831100,Census Tract 8311,Avondale,1195,1028,86.0,167,14.0,False,315,310,98.4,5,1.6,False
+17031831200,Census Tract 8312,Hermosa,692,660,95.4,32,4.6,False,273,272,99.6,1,0.4,False
+17031831300,Census Tract 8313,Austin,216,209,96.8,7,3.2,False,137,137,100.0,0,0.0,False
+17031831400,Census Tract 8314,Austin,520,482,92.7,38,7.3,False,281,273,97.2,8,2.8,False
+17031831500,Census Tract 8315,Belmont Cragin,765,718,93.9,47,6.1,False,606,604,99.7,2,0.3,False
+17031831600,Census Tract 8316,Montclare,1350,1268,93.9,82,6.1,False,1051,1041,99.0,10,1.0,False
+17031831700,Census Tract 8317,Portage Park,516,438,84.9,78,15.1,False,378,351,92.9,27,7.1,False
+17031831800,Census Tract 8318,North Park,950,878,92.4,72,7.6,False,558,556,99.6,2,0.4,False
+17031831900,Census Tract 8319,Lake View,452,317,70.1,135,29.9,False,157,148,94.3,9,5.7,False
+17031832000,Census Tract 8320,Lake View,204,94,46.1,110,53.9,False,5,5,100.0,0,0.0,True
+17031832100,Census Tract 8321,Lake View,240,129,53.8,111,46.2,False,5,5,100.0,0,0.0,True
+17031832200,Census Tract 8322,Logan Square,682,516,75.7,166,24.3,False,245,226,92.2,19,7.8,False
+17031832300,Census Tract 8323,Logan Square,419,279,66.6,140,33.4,False,175,156,89.1,19,10.9,False
+17031832400,Census Tract 8324,Logan Square,616,407,66.1,209,33.9,False,188,171,91.0,17,9.0,False
+17031832500,Census Tract 8325,Lincoln Park,534,399,74.7,135,25.3,False,239,215,90.0,24,10.0,False
+17031832600,Census Tract 8326,Lincoln Park,767,544,70.9,223,29.1,False,265,236,89.1,29,10.9,False
+17031832900,Census Tract 8329,Near West Side,354,195,55.1,159,44.9,False,31,30,96.8,1,3.2,False
+17031833000,Census Tract 8330,Near West Side,268,39,14.6,229,85.4,False,5,5,100.0,0,0.0,True
+17031833100,Census Tract 8331,Near West Side,518,175,33.8,343,66.2,False,20,17,85.0,3,15.0,True
+17031833300,Census Tract 8333,Near West Side,460,205,44.6,255,55.4,False,33,29,87.9,4,12.1,False
+17031833900,Census Tract 8339,South Chicago,340,295,86.8,45,13.2,False,96,93,96.9,3,3.1,False
+17031834000,Census Tract 8340,Roseland,380,339,89.2,41,10.8,False,308,297,96.4,11,3.6,False
+17031834200,Census Tract 8342,South Shore,998,912,91.4,86,8.6,False,435,429,98.6,6,1.4,False
+17031834300,Census Tract 8343,Avalon Park,2253,2039,90.5,214,9.5,False,1964,1859,94.7,105,5.3,False
+17031834400,Census Tract 8344,Woodlawn,538,391,72.7,147,27.3,False,161,155,96.3,6,3.7,False
+17031834500,Census Tract 8345,Washington Park,155,113,72.9,42,27.1,False,40,37,92.5,3,7.5,False
+17031834600,Census Tract 8346,Englewood,553,490,88.6,63,11.4,False,248,234,94.4,14,5.6,False
+17031834700,Census Tract 8347,Englewood,396,362,91.4,34,8.6,False,133,131,98.5,2,1.5,False
+17031834800,Census Tract 8348,Englewood,379,354,93.4,25,6.6,False,139,137,98.6,2,1.4,False
+17031834900,Census Tract 8349,West Englewood,394,357,90.6,37,9.4,False,236,226,95.8,10,4.2,False
+17031835000,Census Tract 8350,Chicago Lawn,995,922,92.7,73,7.3,False,570,564,98.9,6,1.1,False
+17031835100,Census Tract 8351,Gage Park,954,930,97.5,24,2.5,False,720,717,99.6,3,0.4,False
+17031835200,Census Tract 8352,Garfield Ridge,464,435,93.8,29,6.2,False,398,396,99.5,2,0.5,False
+17031835500,Census Tract 8355,Fuller Park,365,327,89.6,38,10.4,False,123,113,91.9,10,8.1,False
+17031835600,Census Tract 8356,Fuller Park,227,215,94.7,12,5.3,False,111,108,97.3,3,2.7,False
+17031835800,Census Tract 8358,Grand Boulevard,242,127,52.5,115,47.5,False,55,51,92.7,4,7.3,False
+17031836000,Census Tract 8360,Grand Boulevard,419,300,71.6,119,28.4,False,139,123,88.5,16,11.5,False
+17031836100,Census Tract 8361,Washington Park,169,89,52.7,80,47.3,False,18,17,94.4,1,5.6,True
+17031836200,Census Tract 8362,Hyde Park,30,22,73.3,8,26.7,False,15,15,100.0,0,0.0,True
+17031836300,Census Tract 8363,Hyde Park,98,45,45.9,53,54.1,False,16,12,75.0,4,25.0,True
+17031836400,Census Tract 8364,Oakland,369,265,71.8,104,28.2,False,141,132,93.6,9,6.4,False
+17031836500,Census Tract 8365,Oakland,125,52,41.6,73,58.4,False,23,21,91.3,2,8.7,True
+17031836600,Census Tract 8366,Humboldt Park,465,425,91.4,40,8.6,False,223,217,97.3,6,2.7,False
+17031836700,Census Tract 8367,Humboldt Park,374,307,82.1,67,17.9,False,98,95,96.9,3,3.1,False
+17031836800,Census Tract 8368,East Garfield Park,378,319,84.4,59,15.6,False,59,57,96.6,2,3.4,False
+17031836900,Census Tract 8369,East Garfield Park,166,114,68.7,52,31.3,False,20,19,95.0,1,5.0,True
+17031837000,Census Tract 8370,East Garfield Park,344,279,81.1,65,18.9,False,45,45,100.0,0,0.0,False
+17031837100,Census Tract 8371,East Garfield Park,349,318,91.1,31,8.9,False,77,75,97.4,2,2.6,False
+17031837300,Census Tract 8373,East Garfield Park,374,303,81.0,71,19.0,False,60,42,70.0,18,30.0,False
+17031837400,Census Tract 8374,East Garfield Park,370,316,85.4,54,14.6,False,60,59,98.3,1,1.7,False
+17031837800,Census Tract 8378,Near West Side,211,144,68.2,67,31.8,False,56,53,94.6,3,5.4,False
+17031838000,Census Tract 8380,Near West Side,347,187,53.9,160,46.1,False,60,57,95.0,3,5.0,False
+17031838100,Census Tract 8381,Near West Side,56,23,41.1,33,58.9,False,7,6,85.7,1,14.3,True
+17031838200,Census Tract 8382,Near West Side,205,186,90.7,19,9.3,False,28,28,100.0,0,0.0,False
+17031838300,Census Tract 8383,Near North Side,75,6,8.0,69,92.0,False,1,1,100.0,0,0.0,True
+17031838600,Census Tract 8386,North Lawndale,165,106,64.2,59,35.8,False,4,4,100.0,0,0.0,True
+17031838700,Census Tract 8387,North Lawndale,545,463,85.0,82,15.0,False,107,105,98.1,2,1.9,False
+17031838800,Census Tract 8388,South Deering,584,551,94.3,33,5.7,False,448,427,95.3,21,4.7,False
+17031839000,Census Tract 8390,Loop,69,1,1.4,68,98.6,False,0,0,,0,,True
+17031839100,Census Tract 8391,Loop,48,1,2.1,47,97.9,False,0,0,,0,,True
+17031839200,Census Tract 8392,Douglas,112,72,64.3,40,35.7,False,2,2,100.0,0,0.0,True
+17031839500,Census Tract 8395,Douglas,293,255,87.0,38,13.0,False,123,116,94.3,7,5.7,False
+17031839600,Census Tract 8396,Douglas,333,273,82.0,60,18.0,False,90,80,88.9,10,11.1,False
+17031839700,Census Tract 8397,Bridgeport,973,785,80.7,188,19.3,False,472,346,73.3,126,26.7,False
+17031839800,Census Tract 8398,Bridgeport,532,484,91.0,48,9.0,False,184,180,97.8,4,2.2,False
+17031839900,Census Tract 8399,Bridgeport,1099,976,88.8,123,11.2,False,585,573,97.9,12,2.1,False
+17031840000,Census Tract 8400,Bridgeport,775,691,89.2,84,10.8,False,501,469,93.6,32,6.4,False
+17031840100,Census Tract 8401,Bridgeport,506,471,93.1,35,6.9,False,139,136,97.8,3,2.2,False
+17031840200,Census Tract 8402,Bridgeport,562,476,84.7,86,15.3,False,309,296,95.8,13,4.2,False
+17031840300,Census Tract 8403,McKinley Park,957,805,84.1,152,15.9,False,586,574,98.0,12,2.0,False
+17031840400,Census Tract 8404,McKinley Park,771,661,85.7,110,14.3,False,383,379,99.0,4,1.0,False
+17031840700,Census Tract 8407,South Lawndale,482,413,85.7,69,14.3,False,149,144,96.6,5,3.4,False
+17031840800,Census Tract 8408,South Lawndale,447,424,94.9,23,5.1,False,120,118,98.3,2,1.7,False
+17031841000,Census Tract 8410,Near South Side,141,1,0.7,140,99.3,False,0,0,,0,,True
+17031841100,Census Tract 8411,Armour Square,919,607,66.1,312,33.9,False,113,95,84.1,18,15.9,False
+17031841200,Census Tract 8412,Lower West Side,679,602,88.7,77,11.3,False,157,156,99.4,1,0.6,False
+17031841300,Census Tract 8413,Lower West Side,677,574,84.8,103,15.2,False,158,155,98.1,3,1.9,False
+17031841500,Census Tract 8415,North Lawndale,356,274,77.0,82,23.0,False,50,46,92.0,4,8.0,False
+17031841700,Census Tract 8417,South Lawndale,190,155,81.6,35,18.4,False,51,50,98.0,1,2.0,False
+17031841800,Census Tract 8418,Greater Grand Crossing,662,626,94.6,36,5.4,False,395,384,97.2,11,2.8,False
+17031841900,Census Tract 8419,Near West Side,324,34,10.5,290,89.5,False,36,13,36.1,23,63.9,False
+17031842000,Census Tract 8420,Douglas,129,99,76.7,30,23.3,False,45,39,86.7,6,13.3,False
+17031842100,Census Tract 8421,Humboldt Park,1206,1180,97.8,26,2.2,False,708,706,99.7,2,0.3,False
+17031842200,Census Tract 8422,Near North Side,191,14,7.3,177,92.7,False,8,8,100.0,0,0.0,True
+17031842300,Census Tract 8423,West Town,503,153,30.4,350,69.6,False,33,31,93.9,2,6.1,False
+17031842400,Census Tract 8424,Chatham,1011,965,95.5,46,4.5,False,829,816,98.4,13,1.6,False
+17031842500,Census Tract 8425,Greater Grand Crossing,141,104,73.8,37,26.2,False,70,69,98.6,1,1.4,False
+17031842600,Census Tract 8426,New City,1037,964,93.0,73,7.0,False,582,549,94.3,33,5.7,False
+17031842800,Census Tract 8428,Brighton Park,1064,1034,97.2,30,2.8,False,350,345,98.6,5,1.4,False
+17031842900,Census Tract 8429,Near West Side,97,60,61.9,37,38.1,False,45,43,95.6,2,4.4,False
+17031843000,Census Tract 8430,North Lawndale,340,280,82.4,60,17.6,False,72,70,97.2,2,2.8,False
+17031843100,Census Tract 8431,North Lawndale,242,177,73.1,65,26.9,False,20,18,90.0,2,10.0,True
+17031843200,Census Tract 8432,Lower West Side,413,370,89.6,43,10.4,False,125,121,96.8,4,3.2,False
+17031843300,Census Tract 8433,North Lawndale,172,145,84.3,27,15.7,False,43,39,90.7,4,9.3,False
+17031843400,Census Tract 8434,North Lawndale,287,266,92.7,21,7.3,False,113,113,100.0,0,0.0,False
+17031843500,Census Tract 8435,South Lawndale,159,152,95.6,7,4.4,False,74,73,98.6,1,1.4,False
+17031843600,Census Tract 8436,Grand Boulevard,417,294,70.5,123,29.5,False,112,97,86.6,15,13.4,False
+17031843700,Census Tract 8437,North Center,513,441,86.0,72,14.0,False,303,293,96.7,10,3.3,False
+17031843800,Census Tract 8438,New City,513,494,96.3,19,3.7,False,279,274,98.2,5,1.8,False
+17031843900,Census Tract 8439,Woodlawn,199,124,62.3,75,37.7,False,25,23,92.0,2,8.0,False
+17031844600,Census Tract 8446,Grand Boulevard,115,51,44.3,64,55.7,False,13,10,76.9,3,23.1,True
+17031844700,Census Tract 8447,North Lawndale,394,369,93.7,25,6.3,False,89,83,93.3,6,6.7,False

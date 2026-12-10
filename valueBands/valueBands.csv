@@ -1,21 +1,21 @@
-series,eligibility,band_order,band,band_min,buildings,not_on_list,pct_not_on_list,median_market_value
-Mixed-use buildings,Depends,1,Under $150k,0,1012,357,35.3,111000
-Mixed-use buildings,Depends,2,$150k-$250k,150000,1574,620,39.4,196000
-Mixed-use buildings,Depends,3,$250k-$400k,250000,2064,729,35.3,320000
-Mixed-use buildings,Depends,4,$400k-$700k,400000,3065,1034,33.7,510000
-Mixed-use buildings,Depends,5,$700k+,700000,3077,1513,49.2,1038000
-Rowhouses and townhomes,Depends,1,Under $150k,0,5927,595,10.0,71000
-Rowhouses and townhomes,Depends,2,$150k-$250k,150000,2714,639,23.5,200000
-Rowhouses and townhomes,Depends,3,$250k-$400k,250000,4244,1820,42.9,320000
-Rowhouses and townhomes,Depends,4,$400k-$700k,400000,5983,3388,56.6,520000
-Rowhouses and townhomes,Depends,5,$700k+,700000,4152,2304,55.5,880000
-Single-family homes,Eligible,1,Under $150k,0,70648,1843,2.6,107000
-Single-family homes,Eligible,2,$150k-$250k,150000,68536,825,1.2,200000
-Single-family homes,Eligible,3,$250k-$400k,250000,80643,777,1.0,310000
-Single-family homes,Eligible,4,$400k-$700k,400000,38163,1090,2.9,480000
-Single-family homes,Eligible,5,$700k+,700000,20580,1982,9.6,1085000
-Two- to four-unit buildings,Eligible,1,Under $150k,0,7825,426,5.4,120000
-Two- to four-unit buildings,Eligible,2,$150k-$250k,150000,21458,653,3.0,207000
-Two- to four-unit buildings,Eligible,3,$250k-$400k,250000,28079,786,2.8,310000
-Two- to four-unit buildings,Eligible,4,$400k-$700k,400000,36137,1163,3.2,500000
-Two- to four-unit buildings,Eligible,5,$700k+,700000,14427,1296,9.0,863000
+series,eligibility,band_order,band,band_min,buildings,on_list,pct_on_list,not_on_list,pct_not_on_list,median_market_value
+Mixed-use buildings,Depends,1,Under $150k,0,1012,655,64.7,357,35.3,111000
+Mixed-use buildings,Depends,2,$150k-$250k,150000,1574,954,60.6,620,39.4,196000
+Mixed-use buildings,Depends,3,$250k-$400k,250000,2064,1335,64.7,729,35.3,320000
+Mixed-use buildings,Depends,4,$400k-$700k,400000,3065,2031,66.3,1034,33.7,510000
+Mixed-use buildings,Depends,5,$700k+,700000,3077,1564,50.8,1513,49.2,1038000
+Rowhouses and townhomes,Depends,1,Under $150k,0,5927,5332,90.0,595,10.0,71000
+Rowhouses and townhomes,Depends,2,$150k-$250k,150000,2714,2075,76.5,639,23.5,200000
+Rowhouses and townhomes,Depends,3,$250k-$400k,250000,4244,2424,57.1,1820,42.9,320000
+Rowhouses and townhomes,Depends,4,$400k-$700k,400000,5983,2595,43.4,3388,56.6,520000
+Rowhouses and townhomes,Depends,5,$700k+,700000,4152,1848,44.5,2304,55.5,880000
+Single-family homes,Eligible,1,Under $150k,0,70648,68805,97.4,1843,2.6,107000
+Single-family homes,Eligible,2,$150k-$250k,150000,68536,67711,98.8,825,1.2,200000
+Single-family homes,Eligible,3,$250k-$400k,250000,80643,79866,99.0,777,1.0,310000
+Single-family homes,Eligible,4,$400k-$700k,400000,38163,37073,97.1,1090,2.9,480000
+Single-family homes,Eligible,5,$700k+,700000,20580,18598,90.4,1982,9.6,1085000
+Two- to four-unit buildings,Eligible,1,Under $150k,0,7825,7399,94.6,426,5.4,120000
+Two- to four-unit buildings,Eligible,2,$150k-$250k,150000,21458,20805,97.0,653,3.0,207000
+Two- to four-unit buildings,Eligible,3,$250k-$400k,250000,28079,27293,97.2,786,2.8,310000
+Two- to four-unit buildings,Eligible,4,$400k-$700k,400000,36137,34974,96.8,1163,3.2,500000
+Two- to four-unit buildings,Eligible,5,$700k+,700000,14427,13131,91.0,1296,9.0,863000
