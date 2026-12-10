@@ -3,8 +3,8 @@ Change the id and the slug part of the src URL.
 
 ```html
 <iframe
-  id="refuseServiceMap"
-  src="https://aadams-bga.github.io/garbageFee/refuseServiceMap/"
+  id="refuseServiceMapPinOnly"
+  src="https://aadams-bga.github.io/garbageFee/refuseServiceMapPinOnly/"
   height="900"
   loading="lazy"
   scrolling="no"
@@ -39,8 +39,6 @@ Change the id and the slug part of the src URL.
 
 **Graphics**
 
-- [Map](https://aadams-bga.github.io/garbageFee/refuseServiceMap/)
-- [Map, PIN match only](https://aadams-bga.github.io/garbageFee/refuseServiceMapPinOnly/)
-- [Value bands](https://aadams-bga.github.io/garbageFee/valueBands/)
-- [Value bands, PIN match only](https://aadams-bga.github.io/garbageFee/valueBandsPinOnly/)
+- [Map](https://aadams-bga.github.io/garbageFee/refuseServiceMapPinOnly/)
+- [Value bands](https://aadams-bga.github.io/garbageFee/valueBandsPinOnly/)
 - [Peer cities](https://aadams-bga.github.io/garbageFee/peerCityComparison/)

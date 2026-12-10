@@ -205,32 +205,6 @@
         .axis-title { font-size: 10.5px; }
         .value-label { font-size: 11.5px; }
     }
-    #measure-toggle {
-        display: inline-flex;
-        margin: 0 0 14px 0;
-        border: 1px solid #B9B0AB;
-        border-radius: 3px;
-        overflow: hidden;
-    }
-    #measure-toggle button {
-        font-family: "Halyard Text", "halyard-text", "Inter", Arial, sans-serif;
-        font-size: 12.5px;
-        font-weight: 600;
-        padding: 6px 14px;
-        margin: 0;
-        border: 0;
-        background: #FFFFFF;
-        color: #574F54;
-        cursor: pointer;
-        line-height: 1.2;
-    }
-    #measure-toggle button + button { border-left: 1px solid #B9B0AB; }
-    #measure-toggle button:hover { background: #F2EFEC; color: #1F161A; }
-    #measure-toggle button[aria-pressed="true"] { background: #003282; color: #FFFFFF; cursor: default; }
-    #measure-toggle button:focus-visible { outline: 2px solid #fac346; outline-offset: -2px; }
-    @media (max-width: 500px) {
-        #measure-toggle button { font-size: 11.5px; padding: 6px 10px; }
-    }
 </style>
 </head>
 <body>
@@ -240,7 +214,6 @@
     <h1>Chicago’s most expensive homes are the most likely to not use the city’s trash pickup service</h1>
     <p class="subtitle">More expensive properties have lower proportions of using city trash pickup services. A property not appearing on the city’s trash pickup list could be because they use private trash services, are unoccupied or because of data collection issues. Among townhomes and mixed-use properties, more expensive properties also tend to refuse city trash services, although not every property in those categories is eligible.</p>
 
-    <div id="measure-toggle" role="group" aria-label="Building types shown"></div>
     <div id="chart-legend"></div>
 
     <div id="chart-wrapper" style="position: relative;">
@@ -259,22 +232,16 @@
 <script>
 (function () {
     const SERIES = [
-        { key: "Rowhouses and townhomes", label: "Rowhouses and townhomes", noun: "rowhouses and townhomes", short: "Townhomes", color: "#86A7D3" },
-        { key: "Mixed-use buildings", label: "Mixed-use buildings", noun: "mixed-use buildings", short: "Mixed-use", color: "#8A817C" },
         { key: "Two- to four-unit buildings", label: "Two- to four-unit buildings", noun: "two- to four-unit buildings", short: "2-4 units", color: "#D29B1E" },
         { key: "Single-family homes", label: "Single-family homes", noun: "single-family homes", short: "Single-family", color: "#003282" }
     ];
     const BAND_SHORT = ["Under $150k", "$150k–250k", "$250k–400k", "$400k–700k", "$700k+"];
 
-    const VIEWS = {
-        homes: { button: "Small residential buildings", keys: ["Single-family homes", "Two- to four-unit buildings"] },
-        all: { button: "Townhomes, mixed-use", keys: ["Rowhouses and townhomes", "Mixed-use buildings"] }
-    };
-    let view = "homes";
+    const KEYS = ["Single-family homes", "Two- to four-unit buildings"];
 
     function renderLegend() {
         const items = d3.select("#chart-legend").selectAll(".legend-item")
-            .data(SERIES.filter(s => VIEWS[view].keys.includes(s.key)), s => s.key);
+            .data(SERIES.filter(s => KEYS.includes(s.key)), s => s.key);
         items.exit().remove();
         items.enter()
             .append("span")
@@ -283,23 +250,6 @@
         d3.select("#chart-legend").selectAll(".legend-item").order();
     }
     renderLegend();
-
-    const toggle = d3.select("#measure-toggle");
-    toggle.selectAll("button")
-        .data(Object.keys(VIEWS))
-        .enter()
-        .append("button")
-        .attr("type", "button")
-        .attr("aria-pressed", d => d === view ? "true" : "false")
-        .text(d => VIEWS[d].button)
-        .on("click", function (event, d) {
-            if (d === view) return;
-            view = d;
-            toggle.selectAll("button").attr("aria-pressed", k => k === view ? "true" : "false");
-            tooltip.style("display", "none");
-            renderLegend();
-            render();
-        });
 
     const container = d3.select("#chart-container");
     const svg = d3.select("#chart-svg");
@@ -345,7 +295,7 @@
 
     function render() {
         if (!allGroups) return;
-        const byGroup = allGroups.filter(d => VIEWS[view].keys.includes(d.series.key));
+        const byGroup = allGroups.filter(d => KEYS.includes(d.series.key));
         svg.selectAll("*").remove();
         const width = container.node().getBoundingClientRect().width;
         if (!width) return;
@@ -484,7 +434,7 @@
             const h = Math.ceil(document.documentElement.getBoundingClientRect().height);
             if (!h || (!force && Math.abs(h - last) < 2)) return;
             last = h;
-            window.parent.postMessage({ type: "iap-graphic-height", id: "valueBands", height: h }, "*");
+            window.parent.postMessage({ type: "iap-graphic-height", id: "valueBandsPinOnly", height: h }, "*");
         }
         window.addEventListener("load", send);
         window.addEventListener("resize", send);

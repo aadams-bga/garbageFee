@@ -234,7 +234,7 @@
 
 <script>
 (function () {
-    const RAMP = d3.interpolateRgbBasis(["#E5ECF6", "#BACDE8", "#86A7D3", "#527FBA", "#22559B", "#003282"]);
+    const RAMP = d3.interpolateRgbBasis(["#003282", "#22559B", "#527FBA", "#86A7D3", "#BACDE8", "#E5ECF6"]);
 
     const MEASURES = {
         all: {
@@ -505,7 +505,7 @@
             const h = Math.ceil(document.documentElement.getBoundingClientRect().height);
             if (!h || (!force && Math.abs(h - last) < 2)) return;
             last = h;
-            window.parent.postMessage({ type: "iap-graphic-height", id: "refuseServiceMap", height: h }, "*");
+            window.parent.postMessage({ type: "iap-graphic-height", id: "refuseServiceMapPinOnly", height: h }, "*");
         }
         window.addEventListener("load", send);
         window.addEventListener("resize", send);
