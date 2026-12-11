@@ -3,7 +3,7 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>The Loop and coastal neighborhoods use city trash services less than others</title>
+<title>The Loop and lakefront neighborhoods use subsidized trash pickup less than others</title>
 
 <script src="https://d3js.org/d3.v7.min.js"></script>
 
@@ -213,8 +213,8 @@
 
 <div id="chart-container-wrapper">
 
-    <h1>The Loop and coastal neighborhoods use city trash services less than others</h1>
-    <p class="subtitle">Many of these areas have few or no buildings eligible for trash pickup service, but even in areas that do, these neighborhoods tend to have higher rates of service refusal.</p>
+    <h1>The Loop and lakefront neighborhoods use subsidized trash pickup less than others</h1>
+    <p class="subtitle">Many of these areas have few or no buildings eligible for the city’s $9.50-per-month pickup service, but even the areas that do tend to have higher rates of refusing service.</p>
 
     <div id="measure-toggle" role="group" aria-label="Lorem ipsum"></div>
     <svg id="map-legend"></svg>
@@ -234,7 +234,8 @@
 
 <script>
 (function () {
-    const RAMP = d3.interpolateRgbBasis(["#003282", "#22559B", "#527FBA", "#86A7D3", "#BACDE8", "#E5ECF6"]);
+    const RAMP = d3.interpolateRgbBasis(["#E5ECF6", "#BACDE8", "#86A7D3", "#527FBA", "#22559B", "#003282"]);
+    const COLORS = d3.range(6).map(i => RAMP(0.2 + i * 0.16));
 
     const MEASURES = {
         all: {
@@ -244,7 +245,7 @@
             noun: "residences",
             count: "residences", missing: "residences_not_on_list",
             pct: "pct_residences_on_list",
-            min: 40, max: 100, ticks: [40, 55, 70, 85, 100]
+            breaks: [50, 70, 85, 90, 95]
         },
         sf: {
             button: "Single-family homes",
@@ -253,13 +254,13 @@
             noun: "single-family homes",
             count: "single_family_homes", missing: "single_family_not_on_list",
             pct: "pct_single_family_on_list",
-            min: 75, max: 100, ticks: [75, 80, 85, 90, 95, 100]
+            breaks: [75, 85, 90, 95, 98]
         }
     };
     let measure = "all";
 
     function colorFor(m) {
-        return d3.scaleSequential(RAMP).domain([MEASURES[m].min, MEASURES[m].max]).clamp(true);
+        return d3.scaleThreshold().domain(MEASURES[m].breaks).range(COLORS);
     }
 
     const container = d3.select("#chart-container");
@@ -361,45 +362,36 @@
     function renderLegend(width, isMobile) {
         const m = MEASURES[measure];
         legendSvg.selectAll("*").remove();
-        legendSvg.append("defs");
         const barW = isMobile ? 170 : 260;
         const barH = 11;
         const top = 18;
         legendSvg.attr("width", width).attr("height", top + barH + 18);
-
-        const grad = legendSvg.select("defs").append("linearGradient")
-            .attr("id", "legend-gradient");
-        d3.range(0, 1.0001, 0.1).forEach(function (t) {
-            grad.append("stop")
-                .attr("offset", (t * 100) + "%")
-                .attr("stop-color", RAMP(t));
-        });
 
         legendSvg.append("text")
             .attr("class", "legend-title")
             .attr("x", 0).attr("y", 10)
             .text(m.legend);
 
-        legendSvg.append("rect")
-            .attr("x", 0).attr("y", top)
-            .attr("width", barW).attr("height", barH)
-            .attr("fill", "url(#legend-gradient)");
+        const sw = barW / COLORS.length;
+        legendSvg.selectAll("rect.swatch")
+            .data(COLORS)
+            .enter()
+            .append("rect")
+            .attr("class", "swatch")
+            .attr("x", (d, i) => i * sw).attr("y", top)
+            .attr("width", sw - 1).attr("height", barH)
+            .attr("fill", d => d);
 
-        const x = d3.scaleLinear().domain([m.min, m.max]).range([0, barW]);
-        const mid = Math.floor((m.ticks.length - 1) / 2);
-        const ticks = isMobile
-            ? m.ticks.filter((d, i) => i === 0 || i === mid || i === m.ticks.length - 1)
-            : m.ticks;
-        const last = ticks.length - 1;
+        const last = m.breaks.length - 1;
         legendSvg.selectAll("text.tick")
-            .data(ticks)
+            .data(m.breaks)
             .enter()
             .append("text")
             .attr("class", "axis-label tick")
-            .attr("x", d => x(d))
+            .attr("x", (d, i) => (i + 1) * sw - 0.5)
             .attr("y", top + barH + 13)
-            .attr("text-anchor", (d, i) => i === 0 ? "start" : (i === last ? "end" : "middle"))
-            .text((d, i) => i === 0 ? "\u2264" + d + "%" : (i === last ? d + "%" : d));
+            .attr("text-anchor", "middle")
+            .text((d, i) => i === last ? d + "%" : d);
 
         const hx = barW + (isMobile ? 14 : 24);
         legendSvg.append("rect")
