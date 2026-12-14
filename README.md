@@ -1,5 +1,5 @@
 **Use this as the embed code**
-Change the id and the slug part of the src URL.
+Change the slug part of the src URL.
 
 ```html
 <iframe
@@ -18,21 +18,29 @@ Change the id and the slug part of the src URL.
 ```html
 <script>
 (function () {
+  function frames() { return document.getElementsByTagName("iframe"); }
   function ask() {
-    var frames = document.getElementsByTagName("iframe");
-    for (var i = 0; i < frames.length; i++) {
-      try { frames[i].contentWindow.postMessage({ type: "iap-graphic-request" }, "*"); } catch (e) {}
+    var f = frames();
+    for (var i = 0; i < f.length; i++) {
+      try { f[i].contentWindow.postMessage({ type: "iap-graphic-request" }, "*"); } catch (e) {}
+      if (!f[i].iapHooked) { f[i].iapHooked = true; f[i].addEventListener("load", ask); }
     }
   }
   window.addEventListener("message", function (e) {
     if (!e.data || e.data.type !== "iap-graphic-height") return;
-    var frame = document.getElementById(e.data.id);
-    if (frame) frame.style.height = e.data.height + "px";
+    var f = frames();
+    for (var i = 0; i < f.length; i++) {
+      if (f[i].contentWindow === e.source || (e.data.id && f[i].id === e.data.id)) {
+        f[i].style.height = e.data.height + "px";
+        f[i].setAttribute("height", e.data.height);
+      }
+    }
   });
   ask();
   window.addEventListener("load", ask);
   setTimeout(ask, 500);
   setTimeout(ask, 2000);
+  setTimeout(ask, 5000);
 })();
 </script>
 ```
